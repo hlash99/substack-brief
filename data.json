@@ -1,27 +1,18 @@
 {
- "updated": "2026-11-27T20:47-08:00",
+ "updated": "2026-11-28T13:48-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The resurgence of Trump‑linked scandals—from the Nvidia CEO controversy and alleged Chinese ties to the $50 million pardon racket—dominates coverage across The Bulwark, Paul Krugman, and The Message Box (Bulwark, Krugman, Message Box).",
-   "A wave of Thanksgiving‑season content blends politics and culture, with The Bulwark dissecting debate rules and media tactics, Zeteo exposing holiday myths, and local writers turning leftovers into communal gumbo (Bulwark, Zeteo, Substack Post).",
-   "Tech‑industry risk looms large as analysts warn about AI’s “intelligence explosion” and Nvidia’s unchecked influence, a theme echoed by Doomberg and Krugman’s economic commentary (Doomberg, Krugman).",
-   "Independent media are expanding reach: The Bulwark launches a free streaming channel while Zeteo offers a massive Black Friday subscription discount, highlighting a push for broader audiences (Bulwark, Zeteo).",
-   "Public‑health and safety alerts surface, from the Iowa lead‑azide detonation’s toxic plume to concerns over ICE detention conditions, underscoring environmental and humanitarian risks during the holiday week (Your Local Epidemiologist, Adrian Carrasquillo)."
+   "Midterm results signal a decisive shift: Democrats vow to reverse Trump tariffs, end the Iran war, restore Medicaid, cut insurance costs, investigate Trump’s vanity projects, and curb congressional stock trading (Cortez Masto, Bulwark).",
+   "Jim Jordan’s election defeat yet he’s chosen House Republican leader, raising alarms over his history of fraud claims and electoral vote manipulation (Bulwark Takes).",
+   "Israel’s latest Gaza strikes killed a UNRWA worker and two MSF staff, with the clinic’s marked location known to forces, amid rising child deaths and meningitis cases (Zeteo).",
+   "The DNC’s new debate rules demand candidates denounce super‑PACs, sparking debate over enforceability and fairness as the party seeks to reduce corporate influence (The Message Box).",
+   "Zeteo’s Black Friday sale offers 50% off full access to its investigative content, a rare chance to catch daily reporting, podcasts, and live Q&A before the offer ends (Zeteo).",
+   "Doomberg highlights the looming risk of recursive self‑improving AI, with Google, SpaceX, Anthropic, and OpenAI racing toward an intelligence explosion that could reshape society (Doomberg)."
   ],
   "by": "groq",
   "ids": [
-   "20261125113122.3.77daf1d022ddb233@mg-d0.substack.com",
-   "20261125113144.3.fa159567ff0a82ba@mg2.substack.com",
-   "20261125120138.3.4a4917a58ec9def0@mg-d0.substack.com",
-   "20261125141546.3.14ede786f6c0f360@mg-d0.substack.com",
-   "20261125145608.3.d17f131508d0834b@mg2.substack.com",
-   "20261125154655.3.c4bf3521f65050f8@mg-d0.substack.com",
-   "20261125160408.3.1d3990abb9fc4b21@mg-d1.substack.com",
-   "20261125163114.3.b58f0a2b3244669e@mg-d1.substack.com",
-   "20261125193044.3.21cfba9189e00104@mg-d1.substack.com",
-   "20261125200134.3.d00fb900bef2db80@mg2.substack.com",
    "20261125221516.3.32c64c716740271a@mg2.substack.com",
    "20261126000136.3.db6da56311d690a4@mg2.substack.com",
    "20261126140347.3.3fed603f6d07942b@mg-d0.substack.com",
@@ -40,12 +31,125 @@
    "20261127193918.3.1e6249353b936baa@mg-d1.substack.com",
    "20261127210118.3.e7616d7cb37c3aa4@mg-d1.substack.com",
    "20261127223041.3.26c63a354f9910fa@mg-d1.substack.com",
-   "20261128003040.3.db28b3a1fde077aa@mg-d1.substack.com"
+   "20261128003040.3.db28b3a1fde077aa@mg-d1.substack.com",
+   "20261128130102.3.59c7a6edb8932c08@mg2.substack.com",
+   "20261128132036.3.5f8a5f4542c7c295@mg-d0.substack.com",
+   "20261128140146.3.9a5f15572c1cc083@mg-d1.substack.com",
+   "20261128140326.3.4e035c68c90456a3@mg-d0.substack.com",
+   "20261128172054.3.11d40819685e28bc@mg-d0.substack.com",
+   "20261128180101.3.362c18e8d24d7a13@mg-d0.substack.com",
+   "20261128193208.3.0a234487523ff95e@mg2.substack.com",
+   "20261128203033.3.9150e70c7604406a@mg-d0.substack.com"
   ],
-  "updated": "2026-11-27T20:47-08:00",
+  "updated": "2026-11-28T13:48-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261128203033.3.9150e70c7604406a@mg-d0.substack.com",
+   "newsletter": "Catherine Cortez Masto",
+   "pub": "cortezmasto",
+   "subject": "Inside the midterm results",
+   "date": "2026-11-28T12:30-08:00",
+   "url": "https://cortezmasto.substack.com/p/inside-the-midterm-results",
+   "bullets": [
+    "The November 3 midterm results are framed as a mandate for change, with Democrats pledging to roll back Trump tariffs, end the Iran war, undo Medicaid cuts, lower health insurance costs, investigate Trump’s vanity projects, and stop congressional stock trading."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128193208.3.0a234487523ff95e@mg2.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Jim Jordan Wants You to Forget Who He Is",
+   "date": "2026-11-28T11:32-08:00",
+   "url": "https://www.thebulwark.com/p/jim-jordan-wants-you-to-forget-who",
+   "bullets": [
+    "Jim Jordan, after the 2026 electoral defeat, has been chosen as House Republican leader despite a documented history of pushing debunked 2020 election fraud claims, manipulating goalposts, and urging Congress to discard six states’ electoral votes.",
+    "Saletan’s investigation uses archival footage, Jordan’s own statements, and January 6 committee findings to show Jordan’s role in promoting false fraud allegations, shifting tactics as challenges failed, and celebrating Trump’s pardons of January 6 defendants.",
+    "House Republicans’ decision to reward Jordan with leadership ignores this record, highlighting a continued willingness to elevate figures with controversial pasts over accountability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128180101.3.362c18e8d24d7a13@mg-d0.substack.com",
+   "newsletter": "This Week in Palestine | Zeteo",
+   "pub": "zeteo",
+   "subject": "This Week in Palestine: Israel Kills UNRWA Worker and Strikes Doctors Without Borders Clinic",
+   "date": "2026-11-28T10:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-palestine-israel-kills-c5f",
+   "bullets": [
+    "Israel killed UNRWA worker Adel al‑Helo and two MSF watchmen in Gaza this week, all wearing visible blue UN or MSF vests, while Israeli forces reportedly knew the clinic’s marked location.",
+    "At least 16 children were killed in Gaza in the last 25 days, including three this week, and 272 meningitis cases were recorded in October, eight times the monthly average, amid accusations that Israel’s blockade of water, sanitation and aid supplies is worsening the outbreak."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128172054.3.11d40819685e28bc@mg-d0.substack.com",
+   "newsletter": "Jim Swift - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Newsom’s 2028 Audition, Trump’s Pardon Racket, and A Cruel Thanksgiving in Texas",
+   "date": "2026-11-28T09:20-08:00",
+   "url": "https://www.thebulwark.com/p/newsoms-2028-audition-trumps-pardon",
+   "bullets": [
+    "Adrian Carrasquillo’s essay exposes a Thanksgiving dinner at the Dilley ICE detention center in Texas, prompting readers to donate to Each Step Home, which has raised over $150,000 so far.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128140326.3.4e035c68c90456a3@mg-d0.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "“One of the challenges of surviving an attempted murder is that the stink of crazy lingers on you”",
+   "date": "2026-11-28T06:03-08:00",
+   "url": "https://post.substack.com/p/one-of-the-challenges-of-surviving",
+   "bullets": [
+    "Megan O’Sullivan and Gutes Guterman detail the all‑hands‑on‑deck reality of running indie magazine Byline, from editing and accounting to shipping 500 print copies themselves, emphasizing their belief that getting readers to buy a physical issue feels like a miracle.",
+    "They recount how persistent outreach—from DMs to a ‘ransom‑note‑style’ letter—eventually secured Bowen Yang for Byline’s Fantasy Issue cover, a milestone that began after he mentioned the magazine on ‘Las Culturistas’ in January 2024.",
+    "Carolyn Hand recounts surviving a point‑blank headshot twelve years ago, graduating law school within a year, working at top firms, and now reflecting on how the trauma shapes her storytelling and family dynamics."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128140146.3.9a5f15572c1cc083@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Powerful Cowards Enabled Trump. What Happens to Them Now?",
+   "date": "2026-11-28T06:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/powerful-cowards-enabled-trump-what",
+   "bullets": [
+    "Jacob Weisberg discusses in a 39‑minute video how elite figures—Wall Street firms like Blackstone, university presidents at Columbia and Dartmouth, and right‑wing media—enabled Trump’s authoritarianism and may now try to rewrite history as Democrats take power",
+    "Paid subscribers can watch the full conversation recorded on November 18, 2026; free subscribers see only a one‑minute preview"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128132036.3.5f8a5f4542c7c295@mg-d0.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Should the DNC Ban Super PACs?",
+   "date": "2026-11-28T05:20-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/should-the-dnc-ban-super-pacs",
+   "bullets": [
+    "The DNC announced criteria for its 12 primary debates starting June 2027, requiring candidates to denounce any super PAC or dark‑money spending on their behalf to qualify for the stage.",
+    "Democratic strategists express skepticism that the ban will be enforceable, noting past candidates’ poor compliance with similar commitments and uncertainty over practical implementation.",
+    "The newsletter uses the proposal to argue for broader campaign finance reform, warning that without clear rules the ban could simply shift spending to less transparent channels."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261128130102.3.59c7a6edb8932c08@mg2.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "We Recorded Trump Voters for Two Years. Listen to What Changed. (with Margie Omero)",
+   "date": "2026-11-28T05:01-08:00",
+   "url": "https://www.thebulwark.com/p/we-recorded-trump-voters-for-two",
+   "bullets": [
+    "Sarah Longwell and Democratic pollster Margie Omero review how Trump’s poll numbers fell from early 2025 through 2026, citing the DOGE scandal, Liberation Day, the Epstein files, the Iran war and multiple corruption allegations.",
+    "They detail Margie’s firm’s polling work for Mississippi Senate‑elect Scott Colom’s campaign during the 2026 cycle, highlighting voter shifts that contributed to his victory."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261128003040.3.db28b3a1fde077aa@mg-d1.substack.com",
    "newsletter": "Catherine Rampell - The Bulwark",
@@ -5122,190 +5226,14 @@
     "He says his campaign rejects corporate PACs and lobbyist money, needing a record‑large statewide effort of organizers and voter outreach to win the race"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261028200104.3.7b9ec536bad527b6@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "How Israel’s Defenders Use Palestinian Voters As Window Dressing",
-   "date": "2026-10-28T13:01-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/how-israels-defenders-use-palestinian",
-   "bullets": [
-    "Deborah Lipstadt praised images of Palestinian citizens voting as proof Israel isn’t racist, while ignoring Netanyahu’s racist ad using the same images and his campaign to intimidate Palestinian voters.",
-    "U.S. officials and pro‑Israel groups (Josh Gottheimer, AIPAC, Mike Huckabee) lauded the turnout of ~2 million Arab‑Israeli voters as evidence of Israel’s democracy, yet stayed silent on bans of Palestinian parties and election‑observer intimidation.",
-    "Beinart argues this selective praise masks the inherent contradiction of a Jewish state that grants limited franchise to Palestinians in Israel proper while denying voting rights to the 5.5 million Palestinians in the occupied territories, preserving Jewish electoral supremacy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028200131.3.b2da3aa59a16b1db@mg-d1.substack.com",
-   "newsletter": "Sam Stein—The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Pre-Election Day Livestream This Sunday Night",
-   "date": "2026-10-28T13:01-07:00",
-   "url": null,
-   "bullets": [
-    "Bulwark+ members are invited to a pre-election livestream on Sunday, Nov 1 at 8:30 p.m. ET featuring Joe Perticone, Andrew Egger, Tim Miller, Sam Stein, Lauren Egan, and Jonathan Cohn.",
-    "The panel will discuss the latest developments in the hottest races, take live questions from the audience, and the recording will be posted on the Bulwark Takes feed afterward."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028173407.3.40220e4617b153bb.4yxh4x48@mg1.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Live video with The Bulwark now: Bulwark Book Club: ‘The Age of Acrimony' (w/ JVL & Jon Grinspan) | Mona Charen Show",
-   "date": "2026-10-28T10:34-07:00",
-   "url": null,
-   "bullets": [
-    "Live video now available for paid subscribers: Bulwark Book Club episode on ‘The Age of Acrimony’ featuring JVL and Jon Grinspan on the Mona Charen Show."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028164920.3.f5af19a4d9b4b944@mg2.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Safe Space for Strongmen",
-   "date": "2026-10-28T09:49-07:00",
-   "url": null,
-   "bullets": [
-    "Flávio Bolsonaro, a Brazilian national accused of laundering over $1 billion, entered the U.S. after a visa was granted by Senator Marco Rubio with the Trump administration’s approval, despite Interpol Red Notice requests.",
-    "The case illustrates how the Trump administration’s rhetoric on illegal immigration was contradicted by its facilitation of a high‑profile criminal’s entry into America.",
-    "It raises questions about the consistency of U.S. immigration policy and the use of political influence to override legal safeguards."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028164539.3.014aa32585748b17@mg2.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "NYT Poll: Annie Andrews Can Win South Carolina",
-   "date": "2026-10-28T09:45-07:00",
-   "url": "https://open.substack.com/pub/messagebox/p/nyt-poll-annie-andrews-can-win-south",
-   "bullets": [
-    "The NYT/Siena poll shows South Carolina Senate candidate Annie Andrews trailing Republican Darline Graham by less than one point with under a week left, a rare near‑tie in a state that hasn't elected a Democrat in 28 years.",
-    "Trump’s low approval (42‑55 overall, 38 points below independent baseline) is hurting the GOP ticket, making the race highly competitive and boosting Andrews’ chances.",
-    "Republicans are pouring millions into last‑minute ads and Trump is scheduled to rally in the state, underscoring how contested the race has become."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028150046.3.9cc7e6bdc90e4580@mg2.substack.com",
-   "newsletter": "We're Not Kidding | Zeteo",
-   "pub": "zeteo",
-   "subject": "Mo Amer and Mehdi Talk Palestine, Comedy, Netflix, and DJ Khaled, LIVE in Houston!",
-   "date": "2026-10-28T08:00-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/mo-amer-houston-palestine-netflix",
-   "bullets": [
-    "Mo Amer discusses how the past three years of Gaza genocide have amplified his personal experience by “10,000%,” shaping his Peabody‑winning Netflix series ‘Mo’ which tackles ICE detention, Israeli cultural appropriation, and West Bank oppression",
-    "He criticizes fellow Palestinian DJ Khaled for staying silent on the genocide, calling his public persona “off and disconnected,” and reflects on his journey from immigrant Halloween bewilderment to becoming the first Arab‑American to sell out Radio City Music Hall"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028144040.3.1e79b5a46b52ead8@mg-d1.substack.com",
-   "newsletter": "Jonathan Cohn - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Case El-Sayed Can Make to Black Voters",
-   "date": "2026-10-28T07:40-07:00",
-   "url": null,
-   "bullets": [
-    "A Michigan Senate attack ad claims Abdul El‑Sayed ignores black voters, citing a 5,000‑word platform with no mention of black issues, but his campaign website lists a 21‑point THRIVE agenda targeting black communities.",
-    "The ad is produced by an independent PAC opposing El‑Sayed and is part of a broader misinformation effort in a race where Democrats need strong black voter turnout, a weakness exploited by Republican Mike Rogers.",
-    "The controversy highlights deeper tensions between Michigan’s black and Arab communities and debates over progressive versus moderate policy priorities within the Democratic Party."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028140920.3.edd2dffa3534059c@mg-d0.substack.com",
-   "newsletter": "Roy Cooper",
-   "pub": "roycoopernc",
-   "subject": "We’ve got to keep our eye on the ball",
-   "date": "2026-10-28T07:09-07:00",
-   "url": "https://roycoopernc.substack.com/p/weve-got-to-keep-our-eye-on-the-ball",
-   "bullets": [
-    "Nate Silver’s Silver Bulletin now favors Roy Cooper in NC Senate race, but GOP super PACs have spent millions on false claims about his record and Trump & JD Vance are rallying the MAGA base in Greenville and Hendersonville.",
-    "Cooper urges grassroots donors to contribute $5 to meet daily fundraising goals, arguing that despite the shift, the GOP remains desperate and any surprise attacks could still jeopardize the seat and Senate control."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028133424.3.4ebb463efd84e353@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "How Do You Solve a Problem Like Elon Musk?",
-   "date": "2026-10-28T06:34-07:00",
-   "url": null,
-   "bullets": [
-    "Elon Musk has poured $446 million into 2024 midterms, with $180 million earmarked for Texas Senate race against James Talarico, using personal attacks on X and direct mail to sway voters.",
-    "Talarico’s campaign frames Musk as a shadowy buyer of Texas, claiming Musk’s money fuels Republican candidate Ken Paxton and threatens state resources, echoing past anti‑Soros tactics.",
-    "Kristol warns that the rise of nationalism, populism, and authoritarianism worldwide—exemplified by Israel’s split, Hungary’s and Serbia’s politics—signals a return to 19th‑century liberal vs. anti‑liberal struggles, undermining modern liberal democracy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028133113.3.e3fe374adedfc80e@mg2.substack.com",
-   "newsletter": "Here Be Dragons from Barbara F. Walter",
-   "pub": "barbarafwalter",
-   "subject": "What Happens If Democrats Win and Trump Refuses to Accept It?",
-   "date": "2026-10-28T06:31-07:00",
-   "url": "https://barbarafwalter.substack.com/p/what-happens-if-democrats-win-and",
-   "bullets": [
-    "Democrats are likely to win the House and possibly the Senate, but Trump may pressure state officials in close races—like Alaska, Iowa, Ohio, Texas, Maine, Michigan—to reject or delay certification, and Republicans could use congressional authority to block seating Democratic members.",
-    "Even if Democrats take control, Trump will retain executive power to veto legislation, issue orders, and resist subpoenas, potentially limiting Democratic effectiveness and risking a constitutional crisis, though Congress still holds significant powers such as spending, investigations, and impeachment."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028114034.3.df63cacc6a7ef25d@mg-d1.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Politics is medicine on a large scale",
-   "date": "2026-10-28T04:40-07:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/politics-is-medicine-on-a-large-scale",
-   "bullets": [
-    "Rudolf Virchow’s 1848 report linked disease to poverty, arguing that politics—education, jobs, housing, fair taxes, and democracy—is medicine on a large scale; today health policy appears on ballots in at least 29 states and influences federal agencies via the HELP Committee.",
-    "Current trends show rising medical debt, measles outbreaks, declining food assistance (lowest in 17 years), and cuts to research funding, underscoring that political decisions, not just pathogens, drive health outcomes.",
-    "A 2026 United States of Care survey finds 75% of voters rank health care among top three voting issues and 78% favor a larger government role, making midterm votes directly tied to public health."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028113215.3.55d93552307fe614@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Netanyahu Collapsed – But Zionists Claim Record Arab Turnout Somehow Absolves Israel",
-   "date": "2026-10-28T04:32-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/netanyahu-collapsed-but-zionists",
-   "bullets": [
-    "Israeli turnout hit 77.7%, the highest since 1999, delivering a sharp rebuke to Netanyahu as his bloc fell to 54 seats, 14 short of its previous count.",
-    "Opposition leader Gadi Eisenkot’s bloc holds 47 seats, while Arab‑led parties doubled their share to 19 seats, still far from the 61 needed for a governing majority.",
-    "Pro‑Israel commentators in the U.S. claim the record Arab turnout somehow absolves Israel, despite the clear electoral setback for Netanyahu."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028103055.3.68001b09c57e1f5b@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Hack Apocalypse Now",
-   "date": "2026-10-28T03:30-07:00",
-   "url": "https://paulkrugman.substack.com/p/hack-apocalypse-now",
-   "bullets": [
-    "Critical PHP vulnerabilities uncovered by AI forced European government sites offline, with experts warning a rapid wave of hacks as attackers exploit the flaws before patches spread.",
-    "AI‑driven discovery of software bugs is sparking a “Hackening,” likened to the internet’s “Wuhan moment,” and could slash short‑term economic growth as businesses scramble to adopt costly gated‑network solutions.",
-    "Regulating AI safety prompts is seen as ineffective because they can be easily reversed, pushing the future toward partially closed digital domains that trade openness for security."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
   "shown": 71,
-  "total": 388
+  "total": 383
  },
  "brief_status": {
-  "tried": "2026-11-27T20:47-08:00",
+  "tried": "2026-11-28T13:48-08:00",
   "ok": true
  }
 }
