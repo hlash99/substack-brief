@@ -1,20 +1,17 @@
 {
- "updated": "2026-11-28T13:48-08:00",
+ "updated": "2026-11-28T19:50-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Midterm results signal a decisive shift: Democrats vow to reverse Trump tariffs, end the Iran war, restore Medicaid, cut insurance costs, investigate Trump’s vanity projects, and curb congressional stock trading (Cortez Masto, Bulwark).",
-   "Jim Jordan’s election defeat yet he’s chosen House Republican leader, raising alarms over his history of fraud claims and electoral vote manipulation (Bulwark Takes).",
-   "Israel’s latest Gaza strikes killed a UNRWA worker and two MSF staff, with the clinic’s marked location known to forces, amid rising child deaths and meningitis cases (Zeteo).",
-   "The DNC’s new debate rules demand candidates denounce super‑PACs, sparking debate over enforceability and fairness as the party seeks to reduce corporate influence (The Message Box).",
-   "Zeteo’s Black Friday sale offers 50% off full access to its investigative content, a rare chance to catch daily reporting, podcasts, and live Q&A before the offer ends (Zeteo).",
-   "Doomberg highlights the looming risk of recursive self‑improving AI, with Google, SpaceX, Anthropic, and OpenAI racing toward an intelligence explosion that could reshape society (Doomberg)."
+   "The post‑midterm political landscape is reshaping, with Democrats framing a mandate to roll back Trump’s tariffs, end the Iran war, and curb corporate influence while Republicans double down on price‑hiking policies (The Bulwark, Zeteo).",
+   "Trump’s fiscal recklessness—tax cuts, spending, tariffs, and a pardon‑for‑cash scheme—is driving an affordability crisis that threatens Social Security and fuels voter backlash (The Bulwark, The Message Box).",
+   "Investigations reveal how elite institutions and tech leaders enabled Trump’s authoritarian turn and now face scrutiny as power shifts to a Democratic majority (Zeteo, The Bulwark).",
+   "Humanitarian fallout in Gaza intensifies, with UNRWA and MSF workers killed and a meningitis outbreak soaring, underscoring the war’s widening civilian toll (Zeteo).",
+   "Independent media and creators are battling financial pressures, from DIY print runs to Black‑Friday discounts, highlighting the struggle to sustain quality journalism in a volatile economy (The Substack Post, The Message Box)."
   ],
   "by": "groq",
   "ids": [
-   "20261125221516.3.32c64c716740271a@mg2.substack.com",
-   "20261126000136.3.db6da56311d690a4@mg2.substack.com",
    "20261126140347.3.3fed603f6d07942b@mg-d0.substack.com",
    "20261126150118.3.97e910fa7bfdd9a6@mg-d1.substack.com",
    "20261126210132.3.14805c5b6f68d69f@mg2.substack.com",
@@ -39,12 +36,41 @@
    "20261128172054.3.11d40819685e28bc@mg-d0.substack.com",
    "20261128180101.3.362c18e8d24d7a13@mg-d0.substack.com",
    "20261128193208.3.0a234487523ff95e@mg2.substack.com",
-   "20261128203033.3.9150e70c7604406a@mg-d0.substack.com"
+   "20261128203033.3.9150e70c7604406a@mg-d0.substack.com",
+   "20261129001518.3.f1c552e1f56fd1af@mg-d0.substack.com",
+   "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com"
   ],
-  "updated": "2026-11-28T13:48-08:00",
+  "updated": "2026-11-28T19:50-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com",
+   "newsletter": "Mona Charen - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump's Fiscal Recklessness is Catching Up With America (w/ Maya MacGuineas)",
+   "date": "2026-11-28T18:30-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-fiscal-recklessness-is-catching",
+   "bullets": [
+    "Maya MacGuineas argues that Trump’s tax cuts, increased spending, tariffs and restrictive immigration policies have deepened a fiscal imbalance, shifting wealth from younger to older Americans and pushing Social Security toward insolvency.",
+    "She warns that these decades‑long fiscal irresponsibilities are now creating an affordability crisis and could trigger a full‑blown fiscal crisis if not addressed."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129001518.3.f1c552e1f56fd1af@mg-d0.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Trump’s Answer to Getting Crushed in the Midterms? Make Everything Even More Expensive",
+   "date": "2026-11-28T16:15-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-answer-to-getting-crushed",
+   "bullets": [
+    "Trump is reviving tariff proposals even as midterm voters worry about rising costs, and his team is seeking ways to bypass the Supreme Court’s recent ruling against such measures.",
+    "Congress has been hesitant to reassert its tariff authority, leaving the administration to push forward unilaterally.",
+    "Trump has ordered federal workers to refer to artificial intelligence as “superintelligence,” a directive highlighted by Catherine Rampell’s reporting."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261128203033.3.9150e70c7604406a@mg-d0.substack.com",
    "newsletter": "Catherine Cortez Masto",
@@ -5145,95 +5171,14 @@
     "If Kansas flips, GOP insiders expect intense intra‑party blame‑games targeting Trump advisers like Susie Wiles and James Blair, while even a Marshall win may still signal deeper damage to the party’s future."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261029020520.3.c714bbbb77142649@mg-d0.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "If you’re new here...",
-   "date": "2026-10-28T19:05-07:00",
-   "url": null,
-   "bullets": [
-    "Chris Pappas, a New Hampshire congressman and LGBTQ+ advocate, is running for Senate to fight a system he says favors the wealthy, citing his family’s 109‑year‑old Greek‑immigrant restaurant and 35,000 gallons of homemade ice cream churned annually as proof of hard work and community service.",
-    "He highlights his legislative record, including opposing a 2015 bill that would have denied out‑of‑state same‑sex marriages, helping secure civil unions in 2017, and New Hampshire becoming the first state to legalize marriage equality by law in 2019.",
-    "Pappas contrasts his bipartisan, results‑oriented approach with Republican opponent John Sununu, accusing the GOP of extreme rhetoric, attacks on reproductive rights, and a Trump administration that prioritizes billionaires over families, while pledging to continue fighting for prescription drug costs, youth engagement, and economic fairness."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029013044.3.358ffd7947da13ca@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell—The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Keeps Trying to Jail His Enemies. Grand Juries Keep Saying NO",
-   "date": "2026-10-28T18:30-07:00",
-   "url": null,
-   "bullets": [
-    "Trump’s attempts to use grand juries to indict former aide Cassidy Hutchinson and to fire former FBI director James Comey have been rebuffed by a grand jury and a judge, respectively.",
-    "Longwell and Weissmann argue the DOJ’s election‑interference investigations in California and Alaska illustrate federal overreach, while highlighting corruption claims against Senator Susan Collins and the lingering Epstein scandal’s impact on Trump.",
-    "They conclude that despite these legal setbacks, Trump continues to pursue punitive actions against perceived enemies, underscoring ongoing threats to democratic norms."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029010126.3.fc2ad6833545b195@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Why Is the Media Ignoring the New Rape Allegation Against Trump?",
-   "date": "2026-10-28T18:01-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/why-is-the-media-ignoring-trump",
-   "bullets": [
-    "House Judiciary Democrats released a 53‑page report alleging Trump’s ties to Jeffrey Epstein and a new rape claim by a beauty‑pageant contestant, urging an independent special counsel for investigation.",
-    "The report cites 11 women, five of whom accuse Trump directly, yet mainstream media largely ignored the allegations, a silence the author argues would not occur for a Democratic president.",
-    "The author criticizes CBS News for deleting an unforced error tweet and notes Hasan Piker’s lawsuit against Scott Jennings, but focuses on the media blackout surrounding Trump’s alleged crimes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029000008.3.cd2ca01dfa062ac4@mg-d1.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Republicans Tried to Undercut Black Voters. It’s Blowing Up in Their Faces.",
-   "date": "2026-10-28T17:00-07:00",
-   "url": null,
-   "bullets": [
-    "Republican redistricting after the Supreme Court’s ruling on Section 2 has spurred a surge in black voter turnout, with over 160,000 more ballots cast this year than in 2022, especially in Southern states like Louisiana, South Carolina, and Tennessee’s Shelby County.",
-    "Early‑vote data shows a disproportionate rise among younger black voters—contrary to the typical older‑skew of early voting—suggesting heightened political engagement that could flip traditionally Republican districts such as Tennessee’s 5th and 9th and tighten races in Virginia and South Carolina."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028230111.3.0a673c34ac3ef7fb@mg2.substack.com",
-   "newsletter": "Catherine Cortez Masto",
-   "pub": "cortezmasto",
-   "subject": "My day in Georgia",
-   "date": "2026-10-28T16:01-07:00",
-   "url": "https://cortezmasto.substack.com/p/my-day-in-georgia",
-   "bullets": [
-    "Senator Catherine Cortez Masto spent a day in Georgia canvassing, meeting Latino voters and volunteers, to boost Jon Ossoff’s tight, must‑win Senate race as Democrats seek to regain control.",
-    "She highlighted her role recruiting Ossoff and her 2020 DSCC leadership that helped flip the Senate, urging supporters to donate to both her and Ossoff’s campaigns in the final days before Election Day."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261028223337.3.c6f26cac7dd614ff@mg2.substack.com",
-   "newsletter": "Jon Ossoff",
-   "pub": "ossoff",
-   "subject": "Let me explain",
-   "date": "2026-10-28T15:33-07:00",
-   "url": "https://ossoff.substack.com/p/let-me-explain",
-   "bullets": [
-    "Jon Ossoff urges donors to contribute before his end‑of‑month deadline, warning he’s the only Democratic Georgia senator facing a MAGA‑targeted reelection after Trump’s 2024 win",
-    "He says his campaign rejects corporate PACs and lobbyist money, needing a record‑large statewide effort of organizers and voter outreach to win the race"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 71,
-  "total": 383
+  "shown": 72,
+  "total": 379
  },
  "brief_status": {
-  "tried": "2026-11-28T13:48-08:00",
+  "tried": "2026-11-28T19:50-08:00",
   "ok": true
  }
 }
