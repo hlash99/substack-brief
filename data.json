@@ -1,20 +1,18 @@
 {
- "updated": "2026-11-28T19:50-08:00",
+ "updated": "2026-11-29T13:51-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The post‑midterm political landscape is reshaping, with Democrats framing a mandate to roll back Trump’s tariffs, end the Iran war, and curb corporate influence while Republicans double down on price‑hiking policies (The Bulwark, Zeteo).",
-   "Trump’s fiscal recklessness—tax cuts, spending, tariffs, and a pardon‑for‑cash scheme—is driving an affordability crisis that threatens Social Security and fuels voter backlash (The Bulwark, The Message Box).",
-   "Investigations reveal how elite institutions and tech leaders enabled Trump’s authoritarian turn and now face scrutiny as power shifts to a Democratic majority (Zeteo, The Bulwark).",
-   "Humanitarian fallout in Gaza intensifies, with UNRWA and MSF workers killed and a meningitis outbreak soaring, underscoring the war’s widening civilian toll (Zeteo).",
-   "Independent media and creators are battling financial pressures, from DIY print runs to Black‑Friday discounts, highlighting the struggle to sustain quality journalism in a volatile economy (The Substack Post, The Message Box)."
+   "The Biden administration’s fiscal recklessness is finally catching up, with Trump’s tax cuts, tariffs and spending pushing Social Security toward insolvency and creating an affordability crisis for younger Americans (Mona Charen, The Bulwark).",
+   "Trump’s revival of “Liberation Day” tariffs—despite Supreme Court setbacks—has raised U.S. import taxes to about 7%, three times pre‑2025 levels, and is a key factor in the midterm backlash that saw Democrats claim a mandate to roll them back (Paul Krugman).",
+   "In the wake of the midterms, a Republican congresswoman unseated a long‑time incumbent in a Trump‑leaning district, signaling a shift toward candidates who prioritize constituent outreach over party loyalty (Bulwark Takes).",
+   "The pro‑Israel lobby’s influence remains deep, with House Speaker Jeffries receiving over $1.7 million from AIPAC and other groups, while Israeli forces continue to target UN and MSF personnel in Gaza, raising international concerns (Zeteo).",
+   "The Democratic Party is tightening debate rules to ban super PACs and dark money, but skepticism remains over enforceability as the DNC prepares for the 2027 primary season (Dan Pfeiffer, The Message Box).",
+   "Amid rising AI fears, tech giants face scrutiny over recursive self‑improvement, while Nvidia’s CEO is under investigation for alleged ties to Chinese intelligence, highlighting growing tensions between innovation and national security (Doomberg, The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261126140347.3.3fed603f6d07942b@mg-d0.substack.com",
-   "20261126150118.3.97e910fa7bfdd9a6@mg-d1.substack.com",
-   "20261126210132.3.14805c5b6f68d69f@mg2.substack.com",
    "20261127000051.3.660e9d8a38c426b5@mg2.substack.com",
    "20261127123528.3.4950e8f7041d536e@mg-d1.substack.com",
    "20261127133044.3.3db963089cb8712d@mg-d0.substack.com",
@@ -38,12 +36,99 @@
    "20261128193208.3.0a234487523ff95e@mg2.substack.com",
    "20261128203033.3.9150e70c7604406a@mg-d0.substack.com",
    "20261129001518.3.f1c552e1f56fd1af@mg-d0.substack.com",
-   "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com"
+   "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com",
+   "20261129113104.3.4d473c7c42fd4530@mg-d1.substack.com",
+   "20261129120234.3.e558a2432702a617@mg-d0.substack.com",
+   "20261129123054.3.294d1b5b2f6b1597@mg2.substack.com",
+   "20261129150324.3.f62c6acf96ca6697@mg2.substack.com",
+   "20261129192829.3.459b0a39696bd412@mg-d0.substack.com",
+   "20261129202315.3.1e4463d75ba2f689@mg2.substack.com"
   ],
-  "updated": "2026-11-28T19:50-08:00",
+  "updated": "2026-11-29T13:51-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261129202315.3.1e4463d75ba2f689@mg2.substack.com",
+   "newsletter": "Prem Thakker | Zeteo",
+   "pub": "zeteo",
+   "subject": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
+   "date": "2026-11-29T12:23-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/some-say-the-new-york-times-has-a",
+   "bullets": [
+    "NBC pulled a 30‑second ad from a Saturday Night Live special that equated every $400 of U.S. aid to Israel with a child’s death, prompting backlash from the ADL, Israeli officials, and actor Michael Rapaport, leading NBC to halt the ad and review its ad‑approval process",
+    "The New York Times framed the story as “NBC Pulls an Ad That Some Described as Antisemitic,” a headline criticized for foregrounding a minority opinion and omitting key facts such as the ad’s focus on U.S. military aid, the Palestinian girl Meral al‑Babli’s story, and the broader context of Gaza’s humanitarian crisis",
+    "Media critics argue the Times’ headline violates journalistic standards by using the phrase “some described as,” which smuggles editorial bias, and that the paper failed to provide the substantive details that would explain why the ad was deemed antisemitic by some observers"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129192829.3.459b0a39696bd412@mg-d0.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "A Republican Congresswoman Picked on a 10-Year-Old. Then Came Election Night. (w/ Chuck Hubbard)",
+   "date": "2026-11-29T11:28-08:00",
+   "url": "https://www.thebulwark.com/p/the-democrat-who-conquered-trump",
+   "bullets": [
+    "Chuck Hubbard, a former small‑town newspaper publisher, won a stunning upset in the midterms, unseating long‑time Republican incumbent Virginia Foxx in a district Trump carried by 18 points.",
+    "Hubbard says Foxx alienated constituents and credits his own outreach and an emotional phone call from his daughter for motivating his campaign.",
+    "He outlines plans to focus on constituent services and bipartisan issues in Congress, emphasizing his outsider perspective after the victory."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129150324.3.f62c6acf96ca6697@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Infl…",
+   "date": "2026-11-29T07:03-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/one-of-aipacs-biggest-supporters",
+   "bullets": [
+    "Hakeem Jeffries, slated to become the first Black House speaker on Jan. 3, 2027, has received over $1.7 million from pro‑Israel groups like AIPAC as of 2024, and has publicly praised Jerusalem as a “sixth borough” of New York.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129123054.3.294d1b5b2f6b1597@mg2.substack.com",
+   "newsletter": "Jonathan Cohn - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Inside Story of How Abdul El-Sayed Pulled It Off",
+   "date": "2026-11-29T04:30-08:00",
+   "url": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026",
+   "bullets": [
+    "In late October 2026, after primary rival Haley Stevens threatened to rescind her endorsement over El‑Sayed’s perceived ambivalence on Israel, he rejected her, saying conditional endorsements were unacceptable and urged her to stay away from his events.",
+    "Stevens ultimately endorsed Republican Mike Rogers at a Detroit black church less than 48 hours before the election, but El‑Sayed’s campaign saw a surge in donations and social‑media support, and he won the Senate seat by the predicted 7‑point margin over Rogers.",
+    "The win, achieved despite the late endorsement drama, is presented as a case study in how ideology, aggressive digital fundraising, and a candidate’s refusal to compromise can shape Senate races in an era of billionaire money and rapid social‑media amplification."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129120234.3.e558a2432702a617@mg-d0.substack.com",
+   "newsletter": "James Horton, PhD. from Moonshots",
+   "pub": "jimhorton",
+   "subject": "A Guide to “Voice” for Writers Who Hate Vague Advice",
+   "date": "2026-11-29T04:02-08:00",
+   "url": "https://jimhorton.substack.com/p/a-guide-to-voice-for-writers-who-64c",
+   "bullets": [
+    "The newsletter argues that cultivating a writer’s voice is best achieved by practicing mindful observation and recording of personal, sensory details, which makes prose uniquely identifiable to readers.",
+    "Mindful writing boosts voice because it loads text with information, preserves natural cadence, and lets readers mirror the writer’s experience, and can be started immediately by training attention to capture details and seeking overlooked specifics."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129113104.3.4d473c7c42fd4530@mg-d1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "The Trump Tariffs, Round IV",
+   "date": "2026-11-29T03:31-08:00",
+   "url": "https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv",
+   "bullets": [
+    "On April 2, 2025, Trump’s “Liberation Day” tariffs would have raised the average U.S. import tax from about 2.5% to roughly 20%, echoing the 1930 Smoot‑Hawley rates",
+    "Legal setbacks and industry loopholes have cut the effective tariff rate to about 7%, still three times the pre‑2025 level, and Trump announced a new round despite midterm losses and widespread unpopularity",
+    "The upcoming paywalled primer will analyze the legal‑political framework, economic effects, and damage caused by the Trump tariff regime"
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com",
    "newsletter": "Mona Charen - The Bulwark",
@@ -5028,157 +5113,15 @@
     "He urges supporters to donate via ActBlue, noting MAGA has spent tens of millions to defeat him but claims they previously won and can do it again"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261029210137.3.8924789db6954469@mg2.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Are Never-Trumpers Welcome in the Democratic Party? Mehdi Asks Sarah Longwell",
-   "date": "2026-10-29T14:01-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/are-never-trumpers-welcome-in-the",
-   "bullets": [
-    "Sarah Longwell, former Republican operative turned Never‑Trumper, says Kamala Harris’s 2024 campaign failed because centrists saw her as too progressive and progressives saw her as too centrist, leaving her message undefined.",
-    "Longwell argues Democrats should consider shifting rightward, cites focus‑group data on former Trump voters abandoning him, and suggests House Democrats prioritize investigating Trump administration officials over impeachment if they regain Congress.",
-    "The interview also covers Longwell’s work for a right‑wing lobbyist nicknamed ‘Dr. Evil,’ her view that the GOP helped create Trump, and why she defends Liz Cheney’s alliance with Harris but not progressive figures like Hasan Piker."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029210123.3.391c705c76b5d9c1@mg-d1.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "Your support can’t wait",
-   "date": "2026-10-29T14:01-07:00",
-   "url": "https://chrispappasnh.substack.com/p/less-than-5-days",
-   "bullets": [
-    "With five days left before Election Day, Pappas warns that New Hampshire voters largely vote on that day, making the final stretch decisive for the Senate race.",
-    "He notes the GOP candidate John Sununu leads in polls after $66 million of GOP spending, and urges donors to contribute $10‑$15 to close the fundraising gap and keep New Hampshire blue."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029192913.3.66c6abf6f6fef27f@mg-d0.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Mike Rogers May Have an Imaginary Friend Who Loves Tariffs",
-   "date": "2026-10-29T12:29-07:00",
-   "url": null,
-   "bullets": [
-    "Mike Rogers repeatedly tells a fabricated anecdote about a Michigan fabricator adding a second shift due to Trump tariffs, claiming it proves reshoring benefits, despite the story being repeated 31 times over a year and lacking verifiable details.",
-    "Rogers updates the anecdote’s timeline and specifics (e.g., industry, number of weeks) each time he repeats it, using it as a rhetorical device to support his tariff‑pro‑policy stance in the Senate race."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029170758.3.21f954cb92195f3d@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Inside Trump’s Desperate Final Push to Steal the 2026 Midterms",
-   "date": "2026-10-29T10:07-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/inside-trumps-desperate-final-push",
-   "bullets": [
-    "Trump and top Republican officials are orchestrating a coordinated campaign to overturn the 2026 midterm results, including false claims of non‑citizen voting, targeting opponents, and threatening Democratic election officials with criminal prosecution.",
-    "The Justice Department is allegedly violating its own policies by trying to influence state election administration and arguing courts that the election isn’t legitimate unless Trump wins.",
-    "White House officials have not ruled out deploying military, federal law enforcement, or armed ICE agents at polls, a move the author says would be illegal but reflects a last‑ditch escalation to rig the vote."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029170001.3.f0925080c9c6dac4@mg-d1.substack.com",
-   "newsletter": "Roy Cooper",
-   "pub": "roycoopernc",
-   "subject": "I need your help",
-   "date": "2026-10-29T10:00-07:00",
-   "url": "https://roycoopernc.substack.com/p/i-need-your-help",
-   "bullets": [
-    "Roy Cooper urges $5 donations to meet a $5 million goal to counter Trump and JD Vance rallies in North Carolina, claiming their presence fuels GOP attacks before the election.",
-    "He warns that without sufficient funds, his campaign risks losing the Senate seat to the GOP, citing recent rallies by Trump and Vance alongside opponent Michael Whatley."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029164128.3.88d36de16620f1fb@mg-d1.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Power of Trump Compels Them",
-   "date": "2026-10-29T09:41-07:00",
-   "url": null,
-   "bullets": [
-    "Trump’s influence has reshaped American voters, making a return to pre‑Trump politics unlikely, as shown by PRRI data on shifting attitudes toward Christian nationalism.",
-    "Christian nationalism is defined as a nationalist ideology disguised as Christianity, and 48% of Americans view it unfavorably, but support has risen among white non‑evangelical Protestants, white Catholics, and Jews, while falling among Hispanic and black Protestants."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029143805.3.8898b87d0674adc3@mg-d0.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Admin Pushes Gender-Swapping Harry Potter Fanfic",
-   "date": "2026-10-29T07:38-07:00",
-   "url": null,
-   "bullets": [
-    "The Trump‑era Department of Education’s X account promoted a gender‑swapped Harry Potter fanfic, depicting Draco Malfoy as a girl, echoing the right’s “Malfoid” meme."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029132825.3.9a9eef2bcec9eb18@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Is This Heaven? No, It’s the Midterms.",
-   "date": "2026-10-29T06:28-07:00",
-   "url": null,
-   "bullets": [
-    "Trump’s fraud narrative is being echoed globally, with Israel’s Netanyahu alleging a stolen election and Brazil’s Flávio Bolsonaro briefly claiming a presidential win before retracting it under Trump’s silence\",\"The Milwaukee Brewers won the World Series despite a small market and modest payroll, while a Hart Research poll shows Louisiana Senate race between Trump‑backed Julia Letlow and Democrat Jamie Davis now within 4 points, prompting a last‑minute Trump TeleRally\",\"Pentagon Secretary Pete Hegseth dismissed Lt. Gen. Brett Sylvia, the fifth senior Army officer ousted this year, amid speculation of a renewed Iran war and heightened midterm stakes for controlling U.S. military policy"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029120337.3.3754c5b674a4d1fc@mg-d0.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "When I walked off the debate stage",
-   "date": "2026-10-29T05:03-07:00",
-   "url": "https://chrispappasnh.substack.com/p/five-days-one-senate-seat-everything",
-   "bullets": [
-    "Chris Pappas urges a $15 donation as his New Hampshire Senate race against John Sununu, backed by Donald Trump and $66 million in Republican dark money, nears the final five days before Election Day.",
-    "He highlights his stance to protect Social Security and refuses corporate PAC money, framing the contest as pivotal for Democratic control of the Senate."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029115644.3.ce0019210f83cd95@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Will the AI Investment Splurge Last?",
-   "date": "2026-10-29T04:56-07:00",
-   "url": "https://paulkrugman.substack.com/p/will-the-ai-investment-splurge-last",
-   "bullets": [
-    "A Columbia Business School projection says AI spending will be the largest U.S. investment boom ever as a share of GDP, but Krugman predicts it will stall due to financing limits and borrowing costs rising as lenders grow wary, evidenced by soaring CDS spreads for firms like Coreweave and Oracle.",
-    "Public opposition to data centers—majority of Americans oppose new sites and local permits are increasingly denied, with New York imposing a one‑year moratorium and Oracle’s Project Jupiter pipeline repeatedly blocked—adds a political wall to the AI investment surge."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029113712.3.3b3b87fb5bbaf80a@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "🌻 Dems Are ‘Bleeding’ Team Trump in This Deep-Red State – and Republicans Are Livid",
-   "date": "2026-10-29T04:37-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/dems-are-bleeding-team-trump-in-this",
-   "bullets": [
-    "Republicans fear a disastrous loss in Kansas, where Democrat Adam Hamilton is closing in on Trump‑backed Sen. Roger Marshall, a potential bellwether for a 2026 blue wave despite Trump’s 16‑point 2024 win.",
-    "If Kansas flips, GOP insiders expect intense intra‑party blame‑games targeting Trump advisers like Susie Wiles and James Blair, while even a Marshall win may still signal deeper damage to the party’s future."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 72,
-  "total": 379
+  "shown": 73,
+  "total": 374
  },
  "brief_status": {
-  "tried": "2026-11-28T19:50-08:00",
-  "ok": true
+  "tried": "2026-11-29T13:51-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
