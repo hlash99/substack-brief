@@ -1,19 +1,17 @@
 {
- "updated": "2026-11-29T13:51-08:00",
+ "updated": "2026-11-29T20:20-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Biden administration’s fiscal recklessness is finally catching up, with Trump’s tax cuts, tariffs and spending pushing Social Security toward insolvency and creating an affordability crisis for younger Americans (Mona Charen, The Bulwark).",
-   "Trump’s revival of “Liberation Day” tariffs—despite Supreme Court setbacks—has raised U.S. import taxes to about 7%, three times pre‑2025 levels, and is a key factor in the midterm backlash that saw Democrats claim a mandate to roll them back (Paul Krugman).",
-   "In the wake of the midterms, a Republican congresswoman unseated a long‑time incumbent in a Trump‑leaning district, signaling a shift toward candidates who prioritize constituent outreach over party loyalty (Bulwark Takes).",
-   "The pro‑Israel lobby’s influence remains deep, with House Speaker Jeffries receiving over $1.7 million from AIPAC and other groups, while Israeli forces continue to target UN and MSF personnel in Gaza, raising international concerns (Zeteo).",
-   "The Democratic Party is tightening debate rules to ban super PACs and dark money, but skepticism remains over enforceability as the DNC prepares for the 2027 primary season (Dan Pfeiffer, The Message Box).",
-   "Amid rising AI fears, tech giants face scrutiny over recursive self‑improvement, while Nvidia’s CEO is under investigation for alleged ties to Chinese intelligence, highlighting growing tensions between innovation and national security (Doomberg, The Bulwark)."
+   "The fallout from Trump’s economic crusade is dominating the agenda, with his crypto token crashing, renewed tariff pushes, and a looming fiscal crisis highlighted by The Bulwark, Paul Krugman, and Mona Charen.",
+   "Midterm losses have reshaped both parties: Republicans scramble over leadership and messaging while Democrats celebrate a broad new bench and plan to roll back Trump‑era policies (The Bulwark, Dan Pfeiffer – The Message Box).",
+   "Pro‑Israel influence and its political ramifications are under scrutiny, from AIPAC’s backing of Hakeem Jeffries to NBC’s ad controversy and Zeteo’s deep‑dive on media bias (Zeteo, The Bulwark).",
+   "National security narratives are shifting as the Jensen Huang espionage case and Russia‑Ukraine dynamics expose intelligence gaps tied to the Trump administration (Marc & Michael, The Bulwark).",
+   "Cultural and media experiments are expanding reach: The Bulwark’s new free streaming channel and Zeteo’s Black‑Friday subscription sale aim to grow audiences amid a polarized news environment (The Bulwark, Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261127000051.3.660e9d8a38c426b5@mg2.substack.com",
    "20261127123528.3.4950e8f7041d536e@mg-d1.substack.com",
    "20261127133044.3.3db963089cb8712d@mg-d0.substack.com",
    "20261127140347.3.7418c3bc8a036855@mg-d1.substack.com",
@@ -42,12 +40,85 @@
    "20261129123054.3.294d1b5b2f6b1597@mg2.substack.com",
    "20261129150324.3.f62c6acf96ca6697@mg2.substack.com",
    "20261129192829.3.459b0a39696bd412@mg-d0.substack.com",
-   "20261129202315.3.1e4463d75ba2f689@mg2.substack.com"
+   "20261129202315.3.1e4463d75ba2f689@mg2.substack.com",
+   "20261129214534.3.744d77ae910f0ddf@mg2.substack.com",
+   "20261130000806.3.4b3a2a14d7bdbc7a@mg-d0.substack.com",
+   "20261130010530.3.7f033c3b8de3e837@mg2.substack.com",
+   "20261130013047.3.f41a364868e110db@mg-d0.substack.com",
+   "20261130040051.3.71f85f980196d4cb@mg2.substack.com"
   ],
-  "updated": "2026-11-29T13:51-08:00",
+  "updated": "2026-11-29T20:20-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261130040051.3.71f85f980196d4cb@mg2.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "The Trump Crypto Empire Is Falling Apart",
+   "date": "2026-11-29T20:00-08:00",
+   "url": "https://www.thebulwark.com/p/the-spectacular-collapse-of-trumps",
+   "bullets": [
+    "Sam Stein and Catherine Rampell report that the Trump family's flagship crypto token dropped 50% in a single day, after a cumulative 90% loss since its peak.",
+    "They note Trump’s claim that his administration fabricated economic data, citing economist Kevin Hassett’s public support for the conspiracy.",
+    "The hosts also argue that Stephen Miller’s tightened visa rules are damaging U.S. businesses and endangering rural hospitals."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130013047.3.f41a364868e110db@mg-d0.substack.com",
+   "newsletter": "Marc & Michael - Reporter and The Spy",
+   "pub": "thebulwark",
+   "subject": "Reporter and the Spy Tear Apart the Jensen Huang Defense",
+   "date": "2026-11-29T17:30-08:00",
+   "url": "https://www.thebulwark.com/p/rats-episode-2-members",
+   "bullets": [
+    "Marc and Michael argue that the Jensen Huang espionage scandal is being mischaracterized, linking it to broader intelligence failures that intensified under the Trump administration.",
+    "They assess Russia’s war in Ukraine, warning that dwindling Western support could shift strategic balances and reshape the conflict’s political trajectory.",
+    "Michael reviews Robert Pattinson’s casting as James Bond while Marc explains the symbolic importance of his watch in the upcoming films."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130010530.3.7f033c3b8de3e837@mg2.substack.com",
+   "newsletter": "Douglas Macgregor from Warrior Diplomacy Substack",
+   "pub": "macgregorwarrior",
+   "subject": "President’s get the Wars they Deserve",
+   "date": "2026-11-29T17:05-08:00",
+   "url": "https://macgregorwarrior.substack.com/p/presidents-get-the-wars-they-deserve",
+   "bullets": [
+    "The author argues that presidents, like LBJ, often heed compliant generals and pursue unrealistic war aims, citing Trump’s pursuit of regime change, denuclearization, and annihilation of Iran despite military counsel warning of futility.",
+    "He questions what political‑military objective Trump truly seeks—whether a limited bombing, a ground invasion in the Gulf, or even tactical nuclear strikes—to avoid humiliation in a Middle Eastern conflict."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130000806.3.4b3a2a14d7bdbc7a@mg-d0.substack.com",
+   "newsletter": "Lauren Egan - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Van Hollen Tells The Bulwark Why He Thinks Schumer’s Gotta Go",
+   "date": "2026-11-29T16:08-08:00",
+   "url": "https://www.thebulwark.com/p/senator-chris-van-hollen-tells-the-bulwark-why-he-thinks-chuck-schumer-majority-leader-gotta-go",
+   "bullets": [
+    "Sen. Chris Van Hollen says Senate Democrats want to overhaul their caucus culture and give rank‑and‑file members, especially freshmen, real input on the agenda, arguing the current system lets the majority leader block bipartisan bills.",
+    "He claims the midterm results reflect a rejection of Democratic leadership and that at least fifteen colleagues already support his challenge to Sen. Chuck Schurmer’s bid for another term as majority leader.",
+    "Van Hollen argues that revising Senate rules to allow committee‑passed bipartisan legislation to reach the floor is essential for the 2027‑2028 Congress, contrasting his collaborative style with Schumer’s centralized approach."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261129214534.3.744d77ae910f0ddf@mg2.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "The Midterms Ended an Entire Era of American Politics. What’s Next? | Bulwark on Sunday",
+   "date": "2026-11-29T13:45-08:00",
+   "url": "https://www.thebulwark.com/p/the-midterms-ended-an-entire-era",
+   "bullets": [
+    "Sarah Longwell and Bill Kristol argue that after the 2026 midterms, Republicans face a daunting path to the 2028 presidential nomination, questioning what Marco Rubio can offer and how JD Vance will market himself to a electorate that just rejected his administration’s agenda.",
+    "They contend Democrats now have a broader political map, a deep bench of talent, and an opportunity to showcase effective governance, urging a focus on battles worth fighting and reassessing threats to American democracy in light of the midterm outcomes."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261129202315.3.1e4463d75ba2f689@mg2.substack.com",
    "newsletter": "Prem Thakker | Zeteo",
@@ -5072,56 +5143,14 @@
     "Krugman attributes the surge to Trump's policies, first tariffs and now war, coining the term 'Trumpflation' for the inflationary impact."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261030012259.3.e4017c215675cfe9@mg-d0.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Companies That Cozied Up to Trump Brace for a Reckoning",
-   "date": "2026-10-29T18:22-07:00",
-   "url": null,
-   "bullets": [
-    "Corporations that courted Trump—offering gifts, donations, equity stakes, and legal assistance—did so to secure favorable treatment, ignoring constitutional and market rule violations.",
-    "With Democrats poised to regain a congressional chamber and wield subpoena power, firms like oil companies face investigations for illegal actions such as facilitating Russian diesel imports under Trump pressure.",
-    "Rampell argues that restoring the rule of law will require not only punishing these corporate collaborators but also reshaping incentives to deter future capitulation."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030000819.3.4a1c54781dabebe6@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Vivek Ramaswamy Pulls His Disturbing Ad After ‘Our Numbers Cratered’",
-   "date": "2026-10-29T17:08-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/vivek-ramaswamy-pulls-his-disturbing-ad",
-   "bullets": [
-    "Ohio GOP gubernatorial nominee Vivek Ramaswamy halted his controversial “rapist protector mom” ad after internal GOP polling showed his support dramatically fell, prompting calls from party leaders.",
-    "The ad, initially defended by Trump and JD Vance, sparked outrage among Ohio Republicans who feared it would damage other GOP candidates on the ticket.",
-    "Ramaswamy’s campaign had planned to spend millions on the ad, but staff received relentless pleas from conservatives to pull it, leading to its removal."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261029235737.3.9b4b982e6f6c16cd@mg2.substack.com",
-   "newsletter": "Jon Ossoff",
-   "pub": "ossoff",
-   "subject": "About our rally with President Obama",
-   "date": "2026-10-29T16:57-07:00",
-   "url": "https://ossoff.substack.com/p/about-our-rally-with-president-obama",
-   "bullets": [
-    "Jon Ossoff says he and President Obama rallied thousands in Atlanta to oppose the Trump administration and his GOP opponent Mike Collins as Georgia voting intensifies",
-    "He urges supporters to donate via ActBlue, noting MAGA has spent tens of millions to defeat him but claims they previously won and can do it again"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 73,
-  "total": 374
+  "shown": 75,
+  "total": 376
  },
  "brief_status": {
-  "tried": "2026-11-29T13:51-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-11-29T20:20-08:00",
+  "ok": true
  }
 }
