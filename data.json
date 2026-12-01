@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:20-08:00",
+ "updated": "2026-11-30T20:48-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -51,6 +51,193 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261201043030.3.a13ba43bc4702ed7@mg-d1.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "The Trio Discovers the Incredible World of the Austin Young Republicans",
+   "date": "2026-11-30T20:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-trio-discovers-the-incredible",
+   "bullets": [
+    "Tim Miller, Will Sommer and Sam Stein expose the Austin Young Republicans’ chairman staging presidential-style swearing‑in ceremonies, purging rivals and fostering a personality cult around a Trump shrine.\nA rival candidate is even campaigning with a cello, highlighting the bizarre power struggles within the young Texas GOP.\nMAGA’s latest culture‑war target is the Macy’s Thanksgiving Day Parade, and Miller warns Anthony Constantino he isn’t going anywhere."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261201024339.3.da742620c325157f@mg-d0.substack.com",
+   "newsletter": "George Conway - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "David Frum: Trump’s Midterm Collapse is a Catastrophe for the GOP",
+   "date": "2026-11-30T18:43-08:00",
+   "url": "https://www.thebulwark.com/p/david-frum-trumps-midterm-collapse",
+   "bullets": [
+    "Conway and Frum argue the 2024 midterm losses will deprive the GOP of a generation’s political power, eroding its ability to shape policy for decades.",
+    "They note Trump‑aligned successors are increasingly distancing themselves from him, signaling a split within the party as Trump pursues personal power over national interests.",
+    "The duo warns the Nvidia scandal could have deeper political ramifications, potentially accelerating Republican decline and challenging efforts to restore institutional integrity after Trump’s exit."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261201024226.3.8f0774bf3484315e@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
+   "date": "2026-11-30T18:42-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/rubio-owns-trumps-nvidia-scandal",
+   "bullets": [
+    "The newsletter claims Rubio, long portrayed as a moderate, authored a secret memo warning Trump about Chinese espionage linked to Nvidia CEO Jensen Huang, but Trump dismissed it to protect Huang.",
+    "It argues Rubio is equally complicit in the “Nvidia scandal,” describing him as a loyal company man for Trump’s alleged corruption rather than a potential whistle‑blower.",
+    "Sources cited say Trump advisers and Republican allies laughed at the notion Rubio might resign, indicating internal mockery of any accountability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261201010147.3.ebdbcbc50faf3623@mg-d1.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Caviar, Camels, and Doha Nights: MAGA Influencers Feud Over Grand Prix Trip",
+   "date": "2026-11-30T17:01-08:00",
+   "url": "https://www.thebulwark.com/p/caviar-camels-and-doha-nights-maga-influencers-feud-grand-prix-qatar",
+   "bullets": [
+    "Emily Wilson and Raquel Debono spent a $25,000-plus trip to Qatar’s Formula 1 Grand Prix, posting lavish photos of Qatar Airways seats, backstage passes, Akon and Flo Rida shows, and caviar sushi.",
+    "Critics claim Qatar’s government or a business front paid the influencers to produce positive coverage, prompting right‑wing activist Laura Loomer to call for a crackdown on Qatari influence in America.",
+    "Debono responded to Loomer’s accusations in a “Real Housewives of Doha”‑style video, defending her trip and accusing Loomer of hypocrisy."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130230507.3.95e25b5ab8b14b21@mg2.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Jared Kushner’s Repulsive Interview Sent Bill Kristol Over the Edge",
+   "date": "2026-11-30T15:05-08:00",
+   "url": "https://www.thebulwark.com/p/bill-kristol-what-is-vance-up-to",
+   "bullets": [
+    "Vice President Mike Pence’s unannounced Palm Beach golf trip with Trump sparked Bill Kristol’s alarm, prompting speculation that the meeting could involve Iran policy or a potential resignation of Secretary of State Antony Blinken.",
+    "Jared Kushner repeatedly parrots Putin’s talking points, while the administration celebrates the dismantling of USAID, deepening a split over China policy within the right and prompting calls for Democrats to abandon brand‑driven rhetoric."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130213037.3.271ad774e759a31c@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Is God Making a Comeback on the Left?",
+   "date": "2026-11-30T13:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/is-god-making-a-comeback-on-the-left",
+   "bullets": [
+    "Across Europe and North America, Gen Z is increasingly believing in God or spiritual concepts, with UK 18‑24‑year‑olds reporting only 36% disbelief in August 2026, down from 46% in February 2020.",
+    "The religious revival spans the political spectrum: left‑leaning figures such as Texas Senator‑elect James Talarico, NYC Mayor Zohran Mamdani, anti‑Zionist Jews, and Pope Leo XIV are adopting Christian, Islamic, Jewish, and progressive Catholic practices to support migrant justice and solidarity with Palestine.",
+    "Alternative spiritualities like astrology are gaining traction, with astrologers Chani Nicholas and Jessica Lanyadoo linking astrology to anti‑capitalist, collectivist politics and critiquing individualistic wellness narratives."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130210904.3.9c4f92cd1d8ad5e2@mg-d1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "’Tis the season to give a damn. We come bearing gifts…🎁",
+   "date": "2026-11-30T13:09-08:00",
+   "url": "https://www.thebulwark.com/p/tis-the-season-to-give-a-damn-we",
+   "bullets": [
+    "New annual Bulwark+ members receive a free, limited‑edition 2026 Bulwark holiday ornament, available only to U.S. paid annual subscribers while supplies last.",
+    "The ornament is part of a promotion that also grants members exclusive newsletters, podcasts, and community access to support independent journalism and democratic accountability.",
+    "Delivery is not guaranteed before Christmas and the offer is non‑transferable, with no cash value, limited to one per customer."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130191751.3.f165474f9e39a098@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Town Hall Q&A: An Insider’s Look at Israel’s Violence Against Palestinians",
+   "date": "2026-11-30T11:17-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/town-hall-q-and-a-an-insiders-look",
+   "bullets": [
+    "Prem invites a town hall on Dec 1 at 1 pm ET featuring Jasper Nathaniel, who was violently attacked by Israeli settlers in the West Bank in October, and Dr. Hassan Jabareen, a 30‑year‑old legal advocate for Palestinian rights in Israel."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130190239.3.924bca3a3de9849d.kqslemc0@mg1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "💬 New thread from Joe Perticone",
+   "date": "2026-11-30T11:02-08:00",
+   "url": null,
+   "bullets": [
+    "Senate will vote by secret ballot tomorrow for majority leader, choosing between Chuck Schumer and Chris Van Hollen."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130173209.3.886a31f0ea3d2823@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Bush Line. And the *Other* Bush Line.",
+   "date": "2026-11-30T09:32-08:00",
+   "url": "https://www.thebulwark.com/p/the-bush-line-and-the-other-bush",
+   "bullets": [
+    "Sarah and Bill argue the Democrats’ top task post‑midterms is to keep Donald Trump politically toxic, warning that if he remains near the “Bush Line™” by 2028 the GOP nomination will become untenable.",
+    "They note there are actually two distinct “Bush Lines,” each carrying ambiguous implications for future Republican strategies, complicating the narrative of a single sacrificial‑lamb scenario."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130153027.3.25f2293720162be8@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "📢 LAST CHANCE To Save 50% at Zeteo!! Cyber Monday",
+   "date": "2026-11-30T07:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/last-chance-to-save-50-cyber-monday",
+   "bullets": [
+    "Zeteo’s Cyber Monday sale ends at midnight on 2026-11-30, offering a final 50% discount on paid subscriptions.",
+    "The discounted subscription grants full access to daily reporting, newsletters, original shows, exclusive podcasts with Mehdi, award‑winning documentaries, and live Q&As."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130142650.3.af8685d0f5ac941a@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Aides Lie. He Just Brags.",
+   "date": "2026-11-30T06:26-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-aides-lie-he-just-brags-hassett-nvidia-huang-china-pressure-chips",
+   "bullets": [
+    "The far‑right won Spain’s election, paving the way for mainstream conservative Alberto Núñez Feijóo as prime minister, while Marine Le Pen leads France’s April presidential race.",
+    "Kevin Hassett, Trump’s NEC director, repeatedly defended the president’s pressure on Nvidia’s board to reinstate CEO Jensen Huang, despite Trump’s own bragging and contradictory statements about chip transfers to China.",
+    "Vice President JD Vance’s surprise golf round with Trump in Florida sparked speculation about a possible upcoming military strike on Iran, but Trump told Axios he has not given Netanyahu a green light for new attacks."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130120132.3.c762ab09eeca7665@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Trump Undercut Iran Starlink Attack Denials – and Showed the Need to Rein in Musk",
+   "date": "2026-11-30T04:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-undercut-iran-starlink-attack",
+   "bullets": [
+    "Donald Trump said the Washington Post’s claim that Iran used SpaceX’s Starlink to attack U.S. forces early in the war was “possible,” contradicting Pentagon spokesperson Sean Parnell and an angry SpaceX statement that the story was false.",
+    "The Post cited anonymous sources saying six U.S. service members killed in a March 1 drone strike in Kuwait were aided by Iranian use of Starlink, and that the U.S. military was using the militarized Starshield service on a cheaper plan.",
+    "Democrats preparing to take Congress in January 2027, including Rep. Jim Himes and Sen. Andy Kim, vowed to subpoena Musk and demand oversight of Starlink’s alleged misuse in Iran."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261130112223.3.e0977d9303469dfd@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "American Hunger Games",
+   "date": "2026-11-30T03:22-08:00",
+   "url": "https://paulkrugman.substack.com/p/american-hunger-games",
+   "bullets": [
+    "The 2025 One Big Beautiful Bill’s SNAP restrictions have already cut 5.7 million participants—2 million of them children—far exceeding the CBO’s 2.4 million estimate.",
+    "SNAP serves 42 million Americans at a cost of $103 billion in FY2025 (about 1/16 of Social Security), with average benefits of $190/month, yet overpayments total only $10 billion, dwarfed by the $600 billion tax gap.",
+    "Research by Hilary Hoynes and Diane Schanzenbach shows childhood SNAP participation yields long‑term health and productivity gains, effectively paying for itself through higher future tax revenues."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261130040051.3.71f85f980196d4cb@mg2.substack.com",
    "newsletter": "Bulwark Takes",
@@ -4924,233 +5111,15 @@
     "The episode illustrates how political constraints, not geology, now dominate Venezuelan oil output and highlights the shifting molecular definition of oil as diluent availability becomes a production bottleneck."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261031000103.3.e59c73fa8ca8f135@mg-d1.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "About Karoline Leavitt",
-   "date": "2026-10-30T17:01-07:00",
-   "url": "https://chrispappasnh.substack.com/p/about-karoline-leavitt-d33",
-   "bullets": [
-    "John Sununu leads in NH polls with $67 million GOP spend, threatening to flip the Senate seat and boost Trump’s agenda; Chris Pappas urges $10‑$15 donations to keep the seat open.",
-    "Pappas contrasts his service‑focused record—lower drug costs, veterans’ benefits, small‑biz support, reproductive freedom, Medicare/Social Security—with Karoline Leavitt’s MAGA‑oriented, media‑centric campaign that New Hampshire voters rejected in 2022.",
-    "He warns that a GOP win would cement Trump’s Senate control and undermine New Hampshire’s independent, community‑focused politics, urging urgent grassroots funding to preserve the state’s values."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030231430.3.65c7dc406fa561e9@mg-d1.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "BURN MAGA TO THE GROUND",
-   "date": "2026-10-30T16:14-07:00",
-   "url": null,
-   "bullets": [
-    "The Secret Podcast episode features JVL’s complaints, Sarah’s solutions, poll analysis, and a surprise segment, available exclusively to Bulwork+ members."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030230056.3.6085a0b68717de28@mg2.substack.com",
-   "newsletter": "This Week in Democracy",
-   "pub": "zeteo",
-   "subject": "This Week in Democracy – Week 93: Trump Targets El-Sayed, California Voters, and a Familiar Foe Ahead of Midterms",
-   "date": "2026-10-30T16:00-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-93-trump",
-   "bullets": [
-    "Trump’s Justice Department charged former FBI Director James Comey with two Espionage Act counts, marking his third indictment in 13 months, while a grand jury declined to indict former aide Cassidy Hutchinson over Jan. 6 testimony.",
-    "The administration issued over 100 subpoenas to obtain voting records in at least 13 states, expanded a criminal probe into California voters, and warned all 50 states that election officials could face prosecution for violating federal election laws.",
-    "Trump threatened to cancel the Alaska Senate election, called Democratic nominee Mary Peltola a target, and ordered the mass expulsion of more than 150 Afghan immigrants from Louisiana to Pakistan, risking persecution for some."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030222239.3.f044db72c332a6c0@mg-d0.substack.com",
-   "newsletter": "Jon Ossoff",
-   "pub": "ossoff",
-   "subject": "Please",
-   "date": "2026-10-30T15:22-07:00",
-   "url": "https://ossoff.substack.com/p/please",
-   "bullets": [
-    "Senator Jon Ossoff asks recipients to donate $10‑$50 to his 2026 reelection campaign via ActBlue, emphasizing it’s a grassroots effort without corporate PAC or lobbyist money",
-    "He frames the contribution as a decisive rebuke to the MAGA movement and a way to protect the future of the Republic"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030202708.3.04e1ce531b0d31a7@mg-d1.substack.com",
-   "newsletter": "Pete Buttigieg",
-   "pub": "petebuttigieg",
-   "subject": "What’s Really at Stake in New Hampshire?",
-   "date": "2026-10-30T13:27-07:00",
-   "url": "https://petebuttigieg.substack.com/p/whats-really-at-stake-in-new-hampshire",
-   "bullets": [
-    "Buttigieg argues that rising living costs in New Hampshire are driven by the Trump‑Vance administration and Governor Kelly Ayotte, urging voters to elect candidates who will lower expenses and block that agenda",
-    "He endorses Congressman Chris Pappas for Senate and state candidates Stefany Shaheen, Maggie Goodlander, and Cinde Warmington, noting Pappas’s race will determine Senate control",
-    "He urges viewers to watch his recap video, comment, and vote on November 3 to support these candidates"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030194901.3.6837e084237d0da6@mg-d0.substack.com",
-   "newsletter": "Sonny Bunch - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Patrick Stewart, R.I.P.",
-   "date": "2026-10-30T12:49-07:00",
-   "url": null,
-   "bullets": [
-    "Patrick Stewart’s 2023 memoir *Making It So* mixes humor with reflections on his Shakespearean roots and iconic roles as Captain Picard and Professor X, underscoring his lasting cultural impact.",
-    "Texas denied a $128,000 state film grant to *Elastic Hearts* because it tackled abortion, illustrating how political leaders use arts incentives to enforce ideological compliance, a pattern echoed in other states’ tax‑credit controversies.",
-    "The newsletter recommends the darkly comic *Wild Horse Nine*—a Martin McDonagh film starring John Malkovich as a CIA assassin grappling with mortality—as a standout recent release."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030183747.3.387433a9bffa9c62@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "We Need to Nationalize the AI Companies",
-   "date": "2026-10-30T11:37-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/we-need-to-nationalize-the-ai-companies",
-   "bullets": [
-    "Anthropic proposes a draft AI regulation that would allow a model to cause up to 50 deaths or $1 billion in damage before regulators intervene, arguing these thresholds are “sensible policies” for Congress.",
-    "Senior Anthropic researcher Evan Hubinger publicly stated a >10% chance that AI could kill all humans within a decade, sparking criticism from former employee Jacob Coxon who warned that AI firms are “gambling with our lives.”",
-    "Critics claim such apocalyptic predictions are marketing tactics to inflate an AI bubble, suggesting the industry may be building an extinction‑level threat while also engaging in routine fraud."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030164309.3.fa9916d8d6ac7746@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Stop Whining. Just Win.",
-   "date": "2026-10-30T09:43-07:00",
-   "url": null,
-   "bullets": [
-    "Mary Peltola’s campaign added a second candidate named Dan Sullivan to the Alaska Senate ballot, prompting Republican lawsuits and calls for her removal, though the tactic is legal under Alaska’s ranked‑choice voting system.",
-    "Republicans, including national elected officials and President Trump, claim the move is dishonest and demand Peltola be prosecuted or not seated, despite no evidence it violates election law.",
-    "The author argues the controversy is a partisan character attack, noting Republicans previously accepted hardball tactics like DeSantis’s gerrymandering, and urges conservatives to stop whining."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030150229.3.885e7020011653a3@mg-d0.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "This Progressive is Vying to Become Florida’s First Black Senator on Tuesday",
-   "date": "2026-10-30T08:02-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/angie-nixon-florida-senate-race",
-   "bullets": [
-    "Progressive Angie Nixon, endorsed by Barack Obama, is running to become Florida’s first Black senator and the first Democrat to win a Senate seat there since 2012, but polls show her trailing incumbent Republican Ashley Moody by several points.",
-    "Nixon’s platform includes Medicare for All, abolishing ICE, and raising the federal minimum wage, while she accuses Moody of sending people to harass her staff and refusing to debate her.",
-    "In the interview she addresses mischaracterizations of her Cuba comments, attacks by far‑right activist Laura Loomer, her recent DSA membership, and hints at possibly leaving the Democratic Party after the election."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030143536.3.4a03f76408662f00@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "What Texas Trump Voters Really Think of Elon Musk’s Ads",
-   "date": "2026-10-30T07:35-07:00",
-   "url": null,
-   "bullets": [
-    "Elon Musk has spent $190 million on ads supporting Texas Attorney General Ken Paxton, attacking opponents like James Talarico and a state senator’s husband with claims about gender and Christianity.",
-    "Focus groups of 2024 Trump voters who disapprove of Trump’s performance were convened to gauge whether Musk’s spending would help Paxton win a Senate seat.",
-    "The newsletter hints that the results of these focus groups will reveal whether the ads are effective, but no definitive outcome is yet reported."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030140231.3.99aac543079c694a@mg2.substack.com",
-   "newsletter": "Roy Cooper",
-   "pub": "roycoopernc",
-   "subject": "From last July to the final weekend",
-   "date": "2026-10-30T07:02-07:00",
-   "url": "https://roycoopernc.substack.com/p/from-last-july-to-the-final-weekend",
-   "bullets": [
-    "Since early voting began, Roy Cooper’s campaign and volunteers have contacted over 619,000 North Carolina voters and are urging a final push before the November 3 election.",
-    "Tomorrow is the last day for in‑person early voting and same‑day registration in NC; polls open Tuesday 6:30 am‑7:30 pm, with links provided for sites.",
-    "The campaign asks supporters to donate $5 to fund final organizing efforts to flip the Senate seat."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030133217.3.1294fadb45949a7c@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Top Campaign Issue of the Decade Has Vanished",
-   "date": "2026-10-30T06:32-07:00",
-   "url": null,
-   "bullets": [
-    "The Supreme Court’s 2022 Roe v. Wade reversal has pushed abortion back to state politics, but both parties have largely dropped abortion messaging in 2024 midterms, focusing instead on cost‑of‑living and other culture‑war issues; Democrats cite affordability as a unifying theme, while Republicans avoid rally‑round pro‑life messaging after Trump’s pivot to other issues.",
-    "AdImpact and Adsmom data show Democratic abortion ad spend fell four‑fold in 2024 compared to 2022, and abortion ads ranked 15th out of 26 topics in October, below data centers and climate; Republicans likewise have not used abortion as a midterm rallying point, citing a lack of base motivation and a shift toward trans‑rights controversies."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030130216.3.25ab87614c40f81a@mg-d1.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "A personal note from the campaign trail",
-   "date": "2026-10-30T06:02-07:00",
-   "url": "https://chrispappasnh.substack.com/p/a-personal-note-from-the-campaign-eda",
-   "bullets": [
-    "With only four days left, John Sununu leads New Hampshire Senate polls after GOP spends over $67 million on ads and airwaves.",
-    "Chris Pappas urges supporters to donate $10‑$15 now to close the gap and keep New Hampshire blue in a race he says could decide the Senate majority.",
-    "He emphasizes grassroots outreach across community centers and town events, arguing every door knock and contribution is crucial as the race tightens."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030113135.3.936e9617bcba8f55@mg2.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Why I Am Thanking Bill and Hillary Clinton Today 🙏🏽",
-   "date": "2026-10-30T04:31-07:00",
-   "url": "https://open.substack.com/pub/zeteo/p/why-i-am-thanking-bill-and-hillary",
-   "bullets": [
-    "Bill and Hillary Clinton publicly condemned Republican anti‑Muslim attacks on Democratic Senate candidate Abdul El‑Sayed in Michigan, calling out fear‑mongering and bigotry.",
-    "The author criticizes centrist Democrats—Haley Stevens, Josh Gottheimer, John Fetterman, Nancy Pelosi, Chuck Schumer, Kirsten Gillibrand—for remaining silent or even supporting anti‑Muslim rhetoric despite the GOP’s campaign against El‑Sayed.",
-    "Midterm stakes are high as the author urges Democrats to match the Clintons’ defense of religious tolerance and reject the GOP’s Islamophobic tactics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030105943.3.6c6f68d6d8851c69@mg-d1.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "I Love Election Nights (Yes, Really)",
-   "date": "2026-10-30T03:59-07:00",
-   "url": "https://open.substack.com/pub/messagebox/p/i-love-election-nights-yes-really",
-   "bullets": [
-    "Dan Pfeiffer says he actually enjoys election nights, viewing them as the payoff for campaign work and a chance to test poll predictions against real results",
-    "He offers paid subscribers an election‑night guide, rapid poll‑response analysis, a live Substack chat, a post‑mortem Wednesday piece, and deeper post‑election coverage, with a 20% annual discount",
-    "He predicts a strong Democratic showing and hopes Donald Trump faces a decisive defeat"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261030103117.3.94a2a37ef5431e68@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Trumpflation and Travel",
-   "date": "2026-10-30T03:31-07:00",
-   "url": "https://paulkrugman.substack.com/p/trumpflation-and-travel",
-   "bullets": [
-    "A chart of the Fed's preferred inflation gauge shows a sharp rise, marking the last major data point before the midterms.",
-    "Krugman attributes the surge to Trump's policies, first tariffs and now war, coining the term 'Trumpflation' for the inflationary impact."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 75,
-  "total": 376
+  "shown": 77,
+  "total": 374
  },
  "brief_status": {
-  "tried": "2026-11-29T20:20-08:00",
-  "ok": true
+  "tried": "2026-11-30T20:48-08:00",
+  "ok": false,
+  "note": "provider error"
  }
 }
