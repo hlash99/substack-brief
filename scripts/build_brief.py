@@ -73,6 +73,25 @@ OPENLLM_PROVIDERS = [
 ]
 
 
+def live_models(prov, key):
+    """Drop configured models the provider no longer serves (ids get retired),
+    by asking its /models endpoint. Any failure there keeps the list as is."""
+    try:
+        r = requests.get(prov["url"].replace("/chat/completions", "/models"),
+                         headers={"Authorization": "Bearer " + key}, timeout=20)
+        served = {m.get("id") for m in r.json().get("data", [])} if r.status_code == 200 else set()
+    except Exception:
+        served = set()
+    if not served:
+        return prov["models"]
+    keep = [m for m in prov["models"] if m in served]
+    gone = [m for m in prov["models"] if m not in served]
+    if gone:
+        print(f"{prov['name']}: retired model(s) skipped: {', '.join(gone)} · "
+              f"served: {', '.join(sorted(served))}", file=sys.stderr)
+    return keep or prov["models"]
+
+
 def model_body(model):
     m = model.lower()
     if "gpt-oss" in m:
@@ -141,7 +160,7 @@ def make_llm():
             import anthropic
             client = anthropic.Anthropic()
 
-            def complete(system, user, max_tokens):
+            def complete(system, user, max_tokens, patience=None):
                 global LAST_PROVIDER
                 m = client.messages.create(model="claude-haiku-4-5-20251001",
                                            max_tokens=max_tokens, system=system,
@@ -157,18 +176,19 @@ def make_llm():
         key = os.environ.get(prov["key"])
         if not key:
             continue
-        for m in prov["models"]:
+        for m in live_models(prov, key):
             cands.append((prov["name"], prov["url"], m, prov.get("headers") or {},
                           model_body(m), key))
     if not cands:
         return None
     state = {"i": 0}
 
-    def complete(system, user, max_tokens):
+    def complete(system, user, max_tokens, patience=45):
+        """patience = most seconds to sit out any one rate-limit wait."""
         global LAST_PROVIDER
-        n = len(cands)
         for attempt in range(6):
             errs, waits = [], []
+            n = len(cands)
             for off in range(n):
                 idx = (state["i"] + off) % n
                 name, url, model, extra, body, key = cands[idx]
@@ -183,8 +203,11 @@ def make_llm():
                     errs.append(str(e))
                 except Exception as e:
                     errs.append(str(e))
-            if waits and len(waits) == n and attempt < 5:
-                time.sleep(min(max(waits), 30) + 0.5)
+            # Back off whenever ANY candidate was merely rate-limited. (This used
+            # to require every candidate to be rate-limited, so one retired model
+            # answering 404 disabled the backoff entirely and calls failed at once.)
+            if waits and attempt < 5 and min(waits) <= patience:
+                time.sleep(min(waits) + 0.5)
                 continue
             break
         raise RuntimeError("all open-LLM candidates failed — " + " | ".join(errs[:4]))
@@ -626,7 +649,10 @@ def main():
                  + " ".join(it.get("bullets", []))[:380] for it in recent]
         status = {"tried": now.isoformat(timespec="minutes"), "ok": False}
         try:
-            out = llm(BRIEF_SYSTEM, f"Today is {now:%Y-%m-%d}.\n" + "\n".join(lines), 600)
+            # the item summaries above can leave the free-tier per-minute quota
+            # spent; the brief is the one call worth waiting a long limit out for
+            out = llm(BRIEF_SYSTEM, f"Today is {now:%Y-%m-%d}.\n" + "\n".join(lines), 600,
+                      patience=120)
             bl = parse_json_loose(out, list) or []
             bl = [b for b in bl if len(b) >= 25][:6]
             # a reply cut off by max_tokens still yields its complete bullets;
