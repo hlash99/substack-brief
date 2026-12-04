@@ -1,56 +1,127 @@
 {
- "updated": "2026-12-04T03:35-08:00",
+ "updated": "2026-12-04T10:41-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The fallout from Trump’s economic crusade is dominating the agenda, with his crypto token crashing, renewed tariff pushes, and a looming fiscal crisis highlighted by The Bulwark, Paul Krugman, and Mona Charen.",
-   "Midterm losses have reshaped both parties: Republicans scramble over leadership and messaging while Democrats celebrate a broad new bench and plan to roll back Trump‑era policies (The Bulwark, Dan Pfeiffer – The Message Box).",
-   "Pro‑Israel influence and its political ramifications are under scrutiny, from AIPAC’s backing of Hakeem Jeffries to NBC’s ad controversy and Zeteo’s deep‑dive on media bias (Zeteo, The Bulwark).",
-   "National security narratives are shifting as the Jensen Huang espionage case and Russia‑Ukraine dynamics expose intelligence gaps tied to the Trump administration (Marc & Michael, The Bulwark).",
-   "Cultural and media experiments are expanding reach: The Bulwark’s new free streaming channel and Zeteo’s Black‑Friday subscription sale aim to grow audiences amid a polarized news environment (The Bulwark, Zeteo)."
+   "The looming Nvidia‑China scandal, implicating Trump, the Justice Department, and senior Republicans, dominates political coverage across Zeteo, The Bulwark, and Paul Krugman.",
+   "Debates over Trump’s loyalty and possible treason, highlighted by Susan Rice, John Harwood, and Zeteo’s \"Is the President a Traitor?\" piece, underscore a deepening crisis of executive accountability.",
+   "Midterm and upcoming 2028 election dynamics—white‑woman swing, Democratic intra‑party battles, and Texas governor‑elect Gina Hinojosa’s border policy shift—are the focus of multiple Bulwark analyses.",
+   "The Gaza conflict’s moral and media fallout, from accusations of genocide to NBC’s ad censorship, is driving intense discussion in Zeteo and Beyond Israelism.",
+   "Tech‑driven security concerns, from AI‑threatened encryption to the Nvidia chip export controversy, are uniting coverage in Zeteo and The Bulwark."
   ],
   "by": "groq",
   "ids": [
-   "20261127123528.3.4950e8f7041d536e@mg-d1.substack.com",
-   "20261127133044.3.3db963089cb8712d@mg-d0.substack.com",
-   "20261127140347.3.7418c3bc8a036855@mg-d1.substack.com",
-   "20261127143118.3.5772f90eb0df03d5@mg-d0.substack.com",
-   "20261127153052.3.2ccf1ec53e0f68b9@mg-d1.substack.com",
-   "20261127160305.3.d57bc03916be56e2@mg2.substack.com",
-   "20261127171406.3.d5a3b795237666fc@mg-d0.substack.com",
-   "20261127171535.3.7d1dee2da1bc1930@mg-d1.substack.com",
-   "20261127190640.3.4675ae55ff1d8334@mg-d1.substack.com",
-   "20261127193918.3.1e6249353b936baa@mg-d1.substack.com",
-   "20261127210118.3.e7616d7cb37c3aa4@mg-d1.substack.com",
-   "20261127223041.3.26c63a354f9910fa@mg-d1.substack.com",
-   "20261128003040.3.db28b3a1fde077aa@mg-d1.substack.com",
-   "20261128130102.3.59c7a6edb8932c08@mg2.substack.com",
-   "20261128132036.3.5f8a5f4542c7c295@mg-d0.substack.com",
-   "20261128140146.3.9a5f15572c1cc083@mg-d1.substack.com",
-   "20261128140326.3.4e035c68c90456a3@mg-d0.substack.com",
-   "20261128172054.3.11d40819685e28bc@mg-d0.substack.com",
-   "20261128180101.3.362c18e8d24d7a13@mg-d0.substack.com",
-   "20261128193208.3.0a234487523ff95e@mg2.substack.com",
-   "20261128203033.3.9150e70c7604406a@mg-d0.substack.com",
-   "20261129001518.3.f1c552e1f56fd1af@mg-d0.substack.com",
-   "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com",
-   "20261129113104.3.4d473c7c42fd4530@mg-d1.substack.com",
-   "20261129120234.3.e558a2432702a617@mg-d0.substack.com",
-   "20261129123054.3.294d1b5b2f6b1597@mg2.substack.com",
-   "20261129150324.3.f62c6acf96ca6697@mg2.substack.com",
-   "20261129192829.3.459b0a39696bd412@mg-d0.substack.com",
-   "20261129202315.3.1e4463d75ba2f689@mg2.substack.com",
-   "20261129214534.3.744d77ae910f0ddf@mg2.substack.com",
-   "20261130000806.3.4b3a2a14d7bdbc7a@mg-d0.substack.com",
-   "20261130010530.3.7f033c3b8de3e837@mg2.substack.com",
-   "20261130013047.3.f41a364868e110db@mg-d0.substack.com",
-   "20261130040051.3.71f85f980196d4cb@mg2.substack.com"
+   "20261201202542.3.7124aa87a19802b2@mg-d1.substack.com",
+   "20261201230221.3.9f6bcf4f8b4b689e@mg2.substack.com",
+   "20261202000257.3.01f0909d5fa005fd@mg-d0.substack.com",
+   "20261202013042.3.543dd6ec04c9f9a9@mg-d1.substack.com",
+   "20261202020056.3.98d556bb79fbdabe@mg2.substack.com",
+   "20261202043040.3.7ef410eeaaffbe0d@mg2.substack.com",
+   "20261202112327.3.6bb07162cce8f8f6@mg-d1.substack.com",
+   "20261202113053.3.50dcef33db6adb5d@mg-d1.substack.com",
+   "20261202120428.3.c04c1553013f3d1c@mg-d0.substack.com",
+   "20261202121714.3.6365af14b3ea375c@mg-d1.substack.com",
+   "20261202141150.3.1d44e0e26cbe2801@mg2.substack.com",
+   "20261202173524.3.0a9ecfb8a0867873@mg-d1.substack.com",
+   "20261202180134.3.90f6c983ea820d0b@mg-d0.substack.com",
+   "20261202192504.3.27738bf4caf34219@mg-d0.substack.com",
+   "20261202203433.3.924bca3a3de9849d.pu7q8l4c@mg1.substack.com",
+   "20261202220139.3.ed2f2a36bdffe732@mg-d1.substack.com",
+   "20261203000136.3.340df202397b7dc4@mg-d1.substack.com",
+   "20261203010038.3.bc5797c52a665b0f@mg2.substack.com",
+   "20261203113317.3.cde493a3d4c7bd2a@mg2.substack.com",
+   "20261203121626.3.215365d648e41e37@mg2.substack.com",
+   "20261203140054.3.b521afbd60ba9774@mg2.substack.com",
+   "20261203141756.3.a9ecf727e0d9b773@mg2.substack.com",
+   "20261203153129.3.093b443c8f81cd44@mg-d0.substack.com",
+   "20261203160204.3.7ffef25597d32d01@mg-d0.substack.com",
+   "20261203163551.3.e0b467d31e9fb89a.zhu6rg8x@mg1.substack.com",
+   "20261203173053.3.451e4a9a9fc9e714@mg-d1.substack.com",
+   "20261203210131.3.e1f2da4a5e85c545@mg2.substack.com",
+   "20261203212309.3.f2eda979564defa0@mg-d1.substack.com",
+   "20261203231641.3.641f60e45abd67ab@mg-d1.substack.com",
+   "20261204003053.3.e87971811316e4ce@mg-d1.substack.com",
+   "20261204011626.3.22e643acf37ed436@mg-d1.substack.com",
+   "20261204020056.3.74c22fd9a763c141@mg-d0.substack.com",
+   "20261204112619.3.434f2890e42bb3d4@mg2.substack.com",
+   "20261204120632.3.915c9def318c8d6c@mg-d1.substack.com",
+   "20261204142130.3.b64bd380ae6277a6@mg-d1.substack.com",
+   "20261204154534.3.ffcb52cef79215fc@mg2.substack.com",
+   "20261204171908.3.399a532b7402c708@mg-d0.substack.com",
+   "20261204180837.3.87b38c919827010b@mg-d1.substack.com"
   ],
-  "updated": "2026-11-29T20:20-08:00",
+  "updated": "2026-12-04T10:41-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261204180837.3.87b38c919827010b@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Pressing Susan Rice on Democrats, Genocide, and if Trump Is a Traitor",
+   "date": "2026-12-04T10:08-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/pressing-susan-rice-on-democrats",
+   "bullets": [
+    "John Harwood and former UN Ambassador Susan Rice debated whether Donald Trump’s ties to Russia and the Biden administration’s Gaza policy betray U.S. national security, questioning Trump’s loyalty and labeling him a potential traitor.",
+    "Rice argued that Israel’s Gaza assault could constitute genocide, while Harwood challenged her on Democrats’ ambition and accountability for those who supported Trump’s corruption.",
+    "The 40‑minute live conversation, available to paid subscribers, covered Trump’s financial dealings with Howard Lutnick and Jensen Huang, and explored whether Democrats can enact meaningful change in 2027."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204171908.3.399a532b7402c708@mg-d0.substack.com",
+   "newsletter": "Smart People Talking",
+   "pub": "smartpeopletalking",
+   "subject": "From the West Bank to the United Nations — a 30% discount toward independent journalism",
+   "date": "2026-12-04T09:19-08:00",
+   "url": "https://smartpeopletalking.substack.com/p/from-the-west-bank-to-the-united",
+   "bullets": [
+    "Rebekah Jones, founder of Mesoscale News, reports that 2026 support enabled on‑ground coverage in the West Bank, UN Geneva climate talks, and interviews with scientists, whistleblowers, and congressional candidates, expanding her Disaster Briefs and legal expert series.",
+    "She is offering a 30% discount on paid subscriptions for December, urging readers to fund independent, science‑driven journalism that avoids corporate, political, or billionaire influence, promising firsthand reporting, expert analysis, and investigative accountability for 2027."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204154534.3.ffcb52cef79215fc@mg2.substack.com",
+   "newsletter": "Adrian Carrasquillo",
+   "pub": "thebulwark",
+   "subject": "Can Gina Hinojosa Dismantle What Greg Abbott Built?",
+   "date": "2026-12-04T07:45-08:00",
+   "url": "https://www.thebulwark.com/p/can-gina-hinojosa-dismantle-what-greg-abbott-built-texas-immigration",
+   "bullets": [
+    "Governor‑elect Gina Hinojosa plans to let Abbott’s repeatedly renewed emergency declaration expire, ending the legal basis that let him divert funds to the $11 billion Operation Lone Star border crackdown.",
+    "She will rescind Abbott’s freeze on H‑1B petitions for state agencies and universities while promising to keep border‑county funding but tighten oversight of grants previously given to non‑border counties.",
+    "Hinojosa is expected to move quickly to close the CoreCivic‑run Dilley detention center, citing child‑rights concerns after the high‑profile case of 12‑year‑old Liam Ramos being held there."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204142130.3.b64bd380ae6277a6@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Babe Ruth of Shitshows",
+   "date": "2026-12-04T06:21-08:00",
+   "url": "https://www.thebulwark.com/p/huang-will-fall-so-will-trump-jobs-report-numbers-economy-michgan-slotkin-stephens-sayed-rubio-arch",
+   "bullets": [
+    "The U.S. labor market lost 6,000 jobs in November, with September and October revised down by 78,000, while the unemployment rate fell to 4% as the labor force shrinks."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204120632.3.915c9def318c8d6c@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Is Trump Throwing Jensen Huang Under the Bus?",
+   "date": "2026-12-04T04:06-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/is-trump-throwing-jensen-huang-under",
+   "bullets": [
+    "Donald Trump, after a private meeting with Nvidia CEO Jensen Huang, said the Republicans could do whatever they wanted to feel comfortable with the Nvidia affair, hinting he might abandon Huang before the Senate hearing ends.",
+    "Senate Democrats, led by Elizabeth Warren, blasted Huang for allegedly funneling advanced AI chips to China, accusing him of lying to the public and investors and demanding a full investigation.",
+    "Republican leaders Pete Ricketts and Tim Scott called for a thorough probe, stating national security cannot be compromised and that Huang’s credibility is void, setting the stage for a bipartisan inquiry that will likely continue into the new Democratic Congress."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261204112619.3.434f2890e42bb3d4@mg2.substack.com",
    "newsletter": "Paul Krugman",
@@ -59,10 +130,11 @@
    "date": "2026-12-04T03:26-08:00",
    "url": "https://paulkrugman.substack.com/p/corruption-and-the-fall-of-the-american",
    "bullets": [
-    "Three days after Donald Trump was inaugurated for the second time, he gave a video speech [ https://substack.com/redirect/17ef8971-9b6b-428c-a15e-03a8fa7ceb44?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ] to the World …",
-    "Some of us knew better. Just a couple of weeks later I published a post [ https://substack.com/redirect/b57edf21-a7c7-4b32-81df-2d6e4e749337?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ] titled “Sabotaging the Pax Amer…"
+    "Krugman argues that Trump’s administration facilitated the illegal export of advanced Nvidia chips to China, with Commerce Secretary Howard Lutnick and Trump himself actively blocking investigations and even reinstalling CEO Jensen Huang for personal financial gain.",
+    "He claims this corruption—bribes to Trump’s ballroom and deals benefiting Lutnick’s sons—constitutes a major national‑security breach that undermines America’s technological edge and erodes trust among allies.",
+    "Consequently, Krugman warns the U.S. is now “distrusted, friendless, weak, and corrupt,” and calls for aggressive accountability, including impeachments and criminal prosecutions, to restore global credibility."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261204020056.3.74c22fd9a763c141@mg-d0.substack.com",
@@ -72,10 +144,10 @@
    "date": "2026-12-03T18:00-08:00",
    "url": "https://open.substack.com/pub/zeteo/p/is-trump-a-traitor",
    "bullets": [
-    "I once opened a presidential debate with an unconventional question. After reviewing his cartoonish claims, I asked [ https://substack.com/redirect/5621c3d0-8f4e-403a-9247-abe230f1d10b?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c…",
-    "Trump, fellow Republicans, and even some colleagues reacted angrily to my phrasing that October 2015 night on CNBC. MSNBC’s Joe Scarborough, then in his Trump friend/adviser/booster phase, called the question “absolutely embarrassing.”"
+    "The author argues that Donald Trump’s habit of labeling opponents—Barack Obama, Democratic lawmakers, Jeff Sessions, Nancy Pelosi, and Mark Milley—as “traitors” reveals a dangerous pattern of projection and character assassination, not mere political rhetoric.",
+    "Trump’s accusations, described as absurd and self‑serving, raise the provocative question of whether the 47th president himself meets the definitions of treason or traitor due to his alleged misconduct."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261204011626.3.22e643acf37ed436@mg-d1.substack.com",
@@ -85,10 +157,11 @@
    "date": "2026-12-03T17:16-08:00",
    "url": "https://yourlocalepidemiologist.substack.com/p/top-8-questions-on-medigap-and-why",
    "bullets": [
-    "Note: On Wednesday we covered Medicare open enrollment [ https://substack.com/redirect/c5a28a1d-8078-42ca-bc09-c2a2755913df?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ]. If you haven’t read that post, start there! Thi…",
-    "Boy, did we get a lottttt of feedback that we skipped something important this week: Medigap. Medicare is so complex. We could write a 10,000-word dissertation on it. If you’ve ever stared at a plan comparison page and truly wished you coul…"
+    "Medigap, a private Medicare Supplement, costs an average $244/month (Plan G averages $194) and covers hospital deductibles, 20% of Part B doctor bills, and skilled‑nursing facility costs, but only works with Original Medicare, not Medicare Advantage.",
+    "You can buy Medigap during a 6‑month window when Part B starts (guaranteed issue), within 63 days of certain coverage changes, or anytime with health underwriting; missing these windows can lead to denial or higher prices.",
+    "Choosing between Medicare Advantage and Original Medicare + Medigap depends on health, budget, and state rules—Medigap offers predictable premiums but rising costs (up to 36% since 2020), while Advantage has low or $0 premiums but out‑of‑pocket limits that can spike with serious illnesses."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261204003053.3.e87971811316e4ce@mg-d1.substack.com",
@@ -111,10 +184,11 @@
    "date": "2026-12-03T15:16-08:00",
    "url": "https://open.substack.com/pub/adamkinzinger/p/going-home-helped-me-realize-i-am",
    "bullets": [
-    "The so-called “genius” Jensen Huang played it super dumb before the Senate Banking Committee, including when he said he couldn’t recall whether Trump holds shares in Nvidia—and when he claimed he didn’t ‘understand’ that his security cleara…",
-    "Adam Kinzinger joins Tim Miller for a live show. Kinzinger on his hometown turning blue [ https://open.substack.com/pub/adamkinzinger/p/going-home-helped-me-realize-i-am?r=af2rj&utm_campaign=post-expanded-share&utm_medium=web ]"
+    "Jensen Huang appeared clueless before the Senate Banking Committee, claiming he couldn’t recall if Trump owned Nvidia stock and that he didn’t understand his security‑clearance duty to disclose his wife Alice’s relationship with him",
+    "Adam Kinzinger joins Tim Miller to discuss his hometown turning blue, the Freedom Caucus, and broader GOP turmoil, while Republicans abandon their Jensen‑Huang defense and blame Lutnick as the scapegoat",
+    "The show also notes that Vance’s reputation is shattered, Jim Jordan is an odd pick for minority leader, and Meghan McCain’s commentary is called out as unwelcome"
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203212309.3.f2eda979564defa0@mg-d1.substack.com",
@@ -4906,138 +4980,14 @@
     "AOC’s campaign memo details her extensive multi‑state stump‑tour, fundraising strength, and intent to remain a key endorsement engine, while Democrats view Virginia’s shifting, educated electorate as a crucial early‑primary battleground for 2028."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261103175803.3.5adb52e4df1e41f1@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Navigating the Chaos",
-   "date": "2026-11-03T09:58-08:00",
-   "url": "https://paulkrugman.substack.com/p/navigating-the-chaos",
-   "bullets": [
-    "Paul Krugman has released an ebook compiling his Substack posts, organized by theme and presented as a chronicle of recent disturbing events.",
-    "The collection includes additional material that outlines each theme, providing context for the original posts.",
-    "The ebook is available on Amazon via the provided Substack redirect link."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103173656.3.12f472118ada81ca@mg2.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Brendan Boyle Has a Warning for Trump’s Project 2025 Mastermind",
-   "date": "2026-11-03T09:36-08:00",
-   "url": "https://www.thebulwark.com/p/brendan-boyle-has-a-warning-for-trumps",
-   "bullets": [
-    "Rep. Brendan Boyle outlines Democrats’ strategy to reverse Trump’s healthcare cuts, tariffs, and address economic fallout from the Iran war if they regain the House.",
-    "Catherine Rampell and Sam Stein preview Election Day, noting Trump’s focus on the economy and how rising costs and voter frustration could influence turnout and results."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103161812.3.924bca3a3de9849d.pkxngltc@mg1.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "💬 New thread from The Bulwark",
-   "date": "2026-11-03T08:18-08:00",
-   "url": null,
-   "bullets": [
-    "The Bulwark launches a live Election Day coverage at 7 p.m. ET featuring hosts Tim, Sarah, and JVL, with updates from Ohio, Michigan, Texas, Georgia, and Washington, D.C.",
-    "Viewers can join the live stream on Substack, YouTube, Facebook, and Twitch, and participate in the chat to predict House and Senate outcomes and potential surprise races."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103160121.3.269adcc3fce46cc2@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "*STREAM TONIGHT* Mehdi and Prem Are Going Live From Michigan",
-   "date": "2026-11-03T08:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/stream-tonight-mehdi-and-prem-are",
-   "bullets": [
-    "Zeteo will livestream the 2026 midterm night starting at 9pm ET, covering Detroit’s Senate race between Abdul El‑Sayed and Mike Rogers with on‑ground commentary from Mehdi and Prem.",
-    "Swin Suebsaeng will join the stream to cover Ohio’s gubernatorial race featuring Vivek Ramasawmy, while Andrew Perez will report on the outcome of Sen. Susan Collins’ race in Maine.",
-    "The livestream is free for subscribers; additional support can be given via paid subscription or donation links provided in the email."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103142838.3.1376311844ba728e@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Alex Pretti Election",
-   "date": "2026-11-03T06:28-08:00",
-   "url": "https://www.thebulwark.com/p/the-alex-pretti-election-minneapolis-minnesota-trump-agenda-turning-point-ice-good-midterms-vivek-ramaswamy-acton-quarter-zip",
-   "bullets": [
-    "Andrew Egger argues Trump’s 2025 downfall began with Minneapolis, where federal ICE occupation, violent clashes, and the deaths of Renée Good and Alex Pretti sparked nationwide backlash that forced the White House to abandon blue‑city enforcement and weakened Trump’s unilateral state power.",
-    "Egger links the Minneapolis resistance to a broader pattern of Trump’s state violence against Democratic protesters, noting that similar DHS killings (Lorenzo Salgado Araujo, Johan Sebastián Durán Guerrero) and lack of accountability further eroded public support.",
-    "The article suggests that if voters respond to this resistance, Democrats may regain control, but even if not, Minneapolis offers a model of grassroots opposition that could limit future executive overreach."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103131701.3.930de4adfdfa7b9e@mg2.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Election stress and your heart, early flu, another CDC leader leaves, and a mom’s hard question about vaccine inju…",
-   "date": "2026-11-03T05:17-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/election-stress-and-your-heart-early",
-   "bullets": [
-    "Election‑day stress is linked to higher heart‑rhythm abnormalities: a 2016 study of 2,436 North Carolina patients found a 77% increase during the election window, and a 2020 Kaiser Permanente analysis of 6.4 million Californians showed a 17% rise in cardiovascular hospitalizations and a 42% rise in heart‑attack admissions in the five days after the election.",
-    "Early U.S. flu season is normal but accelerating: every region now has >3% test positivity, with 60‑80 flu‑related deaths per week and a projected peak of ~1,800; CDC forecasts the season to resemble last winter, and Canadian data show all 116 samples match the current vaccine strains, suggesting good vaccine‑virus match."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103123541.3.50bade1b160d747c@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "What About Arab and Muslim Safety?",
-   "date": "2026-11-03T04:35-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/what-about-arab-and-muslim-safety",
-   "bullets": [
-    "Prem reports from Dearborn that Michigan Rep. Alabas Farhat, a 26‑year‑old Muslim lawmaker, highlighted how state policies suppress free speech and fund Israel under the guise of ‘Jewish safety’ while neglecting Arab and Muslim protection.",
-    "The newsletter claims corporate media ignores the campaign’s focus on anti‑Muslim rhetoric, noting that Donald Trump’s administration and Republican control have intensified Islamophobia, including attempts to ban, criminalize, deport, and bomb Muslim‑looking individuals.",
-    "It also notes recent political developments: the Supreme Court rejected Trump’s bid to discard 20,000 California ballots, Trump is poised to pre‑emptively pardon Elon Musk, and a pardoned Jan. 6 defendant faces charges for threatening judges."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103122453.3.482175c74722d296@mg-d0.substack.com",
-   "newsletter": "Roy Cooper",
-   "pub": "roycoopernc",
-   "subject": "Today is Election Day. Let’s finish this strong.",
-   "date": "2026-11-03T04:24-08:00",
-   "url": "https://roycoopernc.substack.com/p/today-is-election-day-lets-finish",
-   "bullets": [
-    "Roy Cooper urges North Carolinians to vote today, emphasizing that the election can reverse policies he calls harmful—war, costly healthcare, rising grocery and gas prices—by electing a pro‑working‑family senator.",
-    "He thanks volunteers for 15 months of canvassing, phone calls, and donations, framing the campaign as a hopeful movement to flip North Carolina blue.",
-    "Cooper provides a polling‑place link and reminds voters that lines open at 7:30 PM will be honored, urging people to bring a friend and encourage neighbors to vote."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103120343.3.b0e60b02c99c2cdb@mg-d0.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "It’s Election Day",
-   "date": "2026-11-03T04:03-08:00",
-   "url": "https://chrispappasnh.substack.com/p/its-election-day",
-   "bullets": [
-    "Chris Pappas, whose family’s Manchester restaurant has operated 109 years and churns over 35,000 gallons of ice cream annually, is urging New Hampshire voters to turn out for his Senate race against John Sununu.",
-    "He highlights his bipartisan record in Congress, his LGBTQ+ identity, and his claim that the Trump‑aligned GOP agenda threatens reproductive rights and raises costs for families.",
-    "Pappas frames the election as a fight for a fair economy, urging every Granite State voter to vote via IWillVote.com/NH to prevent a return to “extreme rhetoric” and billionaire‑focused policies."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 91,
-  "total": 369
+  "shown": 88,
+  "total": 365
  },
  "brief_status": {
-  "tried": "2026-12-04T03:35-08:00",
-  "ok": false,
-  "note": "provider error"
+  "tried": "2026-12-04T10:41-08:00",
+  "ok": true
  }
 }
