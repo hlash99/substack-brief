@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:41-08:00",
+ "updated": "2026-12-04T14:04-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -55,6 +55,47 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261204215318.3.5a0772123e01060a@mg-d1.substack.com",
+   "newsletter": "Sonny Bunch - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "‘Club Kid,’ ‘Elsinore,’ and ‘La Bola Negra’ Reviews",
+   "date": "2026-12-04T13:53-08:00",
+   "url": "https://www.thebulwark.com/p/club-kid-and-elsinore-and-la-bola-negra-reviews",
+   "bullets": [
+    "Club Kid, Jordan Firstman’s debut, follows gay club promoter Peter’s chaotic party life and sudden responsibility for a kid named Arlo, blending gritty party visuals with a reluctant coming‑of‑age arc",
+    "Elsinore stars Andrew Scott as a gay, AIDS‑stricken 1989 actor desperate to play Hamlet before he dies, delivering an Oscar‑worthy performance but criticized for its solipsistic focus",
+    "La Bola Negra, Netflix’s awards‑season entry, is highlighted as a high‑stakes drama intertwining family, national and demographic tensions, though the review cuts off before full analysis"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204194727.3.818b8d55af72df50@mg2.substack.com",
+   "newsletter": "Citrini",
+   "pub": "citrini",
+   "subject": "Cyber Shakedown",
+   "date": "2026-12-04T11:47-08:00",
+   "url": "https://open.substack.com/pub/citrini/p/cyber-shakedown",
+   "bullets": [
+    "AI’s rapid math advances are threatening legacy encryption, prompting firms like Cloudflare to accelerate their post‑quantum migration from 2029 to 2027, and the NSA to urge immediate PQC adoption for national‑security systems.",
+    "Open‑source AI penetration tool ARTEX, observed by Microsoft in November 2026, is now used by state‑aligned and financially motivated groups, leading the FBI to issue a FLASH advisory on AI‑driven crypto attacks.",
+    "Echoing Y2K’s massive hardware spend, the PQC transition is driving a global enterprise refresh, with the White House ordering key establishment by end‑2030 and Europe following the US push as of early December 2026."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204183515.3.4c16bc4e330f27ff@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "If Only the Tsar Knew",
+   "date": "2026-12-04T10:35-08:00",
+   "url": "https://www.thebulwark.com/p/good-president-bad-oligarch-trump-jensen-huang-nvidia",
+   "bullets": [
+    "Republican leaders are publicly condemning Nvidia CEO Jensen Huang for alleged massive illegal technology transfers to U.S. adversaries—transfers they say were enabled by the executive branch and the Department of Commerce—while simultaneously shielding former President Donald Trump from blame, echoing the Russian “good tsar, bad boyar” narrative.",
+    "The article argues that this double‑standard is a cynical tactic to appear earnest to voters, blaming an “oligarch” for wrongdoing that the Trump administration allegedly permitted, rather than acknowledging any responsibility of Trump himself."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261204180837.3.87b38c919827010b@mg-d1.substack.com",
    "newsletter": "Zeteo | U.S. Politics",
@@ -4940,46 +4981,6 @@
     "He’ll be present all night except when on TV or recording Pod Save America, and non‑subscribers are urged to upgrade to join."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261103214101.3.61367cff9aa5dd60@mg-d0.substack.com",
-   "newsletter": "Sarah, Tim and JVL—The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Tonight: We’re going live starting at 7 p.m. EST",
-   "date": "2026-11-03T13:41-08:00",
-   "url": "https://www.thebulwark.com/p/election-night-livestream-starts-at-7pm-est",
-   "bullets": [
-    "The Bulwark will stream live Election Night coverage with Tim Miller, Sarah Longwell, JVL and guests across Substack, YouTube, Facebook, and Twitch starting at 7 p.m. EST."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103210053.3.a4cb641c8570dc9c@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Would Trump Actually Nuke Iran? Probably Not",
-   "date": "2026-11-03T13:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/would-trump-actually-nuke-iran-probably",
-   "bullets": [
-    "Tucker Carlson’s tweet claiming the Trump administration is days from a nuclear strike on Iran is likely a fabricated “leak” meant to generate hype, not evidence of actual plans.",
-    "The author argues Trump is unlikely to use nuclear weapons, noting the administration’s pattern of releasing hypothetical war or peace scenarios to pressure Tehran and calm markets.",
-    "The live election coverage tonight will feature hosts Mehdi, Prem, Swin, and Andrew reporting from various locations, discussing these claims among other topics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103203721.3.d3be4037f98b4c15@mg2.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "AOC Quietly Lays the Groundwork",
-   "date": "2026-11-03T12:37-08:00",
-   "url": "https://www.thebulwark.com/p/aoc-quietly-lays-the-groundwork-virginia-presidential-campaign-2026-2028",
-   "bullets": [
-    "AOC’s late‑stage Virginia tour, boosting moderate Democrat Rep. Eugene Vindman, signals she’s building goodwill in the state that will vote sixth in the 2028 Democratic primary, positioning her for a possible presidential run.",
-    "The event highlighted a rare alliance between AOC and centrist Governor Abigail Spanberger, whose 2025 gubernatorial campaign AOC is now fundraising for, underscoring a broader Democratic strategy to unite progressives and moderates in purple districts.",
-    "AOC’s campaign memo details her extensive multi‑state stump‑tour, fundraising strength, and intent to remain a key endorsement engine, while Democrats view Virginia’s shifting, educated electorate as a crucial early‑primary battleground for 2028."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -4987,7 +4988,8 @@
   "total": 365
  },
  "brief_status": {
-  "tried": "2026-12-04T10:41-08:00",
-  "ok": true
+  "tried": "2026-12-04T14:04-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
