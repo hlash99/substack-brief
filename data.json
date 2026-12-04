@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:42-08:00",
+ "updated": "2026-12-04T03:35-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -52,6 +52,111 @@
  },
  "items": [
   {
+   "id": "20261204112619.3.434f2890e42bb3d4@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Corruption and the Fall of the American Empire",
+   "date": "2026-12-04T03:26-08:00",
+   "url": "https://paulkrugman.substack.com/p/corruption-and-the-fall-of-the-american",
+   "bullets": [
+    "Three days after Donald Trump was inaugurated for the second time, he gave a video speech [ https://substack.com/redirect/17ef8971-9b6b-428c-a15e-03a8fa7ceb44?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ] to the World …",
+    "Some of us knew better. Just a couple of weeks later I published a post [ https://substack.com/redirect/b57edf21-a7c7-4b32-81df-2d6e4e749337?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ] titled “Sabotaging the Pax Amer…"
+   ],
+   "summary_by": "excerpt"
+  },
+  {
+   "id": "20261204020056.3.74c22fd9a763c141@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Is the President a Traitor?",
+   "date": "2026-12-03T18:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/is-trump-a-traitor",
+   "bullets": [
+    "I once opened a presidential debate with an unconventional question. After reviewing his cartoonish claims, I asked [ https://substack.com/redirect/5621c3d0-8f4e-403a-9247-abe230f1d10b?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c…",
+    "Trump, fellow Republicans, and even some colleagues reacted angrily to my phrasing that October 2015 night on CNBC. MSNBC’s Joe Scarborough, then in his Trump friend/adviser/booster phase, called the question “absolutely embarrassing.”"
+   ],
+   "summary_by": "excerpt"
+  },
+  {
+   "id": "20261204011626.3.22e643acf37ed436@mg-d1.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "Top 8 questions on Medigap and why it matters for open enrollment",
+   "date": "2026-12-03T17:16-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/top-8-questions-on-medigap-and-why",
+   "bullets": [
+    "Note: On Wednesday we covered Medicare open enrollment [ https://substack.com/redirect/c5a28a1d-8078-42ca-bc09-c2a2755913df?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ]. If you haven’t read that post, start there! Thi…",
+    "Boy, did we get a lottttt of feedback that we skipped something important this week: Medigap. Medicare is so complex. We could write a 10,000-word dissertation on it. If you’ve ever stared at a plan comparison page and truly wished you coul…"
+   ],
+   "summary_by": "excerpt"
+  },
+  {
+   "id": "20261204003053.3.e87971811316e4ce@mg-d1.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "I Slipped Into Mar-a-Lago and No One Even Asked Me for ID",
+   "date": "2026-12-03T16:30-08:00",
+   "url": "https://www.thebulwark.com/p/i-slipped-into-mar-a-lago-and-no-one-even-asked-me-for-identification",
+   "bullets": [
+    "Rampell describes how she entered Mar-a‑Gulf on Thanksgiving without any ID check, noting that unlike the White House she faced no security screening or escort despite the president’s presence.",
+    "She contrasts this lax access with the strict protocols required for White House visits—birthdate, citizenship, SSN, photo ID—and warns that anyone with a club member could potentially roam the resort freely."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261203231641.3.641f60e45abd67ab@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Adam Kinzinger LIVE: Looks Like a Criminal Conspiracy",
+   "date": "2026-12-03T15:16-08:00",
+   "url": "https://open.substack.com/pub/adamkinzinger/p/going-home-helped-me-realize-i-am",
+   "bullets": [
+    "The so-called “genius” Jensen Huang played it super dumb before the Senate Banking Committee, including when he said he couldn’t recall whether Trump holds shares in Nvidia—and when he claimed he didn’t ‘understand’ that his security cleara…",
+    "Adam Kinzinger joins Tim Miller for a live show. Kinzinger on his hometown turning blue [ https://open.substack.com/pub/adamkinzinger/p/going-home-helped-me-realize-i-am?r=af2rj&utm_campaign=post-expanded-share&utm_medium=web ]"
+   ],
+   "summary_by": "excerpt"
+  },
+  {
+   "id": "20261203212309.3.f2eda979564defa0@mg-d1.substack.com",
+   "newsletter": "Joe Perticone - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Election Deniers Fighting Election Denial",
+   "date": "2026-12-03T13:23-08:00",
+   "url": "https://www.thebulwark.com/p/the-election-deniers-fighting-election-denial",
+   "bullets": [
+    "RightCount Action claims to recruit local leaders who defend the rule of law and electoral integrity, yet its national and state advisory councils include prominent Republicans who questioned 2020 results and backed futile audits.",
+    "The organization’s stated mission to counter election denialism is undermined by its own leadership, which features figures who previously promoted false claims of fraud and supported efforts to invalidate 2020 outcomes."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261203210131.3.e1f2da4a5e85c545@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Is AI About to Break Encryption? Here’s What You Need to Know",
+   "date": "2026-12-03T13:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/is-ai-break-encryption-quantum-cryptography-explainer",
+   "bullets": [
+    "Eight major tech firms—including Apple, Google, Microsoft, OpenAI, and Anthropic—issued a joint statement supporting U.S. calls to accelerate upgrades to encryption technology amid AI‑driven cryptography breakthroughs.",
+    "Cryptography experts warn that current RSA encryption relies on prime‑factorization problems that even today’s most powerful computers cannot solve in practical time, but AI advances could threaten this foundation.",
+    "The newsletter outlines nine key questions about encryption, explaining how everyday data—from WhatsApp messages to credit‑card transactions—is encrypted and why potential AI breakthroughs raise security concerns."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261203173053.3.451e4a9a9fc9e714@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Will Pardon Jensen Huang",
+   "date": "2026-12-03T09:30-08:00",
+   "url": "https://www.thebulwark.com/p/trump-will-pardon-jensen-huang",
+   "bullets": [
+    "The Bulwark’s biannual all‑hands meeting highlighted rapid growth from five people to a multi‑show operation, launching new podcasts like Catherine Rampell’s Receipts, George Conway’s Psycho Politics, and Reporter and the Spy, emphasizing radical candor and a mission to counter post‑liberalism.",
+    "Jensen Huang testified over eleven hours before the House and again before a Senate committee, with initial leaks suggesting significant revelations about Nvidia’s regulatory and political interactions, prompting the newsletter to promise further coverage."
+   ],
+   "summary_by": "groq"
+  },
+  {
    "id": "20261203163551.3.e0b467d31e9fb89a.zhu6rg8x@mg1.substack.com",
    "newsletter": "Zeteo",
    "pub": "zeteo",
@@ -59,10 +164,9 @@
    "date": "2026-12-03T08:35-08:00",
    "url": null,
    "bullets": [
-    "Add to calendar to make sure you can attend. ͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     …",
-    "Add to calendar to make sure you can attend. 548 Market Street PMB 72296, San Francisco, CA 94104"
+    "Mehdi Hasan will host a live discussion on Dec 4 at 6:00 AM PST titled “Muslim Americans Under Attack,” covering recent threats and challenges facing Muslim communities in the United States."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203160204.3.7ffef25597d32d01@mg-d0.substack.com",
@@ -72,10 +176,11 @@
    "date": "2026-12-03T08:02-08:00",
    "url": "https://open.substack.com/pub/zeteo/p/matt-bernstein-anti-zionism",
    "bullets": [
-    "“There are a lot of these liberal Jewish families for whom being gay or trans is permissible, but for whom talking out against Israel and Zionism is not.” We’re excited to announce that ‘Beyond Israelism’ with Simone Zimmerman is back for a…",
-    "“Almost immediately after my post [calling out the genocide] went viral… [my agents] scrambled to include me in a celebrity-studded Zoom call that was organized and led by some very high profile Zionists… And I was like, ‘Holy crap. This is…"
+    "Matt Bernstein, a queer Gen‑Z influencer raised in a Zionist New Jersey family, discusses how his personal reckoning with Zionism shaped his left‑leaning media work on the new ‘Beyond Israelism’ video podcast with Simone Zimmerman.",
+    "The 2026 midterm results show a surge of anti‑Israel rhetoric among candidates, with 2025 polling indicating 70% of Democrats view AIPAC unfavorably and two‑thirds of American Jews saying AIPAC’s attacks on critics boost antisemitism.",
+    "The episode offers a 5‑minute preview for free subscribers and a full video for paid Zeteo subscribers, featuring Bernstein’s insights on translating complex politics for young audiences."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203153129.3.093b443c8f81cd44@mg-d0.substack.com",
@@ -98,10 +203,11 @@
    "date": "2026-12-03T06:17-08:00",
    "url": "https://www.thebulwark.com/p/the-next-battleground-for-dems-perception-polling-parties-russia-casualties-ukraine-putin-nvidia-china-iran-chips",
    "bullets": [
-    "Following Jensen Huang’s marathon of testimony behind closed doors before multiple House committees earlier this week, the disgraced tech leader will testify publicly before the Senate Banking Committee at 10:00 this morning. Grab your popc…",
-    "We’ll be poring over the exit polls and other research on the 2026 midterms for a long time. There were remarkable upsets, of course, and we saw some outcomes we had thought were forever, or nearly forever, out of reach. White women, for ex…"
+    "In 2026 midterms, Democrats captured 6‑point lead among white women voters, a demographic that had split in 2018 and stayed around 45‑46% for Democrats in 2022‑24.",
+    "Exit‑polls show 59% of voters held an unfavorable view of the GOP, only slightly higher than the 54% who disliked Democrats, yet only 6% of GOP voters flipped to Democrats—virtually unchanged from 2024.",
+    "More in Common survey reveals voters see Republicans prioritizing immigration and Iran war, while Democrats are perceived to focus on cultural issues; only 20% of voters in 2026 linked LGBT issues to Democratic priorities, down from 34% in 2024."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203140054.3.b521afbd60ba9774@mg2.substack.com",
@@ -111,10 +217,10 @@
    "date": "2026-12-03T06:00-08:00",
    "url": "https://post.substack.com/p/grand-theft-auto-vi-as-the-great",
    "bullets": [
-    "The modern world has been hungry for America’s next literary magnum opus—the next Great American Novel, a work that comes along every so often and captures the soul of a young, expanding nation. In an essay that first appeared in Contra [ h…",
-    "I’ve spent the past week bingeing Grand Theft Auto VI content, absorbing the story through my phone by reading text messages on in-game phones, by scrolling on social media through screenshots of in-game social media posts, some of which ar…"
+    "Grand Theft Auto VI’s $3.79 billion day‑one retail sales made it the largest media debut ever, generating nearly a quarter of Comcast’s internet traffic and more revenue in 24 hours than the projected GDP of about two dozen countries in 2026.",
+    "The game’s narrative, set in the fictional Leonida modeled on Florida, follows a Bonnie‑and‑Clyde‑style romance between Jason Duval and Lucia Caminos, a plot element that sparked backlash from right‑wing “chud” communities who accuse Rockstar of promoting a Latina girlfriend simulator."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203121626.3.215365d648e41e37@mg2.substack.com",
@@ -124,10 +230,10 @@
    "date": "2026-12-03T04:16-08:00",
    "url": "https://open.substack.com/pub/zeteo/p/did-jon-ossoff-just-blow-his-chance",
    "bullets": [
-    "📱 If our emails sometimes get buried in your inbox, we’ve got another way for you to keep up to date: the new  [ https://substack.com/redirect/6dde304c-627d-4583-8587-9c39d3ef67a6?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1zt…",
-    "Plus, we are sharing today’s newsletter without a paywall. Please subscribe [ https://substack.com/redirect/1bc00e2b-b2b1-48fb-b057-183837680ede?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWpNmNZ4febCgPyQ6cHl3c2C1ztHSCDM ] or donate [ https://substac…"
+    "Jon Ossoff abstained from the Democratic Senate leadership vote, citing he was “not persuaded” by Chuck Schumer or Chris Van Hollen, a move that drew criticism from both progressive and conservative commentators.",
+    "Ossoff’s record—voting for the Laken Riley Act, rejecting Medicare for All, the Green New Deal, and other progressive measures—mirrors Schumer’s, raising questions about his suitability as a 2028 presidential front‑runner."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203113317.3.cde493a3d4c7bd2a@mg2.substack.com",
@@ -137,10 +243,9 @@
    "date": "2026-12-03T03:33-08:00",
    "url": "https://paulkrugman.substack.com/p/why-havent-we-had-a-global-trade",
    "bullets": [
-    "Source: Charles Kindleberger, The World in Depression I’m on my way home from an event in Europe, where as usual the Q&A was a lot more interesting than the speech. One especially interesting question, at least for a trade nerd like me, was…",
-    "When Donald Trump announced his Liberation Day tariffs — high tariffs on almost everyone, including islands inhabited only by penguins [ https://substack.com/redirect/323d9764-45ce-4623-a286-277f803667ad?j=eyJ1IjoiMnVxMXlxIn0.KgFFbdwaittoWp…"
+    "Unlike the 1930s, today’s low unemployment and inflation make tariffs costly to voters, so the 1930s‑style global trade war did not recur, though the U.S. actions still damaged trust in the rules‑based trade system"
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261203010038.3.bc5797c52a665b0f@mg2.substack.com",
@@ -190,10 +295,9 @@
    "date": "2026-12-02T12:34-08:00",
    "url": null,
    "bullets": [
-    "͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏ …",
-    "Join the chat for The Bulwark now in the Substack app or web reader. The Bulwark What was your #1 podcast of 2026? We hope it was one of ours! 😉. ‘Tis the season to share what you listened to this year. Whether you are on Spotify, Apple, Yo…"
+    "The Bulwark invites subscribers to join its new chat thread to discuss their top podcasts of 2026 and share year‑end listening stats like Spotify Wrapped."
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261202192504.3.27738bf4caf34219@mg-d0.substack.com",
@@ -255,10 +359,9 @@
    "date": "2026-12-02T06:11-08:00",
    "url": "https://www.thebulwark.com/p/one-chip-two-chips-china-chips-scandal-huang-testimony-mast-moolenaar-congress-trump-nvidia-buffett-epstein-files-act",
    "bullets": [
-    "Warren Buffett had a mantra: “Never bet against America.” It served him well for many decades. He died yesterday at the age of 96—but hopefully his advice will prove sage for another century, at least. RIP. Happy Wednesday.",
-    "Hark! The lapdogs have awakened. They’ve even started to bark. After yesterday’s eleven-hour closed-door interview with Nvidia CEO Jensen Huang, the two Republican House committee chairs who’d presided at the session released statements."
+    "Republican committee chairs Brian Mast and John Moolenaar released statements after an eleven‑hour closed‑door hearing where Nvidia CEO Jensen Huang could not recall key details about sales to Megaspeed, denied knowledge of Chinese espionage interest, and admitted reports of AI chip smuggling, prompting accusations of willful blindness on national‑security risks"
    ],
-   "summary_by": "excerpt"
+   "summary_by": "groq"
   },
   {
    "id": "20261202121714.3.6365af14b3ea375c@mg-d1.substack.com",
@@ -4926,189 +5029,14 @@
     "Pappas frames the election as a fight for a fair economy, urging every Granite State voter to vote via IWillVote.com/NH to prevent a return to “extreme rhetoric” and billionaire‑focused policies."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261103112913.3.83119ebca4f560c7@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Moment of Truth",
-   "date": "2026-11-03T03:29-08:00",
-   "url": "https://paulkrugman.substack.com/p/moment-of-truth",
-   "bullets": [
-    "Polls, expert analyses and prediction markets indicate Democrats have a solid lead in the House and about an 80% probability of winning the Senate.",
-    "Krugman expresses personal anxiety about the election, noting the stakes feel like the nation’s soul is on the line."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103112431.3.f016307bcda79d3a@mg-d1.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "An Hour-by-Hour Guide to Staying Sane on Election Night.",
-   "date": "2026-11-03T03:24-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/an-hour-by-hour-guide-to-staying",
-   "bullets": [
-    "Midterm races span a larger map than presidential ones, with many contests in traditionally Republican states like Kansas, Mississippi and Alaska, making the Democratic advantage harder to gauge.",
-    "Polls favor Democrats but key Senate races in GOP states are expected to be tighter than polls suggest because remaining undecided voters are largely Trump supporters.",
-    "Pfeiffer’s hour‑by‑hour guide highlights early toss‑up contests in Indiana’s 5th and Kentucky’s 6th districts, and a pivotal Georgia governor race where a Keisha Lance Bottoms win could affect future House maps and an Ossoff presidential bid."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103110330.3.5d042ec31cfd9fba@mg2.substack.com",
-   "newsletter": "George Conway - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Mike Madrid Predicts a Political Earthquake in Texas",
-   "date": "2026-11-03T03:03-08:00",
-   "url": "https://www.thebulwark.com/p/mike-madrid-predicts-a-political",
-   "bullets": [
-    "Mike Madrid, a 35‑year veteran on Latino voters, says turnout data shows unprecedented engagement that could destabilize Trump’s 2024 coalition and enable a Democratic upset in Texas.",
-    "Conway argues that Trump’s gerrymandering plan may unintentionally give Democrats additional House seats, while a Republican sweep looks increasingly unlikely.",
-    "The discussion also covers Haley Stevens’ unexpected endorsement of Mike Rogers in Michigan, highlighting shifting intra‑party dynamics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103030051.3.962991e028a9c37f@mg-d1.substack.com",
-   "newsletter": "Chris Pappas",
-   "pub": "chrispappasnh",
-   "subject": "Two sentences",
-   "date": "2026-11-02T19:00-08:00",
-   "url": "https://chrispappasnh.substack.com/p/two-sentences",
-   "bullets": [
-    "Chris Pappas asks readers to donate $15 immediately to help meet a $300,000 fundraising target aimed at turning out voters and keeping New Hampshire blue in tomorrow's Senate race."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103023041.3.9cbe5b2332d45fd6@mg-d0.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Bill Kristol Thinks Trump's GOP Is About to Get Wiped Out (Plus: JVL!)",
-   "date": "2026-11-02T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/bill-kristol-and-jvl-trump-could",
-   "bullets": [
-    "Bill Kristol warns that the GOP’s alignment with Trump is on the brink of collapse as midterm dynamics shift, especially after the Iran war debate and Democratic poll leads.",
-    "A Democratic senator described the administration’s Iran war plan as ‘insane,’ warning it could trigger a devastating escalation, adding pressure on the president’s Middle East strategy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103020053.3.d84d7827dd651197@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Watch Mehdi Call Out ‘Charlatan’ Haley Stevens on ‘Piers Morgan Uncensored’",
-   "date": "2026-11-02T18:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/watch-mehdi-call-out-charlatan-haley",
-   "bullets": [
-    "Mehdi Hasan told Piers Morgan that Michigan Rep. Haley Stevens fabricated an antisemitic ad controversy as a pretext to withdraw support from Democrat Abdul El‑Sayed and back Republican Senate candidate Mike Rogers.",
-    "Hasan argued the real scandal is the White House’s “old school white supremacist” rhetoric, citing Islamophobic attacks on El‑Sayed, a recent antisemitic slur by the president, and Agriculture Secretary Brooke Rollins’ racist Halloween post."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103001559.3.1377117ae83f5a50@mg-d0.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "MAGA Preps for the World to End—Literally",
-   "date": "2026-11-02T16:15-08:00",
-   "url": "https://www.thebulwark.com/p/maga-preps-doomer-prepper-for-the-world-to-end-literally",
-   "bullets": [
-    "Glenn Beck and other pro‑Trump media personalities are warning their audiences to “prepare for impact,” claiming an unnamed apocalyptic event—war, cyberattack or otherwise—is imminent despite no evidence.",
-    "The apocalyptic narrative has been amplified by figures like former FBI deputy director Dan Bongino and even prompted a Republican congressman to publicly deny any imminent “shit hitting the fan,” while right‑wing prep guides flood online forums.",
-    "If current polls hold, the GOP could suffer a crushing midterm loss within 24 hours, a defeat that many on the right fear could signal a broader civilizational collapse they link to the alleged hidden global threat."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102232532.3.13a20aa57a78802f@mg-d0.substack.com",
-   "newsletter": "Jon Ossoff",
-   "pub": "ossoff",
-   "subject": "I can win again, but only with your help.",
-   "date": "2026-11-02T15:25-08:00",
-   "url": "https://ossoff.substack.com/p/i-can-win-again-but-only-with-your",
-   "bullets": [
-    "Senator Jon Ossoff urges supporters to donate, claiming his Georgia Senate seat is the only Democratic one up for reelection in a state Trump won and is vital for Senate control.",
-    "He argues the current administration is abusing power, driving war and inflation, and that winning his race is essential to protect checks and balances and free elections in 2028.",
-    "The email includes direct ActBlue donation links, asking for contributions of any size, especially $10, to fund voter outreach and his campaign."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102230150.3.44259abf1914a057@mg-d0.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Final Senate Polls Are So Good, Sarah Can Barely Believe Them",
-   "date": "2026-11-02T15:01-08:00",
-   "url": "https://www.thebulwark.com/p/final-senate-polls-are-so-good-sarah",
-   "bullets": [
-    "Final Senate polls show Democrats ahead, but Sarah doubts their accuracy amid low early voting and fears a Republican turnout collapse.",
-    "Rising gas prices could become Trump’s biggest electoral liability, according to the newsletter.",
-    "The episode teases JD Vance’s harsh New York Times coverage, Peggy Noonan’s MAGA redemption narrative, and Haley Stevens' surprising weekend events."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102215109.3.284d8c8300f09d86@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "How Elon Musk Bought the Midterms. We Did the Math",
-   "date": "2026-11-02T13:51-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/elon-musk-474-million",
-   "bullets": [
-    "Elon Musk spent $474 million on 2026 Republican candidates, the largest single‑donor contribution in U.S. history, to help Donald Trump maintain control of Congress and undermine democratic norms.",
-    "The $474 million equals about 0.05% of Musk’s net worth and is roughly the same amount a median American could spend on a video game and a coffee tumbler."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102200047.3.876b2bfb0f000b9c@mg-d1.substack.com",
-   "newsletter": "Jonathan Cohn - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "A Close-Up View of the Wildest 24 Hours of the El-Sayed Campaign",
-   "date": "2026-11-02T12:00-08:00",
-   "url": "https://www.thebulwark.com/p/a-close-up-view-of-the-wildest-24-hours-abdul-el-sayed-campaign-haley-stevens-mike-rogers-michigan-senate",
-   "bullets": [
-    "Abdul El‑Sayed’s Sunday press conference at a black church was derailed by Rep. Haley Stevens’ surprise endorsement of Republican Mike Rogers, sparking a media frenzy and a rift within the Michigan Democratic Party.",
-    "El‑Sayed’s campaign raised $2.4 million in the hours after Stevens’ endorsement and an 11‑point lead in a New York Times/Siena poll, but his campaign is battling anti‑Arab and anti‑Muslim ads that tap into bigotry.",
-    "Stevens’ public endorsement of Rogers, her subsequent CNN interview, and the withdrawal of a planned joint appearance with El‑Sayed highlight deep divisions over El‑Sayed’s Israel‑related rhetoric and the broader Democratic strategy for Michigan’s Senate race."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102183235.3.ab512d172acbda31@mg-d0.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "The local reporter who took the government to court twice",
-   "date": "2026-11-02T10:32-08:00",
-   "url": "https://post.substack.com/p/the-local-reporter-who-took-the-government",
-   "bullets": [
-    "Laura Belin, a Des Moines reporter, sued the Iowa governor’s office over pandemic open‑records violations and the House chief clerk after being denied press credentials, with legal fees covered by the Institute for Free Speech and reader donations.",
-    "She produces niche, in‑depth Iowa political coverage—early voting data, election‑worker prosecutions, and exclusive scoops like Senator Grassley’s hot‑mic slip—often after being barred from campaign events such as GOP gubernatorial candidate Zach Lahn’s rallies.",
-    "Through the Iowa Writers Collaborative she runs a free Substack, now earning a salary, and highlights how a network of ~70 local newsletters is reviving regional journalism as legacy papers shut down."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261102175214.3.427c7afdece21d24@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "I Believe in the Kaiju Tsunami",
-   "date": "2026-11-02T09:52-08:00",
-   "url": "https://www.thebulwark.com/p/i-believe-in-the-kaiju-tsunami",
-   "bullets": [
-    "The author says the probabilistic model for Senate seats has shifted from a modal outcome of 52 Democratic seats a month ago to about 53‑54 seats today, with the wave gaining momentum.",
-    "He argues the most likely result is now 53 or 54 Democratic senators, but hints he will place his money on a different outcome altogether."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 85,
-  "total": 374
+  "shown": 91,
+  "total": 369
  },
  "brief_status": {
-  "tried": "2026-12-03T08:42-08:00",
+  "tried": "2026-12-04T03:35-08:00",
   "ok": false,
   "note": "provider error"
  }
