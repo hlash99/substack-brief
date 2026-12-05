@@ -1,23 +1,18 @@
 {
- "updated": "2026-12-04T14:04-08:00",
+ "updated": "2026-12-04T20:31-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The looming Nvidia‑China scandal, implicating Trump, the Justice Department, and senior Republicans, dominates political coverage across Zeteo, The Bulwark, and Paul Krugman.",
-   "Debates over Trump’s loyalty and possible treason, highlighted by Susan Rice, John Harwood, and Zeteo’s \"Is the President a Traitor?\" piece, underscore a deepening crisis of executive accountability.",
-   "Midterm and upcoming 2028 election dynamics—white‑woman swing, Democratic intra‑party battles, and Texas governor‑elect Gina Hinojosa’s border policy shift—are the focus of multiple Bulwark analyses.",
-   "The Gaza conflict’s moral and media fallout, from accusations of genocide to NBC’s ad censorship, is driving intense discussion in Zeteo and Beyond Israelism.",
-   "Tech‑driven security concerns, from AI‑threatened encryption to the Nvidia chip export controversy, are uniting coverage in Zeteo and The Bulwark."
+   "Trump’s alleged facilitation of Nvidia chip exports to China has ignited a bipartisan scandal, with Republicans accusing the administration of shielding the tech giant while Democrats push for investigations and sanctions (Krugman, The Bulwark, Zeteo).",
+   "The midterm surge of culturally conservative GOP members—like New York’s Anthony Constantino—illustrates how MAGA’s appeal is now being leveraged by candidates who blend populist rhetoric with unconventional personal brands (Zeteo).",
+   "ICE’s violent detentions of legal travelers and the administration’s hefty fee earnings highlight ongoing civil‑rights concerns amid a broader debate over border enforcement and executive overreach (This Week in Democracy).",
+   "AI’s rapid cryptographic breakthroughs are forcing U.S. firms and the NSA to accelerate post‑quantum encryption adoption, raising fears that current RSA standards could be cracked by state‑aligned actors (Citrini).",
+   "The Democratic Party’s internal “civil war” over leadership and policy direction continues to stall decisive action on key issues like the filibuster and climate legislation, as new leaders like Chuck Schumer face criticism for perceived ineffectiveness (The Bulwark, The Message Box).",
+   "Independent journalism is expanding its reach with discounted subscriptions and on‑ground coverage of the West Bank and UN climate talks, underscoring the growing demand for alternative narratives amid mainstream media controversies (Smart People Talking)."
   ],
   "by": "groq",
   "ids": [
-   "20261201202542.3.7124aa87a19802b2@mg-d1.substack.com",
-   "20261201230221.3.9f6bcf4f8b4b689e@mg2.substack.com",
-   "20261202000257.3.01f0909d5fa005fd@mg-d0.substack.com",
-   "20261202013042.3.543dd6ec04c9f9a9@mg-d1.substack.com",
-   "20261202020056.3.98d556bb79fbdabe@mg2.substack.com",
-   "20261202043040.3.7ef410eeaaffbe0d@mg2.substack.com",
    "20261202112327.3.6bb07162cce8f8f6@mg-d1.substack.com",
    "20261202113053.3.50dcef33db6adb5d@mg-d1.substack.com",
    "20261202120428.3.c04c1553013f3d1c@mg-d0.substack.com",
@@ -49,12 +44,73 @@
    "20261204142130.3.b64bd380ae6277a6@mg-d1.substack.com",
    "20261204154534.3.ffcb52cef79215fc@mg2.substack.com",
    "20261204171908.3.399a532b7402c708@mg-d0.substack.com",
-   "20261204180837.3.87b38c919827010b@mg-d1.substack.com"
+   "20261204180837.3.87b38c919827010b@mg-d1.substack.com",
+   "20261204183515.3.4c16bc4e330f27ff@mg-d0.substack.com",
+   "20261204194727.3.818b8d55af72df50@mg2.substack.com",
+   "20261204215318.3.5a0772123e01060a@mg-d1.substack.com",
+   "20261204220125.3.a930f626ae638361@mg-d0.substack.com",
+   "20261205001538.3.995b3bc4b3a47630@mg-d1.substack.com",
+   "20261205020051.3.00c73a810b9785b7@mg-d1.substack.com",
+   "20261205023028.3.c9adfcf7707eeb7b@mg-d0.substack.com"
   ],
-  "updated": "2026-12-04T10:41-08:00",
+  "updated": "2026-12-04T20:31-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261205023028.3.c9adfcf7707eeb7b@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Haley Stevens’s Bizarre Post Is Raising Eyebrows (w/ Guy Cecil)",
+   "date": "2026-12-04T18:30-08:00",
+   "url": "https://www.thebulwark.com/p/guy-cecil-rejecting-a-theology-of",
+   "bullets": [
+    "Guy Cecil argues that Democratic candidates who foregrounded faith—like the new senator and others such as Talarico, Colom and Rob Sand—showed culturally conservative voters a viable alternative to MAGA’s faith‑centered hate, and even non‑religious candidates should adopt similar voter outreach.",
+    "He notes that Elon Musk’s and Donald Trump’s super‑PACs collectively poured almost $1 billion into the 2022 midterms, yet Haley Stevens emerged as one of Chuck Schumer’s biggest electoral miscalculations.",
+    "Cecil also criticizes Gavin Newsom for conflating criticism with cancellation and mocks a recent apology over a “tiny swimsuit” portrayal of Ralph Reed, highlighting the cultural‑war backlash within the Democratic left."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261205020051.3.00c73a810b9785b7@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "5 Things to Know About MAGA’s Craziest New Congressman",
+   "date": "2026-12-04T18:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/anthony-constantino-5-things-to-know",
+   "bullets": [
+    "Republican Anthony Constantino won New York’s 21st district, becoming one of only six GOP House members in the state after the 2026 midterms, succeeding Elise Stefanik.",
+    "Backed by Donald Trump Jr., JD Vance and Roger Stone—who urged him to run over dinner—Constantino ran on a MAGA platform despite his unconventional persona as a self‑proclaimed rapper, hip‑hop fan and professional boxer."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261205001538.3.995b3bc4b3a47630@mg-d1.substack.com",
+   "newsletter": "Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Rats Off a Sinking Trump",
+   "date": "2026-12-04T16:15-08:00",
+   "url": "https://www.thebulwark.com/p/rats-off-a-sinking-trump",
+   "bullets": [
+    "The show speculates whether Trump will veto the upcoming vote on releasing new Epstein files and whether Democrats have enough votes to override a potential veto.",
+    "It highlights that the latest jobs report shows a sharp decline, describing the numbers as “bad,” and suggests Jensen Huang is being positioned as a scapegoat for broader economic woes."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261204220125.3.a930f626ae638361@mg-d0.substack.com",
+   "newsletter": "This Week in Democracy",
+   "pub": "zeteo",
+   "subject": "This Week in Democracy – Weeks 97 & 98: ICE Holds Pregnant Women in Extended Custody, and Trump Snaps at Woman Jou…",
+   "date": "2026-12-04T14:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-weeks-97-and",
+   "bullets": [
+    "ICE agents violently arrested a man and his daughter on a Seattle airport jet bridge on Nov. 21, despite their legal entry and clean records, prompting a lawyer to call the arrests ‘outrageous and absolutely unacceptable.’",
+    "Trump’s memecoin dinner on Nov. 22 highlighted the crypto’s collapse from $75 to 90 cents, while the administration earned at least $635 million in fees in 2025 and investors lost nearly $4 billion through June 2026.",
+    "Since Trump’s return to office in Jan 2025, EB‑1A ‘extraordinary ability’ visa approvals have fallen from 75% under Biden to 32% in mid‑2026, dramatically reducing visas for top scholars, artists and athletes."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261204215318.3.5a0772123e01060a@mg-d1.substack.com",
    "newsletter": "Sonny Bunch - The Bulwark",
@@ -4956,40 +5012,15 @@
     "Key races highlighted include Gina Hinojosa’s upset in Texas, Annie Andrews’ win, and the near‑defeat of Susan Collins, signaling a generational realignment that still requires a decade of work to fully dismantle Trumpism."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261104030644.3.df8dcd25237187a0@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "*STREAM NOW* Mehdi and Prem Are Live From Michigan!",
-   "date": "2026-11-03T19:06-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/stream-now-mehdi-and-prem-are-live",
-   "bullets": [
-    "The Zeteo live stream from Detroit covers the 2026 midterm results, focusing on tight Senate races in Michigan and Texas, with on‑the‑ground interviews including Michigan candidate Abdul El‑Sayed, Dearborn Mayor Abdullah Hammoud, and former Rep. Andy Levin."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261103231231.3.ff33ea578cdb9889@mg-d0.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "The Election Night Group Chat is live",
-   "date": "2026-11-03T15:12-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/the-election-night-group-chat-is",
-   "bullets": [
-    "Dan Pfeiffer invites subscribers to a live Election Night Group Chat for real‑time results, Q&A, and his analysis, with an hour‑by‑hour guide to key races.",
-    "He’ll be present all night except when on TV or recording Pod Save America, and non‑subscribers are urged to upgrade to join."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 88,
-  "total": 365
+  "shown": 90,
+  "total": 367
  },
  "brief_status": {
-  "tried": "2026-12-04T14:04-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-04T20:31-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
