@@ -1,28 +1,18 @@
 {
- "updated": "2026-12-05T20:04-08:00",
+ "updated": "2026-12-06T13:59-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Measles cases in the U.S. have surged to record highs, prompting a CDC alert and sparking debate over vaccine policy and political blame (Bulwark Takes).",
-   "The Trump‑era “NVIDIA scandal”—alleged illicit chip transfers to China—has become a flashpoint for GOP corruption accusations while the administration shields former President Trump, deepening public distrust (The Message Box, Paul Krugman).",
-   "Gaza’s winter storm has killed a newborn and drowned a child, with 20,000 tents flooded, highlighting the humanitarian crisis amid ongoing conflict (Zeteo).",
-   "The U.S. labor market is stagnating: job growth has collapsed to roughly 33,000 per month, and the unemployment rate is falling as the labor force shrinks, signaling a “Trump Stall” (Paul Krugman).",
-   "Siberian cold‑snap temperatures are projected to plunge to –45 °C, threatening German gas supplies and potentially triggering a European energy crisis (Doomberg).",
-   "Texas Governor‑elect Gina Hinojosa plans to dismantle Abbott’s border crackdown and end the Dilley detention center, reshaping state immigration enforcement (Jim Swift)."
+   "The looming health crises—from record measles spikes to a projected 2029 healthcare collapse—are dominating bipartisan debate, with the Bulwark and Paul Krugman warning of political fallout (Bulbark Takes, Paul Krugman).",
+   "Trump’s entanglement in the NVIDIA scandal and his broader pattern of shielding allies while blaming elites is fueling Republican infighting and public anger (The Bulwark, Dan Pfeiffer, Tim Miller).",
+   "A surge in anti‑Muslim hate crimes and rising Islamophobia is reshaping the national conversation on religious tolerance and security (Zeteo).",
+   "MAGA’s cultural crisis is evident as young right‑wing men rebel against traditionalist advice and the party loses Latino support, signaling a demographic shift (Will Sommer, Sarah Longwell).",
+   "Energy insecurity is tightening as Siberian cold snaps threaten European gas supplies amid low storage, highlighting climate‑linked geopolitical risks (Doomberg).",
+   "Tech‑driven job anxiety and AI‑induced career uncertainty are prompting personal reckonings about future work and purpose (The Substack Post, Citrini)."
   ],
   "by": "groq",
   "ids": [
-   "20261203113317.3.cde493a3d4c7bd2a@mg2.substack.com",
-   "20261203121626.3.215365d648e41e37@mg2.substack.com",
-   "20261203140054.3.b521afbd60ba9774@mg2.substack.com",
-   "20261203141756.3.a9ecf727e0d9b773@mg2.substack.com",
-   "20261203153129.3.093b443c8f81cd44@mg-d0.substack.com",
-   "20261203160204.3.7ffef25597d32d01@mg-d0.substack.com",
-   "20261203163551.3.e0b467d31e9fb89a.zhu6rg8x@mg1.substack.com",
-   "20261203173053.3.451e4a9a9fc9e714@mg-d1.substack.com",
-   "20261203210131.3.e1f2da4a5e85c545@mg2.substack.com",
-   "20261203212309.3.f2eda979564defa0@mg-d1.substack.com",
    "20261203231641.3.641f60e45abd67ab@mg-d1.substack.com",
    "20261204003053.3.e87971811316e4ce@mg-d1.substack.com",
    "20261204011626.3.22e643acf37ed436@mg-d1.substack.com",
@@ -49,12 +39,85 @@
    "20261205190205.3.8a3842ce95606dd8@mg-d0.substack.com",
    "20261205204530.3.291b260b1de8397a@mg2.substack.com",
    "20261206003031.3.4ac28b5c52f4070f@mg-d0.substack.com",
-   "20261206024527.3.82f432681586e415@mg2.substack.com"
+   "20261206024527.3.82f432681586e415@mg2.substack.com",
+   "20261206120207.3.90ee3689a20f1409@mg-d0.substack.com",
+   "20261206121314.3.168bf97458e94d5c@mg-d0.substack.com",
+   "20261206130209.3.21d6d9db79c03352@mg2.substack.com",
+   "20261206150206.3.b5febcc55b19d9d3@mg-d0.substack.com",
+   "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com"
   ],
-  "updated": "2026-12-05T20:04-08:00",
+  "updated": "2026-12-06T13:59-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "The \"Crazy\" Security Risk Trump Took Aboard Air Force One (w/ Julia Curlee) | Bulwark on Sunday",
+   "date": "2026-12-06T12:10-08:00",
+   "url": "https://www.thebulwark.com/p/the-nvidia-scandal-has-a-mountain",
+   "bullets": [
+    "Former CIA officer and NSC official Julia Curlee joins Bill Kristol to recount working for incoming White House press secretary Mike Waltz and to critique Trump’s dismissal of intelligence warnings about Chinese espionage.",
+    "The interview also covers the latest revelations in the Jensen Huang scandal and the growing politicization of the Justice Department as Congress prepares to scrutinize Silicon Valley’s top billionaires."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206150206.3.b5febcc55b19d9d3@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Imam Omar Suleiman Talks Texas Mosque Attacks and Rising Islamophobia",
+   "date": "2026-12-06T07:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/imam-omar-suleiman-talks-texas-mosque",
+   "bullets": [
+    "Two Texas mosques were heavily damaged by arson, a Quran was burned, and dead pigs were found in a Georgia mosque, while a Somali‑American Uber driver died after a hate‑motivated assault, illustrating a surge in anti‑Muslim attacks since the midterms.",
+    "Pew Research data indicate that U.S. attitudes toward Islam are now more negative than they were immediately after 9/11, prompting Imam Omar Suleiman and host Mehdi to warn that Islamophobia could intensify ahead of the 2028 election.",
+    "Suleiman argues that political pressure is needed to stop narratives portraying Muslims as a threat, noting that even a Democratic ‘blue wave’ will not extinguish the underlying paranoia and hate."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206130209.3.21d6d9db79c03352@mg2.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "MAGA Men Revolt After Trumper Tells Them to Marry, Get Jobs",
+   "date": "2026-12-06T05:02-08:00",
+   "url": "https://www.thebulwark.com/p/maga-men-revolt-after-trumper-tells-them-to-marry-get-jobs",
+   "bullets": [
+    "Turning-point USA staffer Tyler Bowyer urged disaffected MAGA men to quit video‑game escapism, get married, attend church, and learn trades like plumbing and landscaping, warning that America will lose men if they don’t focus on family and career.",
+    "His advice sparked backlash from young right‑wing men who claim the economy favors women, minorities and immigrants, and who deride manual‑labour jobs as back‑breaking and undesirable.",
+    "The newsletter ends with a pitch for a free 30‑day trial of Bulwark+ to access more reporting on the American right."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206121314.3.168bf97458e94d5c@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "A New Agenda for Healthcare Reform, Part II",
+   "date": "2026-12-06T04:13-08:00",
+   "url": "https://paulkrugman.substack.com/p/a-new-agenda-for-healthcare-reform-ee6",
+   "bullets": [
+    "Krugman predicts that with Trump or a similar Republican president, the next two years will be dominated by investigations rather than legislation, but a Democratic trifecta is likely by 2029, enabling major reforms comparable to the War on Poverty or Social Security.",
+    "He argues that a looming healthcare crisis by 2029, driven by Republican policies, will create political momentum for universal health insurance, and outlines six reform topics he will cover beyond the paywall."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206120207.3.90ee3689a20f1409@mg-d0.substack.com",
+   "newsletter": "James Horton, PhD. from Moonshots",
+   "pub": "jimhorton",
+   "subject": "Facets of Procrastination",
+   "date": "2026-12-06T04:02-08:00",
+   "url": "https://jimhorton.substack.com/p/facets-of-procrastination",
+   "bullets": [
+    "Horton argues that procrastination research relies too heavily on surveys and lacks in‑vivo descriptions, leaving a gap in understanding the moment‑by‑moment mental experience of procrastinators.",
+    "He identifies two under‑described facets: 'Saturation'—a chaotic indecision where multiple tasks compete for attention, best managed by deliberately eliminating options; and 'Diffusion'—a spread‑thin focus that hampers creative start‑ups, which deadline pressure normally sharpens.",
+    "Drawing from his own graduate‑school struggles, Horton suggests practical fixes: shut down competing impulses to combat Saturation, and use controlled pressure or structured deadlines to overcome Diffusion."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261206024527.3.82f432681586e415@mg2.substack.com",
    "newsletter": "Bulwark Takes",
@@ -4752,149 +4815,14 @@
     "The episode also includes a interview with North Carolina’s Anderson Clayton and links to campaign ads and a ‘Nobody Knows Anything’ podcast from Flaherty."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261105205618.3.95c3f12624f316b8@mg-d1.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "My Bar Crawl Through the MAGA Meltdown",
-   "date": "2026-11-05T12:56-08:00",
-   "url": "https://www.thebulwark.com/p/my-bar-crawl-through-the-maga-meltdown",
-   "bullets": [
-    "Joe Perticone recounts being denied a reservation at Butterworth’s, a Capitol Hill bar popular with MAGA supporters, after security tightened for Election Night.",
-    "He planned to use the venue as a brief stop while covering chaotic watch parties, illustrating the clash of celebratory excess and political despair on election night."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105173007.3.e618c091bf95046a@mg2.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Conspiracy to Push Donald Trump Aside",
-   "date": "2026-11-05T09:30-08:00",
-   "url": "https://www.thebulwark.com/p/jd-vance-replace-donald-trump-conspiracy",
-   "bullets": [
-    "JD Vance launched his 2028 campaign by blaming Trump’s Iran policy, inflation, and close ties to Israel, urging Trump to surrender on Iran, cut ties with Israel, and drop tariffs to avoid Republican defeat.",
-    "Vance’s post suggests a coordinated effort with two other unnamed figures to push Trump out of the GOP race, though it’s unclear if Trump himself was involved in the strategy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105160242.3.099cb8022d45bea9@mg2.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "The World’s Most Powerful Government Is Targeting This Man for Pro-Palestine Speech",
-   "date": "2026-11-05T08:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/the-worlds-most-powerful-government",
-   "bullets": [
-    "Georgetown scholar Badar Khan Suri, an Indian legal resident, was detained for two months by ICE and targeted for deportation after criticizing Israel’s Gaza assault, sparking a federal judge’s release order.",
-    "The U.S. government’s renewed deportation effort could set a precedent for using immigration enforcement to punish pro‑Palestine speech, raising concerns about free‑speech limits.",
-    "Suri’s case highlights the personal toll of such crackdowns, as he endured multiple facility transfers, family separation, and costly legal battles while advocating for democracy and Gaza’s plight."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105160124.3.2f89fc03162bddd9@mg-d0.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Right’s Election Meltdown Is Just Getting Started",
-   "date": "2026-11-05T08:01-08:00",
-   "url": "https://www.thebulwark.com/p/right-wing-media-2026-midterm-election-meltdown-is-just-getting-started",
-   "bullets": [
-    "Conservative influencers like Benny Johnson rode a brief high from a 1,020‑vote GOP win in Guam, then pivoted to despair as Democrats secured a massive House sweep and at least 54 Senate seats.",
-    "Midterm losses sparked infighting: Dave Smith clashed with Jack Posobiec on Piers Morgan, Matt Walsh advocated a nuclear‑armed Iran to block a ‘Communist’ win, and Liz Wheeler blamed the Justice Department’s inaction for GOP defeat.",
-    "Republican leaders, including JD Vance, Donald Trump Jr., and Ron DeSantis, blamed the Iran war and demographic shifts, while far‑right figures like Laura Loomer warned of an ‘Islamic takeover’ and questioned their faith."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105143123.3.9ffc268b9a9dbbb6@mg-d1.substack.com",
-   "newsletter": "Here Be Dragons from Barbara F. Walter",
-   "pub": "barbarafwalter",
-   "subject": "Eight Things We Learned From the Midterms",
-   "date": "2026-11-05T06:31-08:00",
-   "url": "https://barbarafwalter.substack.com/p/eight-things-we-learned-from-the",
-   "bullets": [
-    "Nearly 124.3 million Americans voted in the midterms—about 12 million more than 2022—making it the second‑highest turnout since 1914, with 70 % of voters under 30 favoring Democrats; 58 % of Latino men and 69 % of Latino women voted Democratic, reversing Trump’s 2024 gains; white women shifted from a 10‑point Trump advantage to a narrow Democratic edge, while white evangelical Christians remained 80 % Republican; Democrats captured governorships and flipped legislative chambers in Michigan, Minnesota, Nevada, Pennsylvania, Wisconsin, Georgia, Iowa, Ohio, and Texas, giving them control over state election rules through 2028; no significant election misconduct was reported, and Trump accepted the results, signaling a potential end to post‑election contestation."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105143003.3.72f31e17ec876f7d@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Here’s What Happens When Trump’s Star Implodes",
-   "date": "2026-11-05T06:30-08:00",
-   "url": "https://www.thebulwark.com/p/heres-what-happens-when-trumps-star-implodes-gop-vance-iran-midterms-canada",
-   "bullets": [
-    "The midterm election saw a dramatic blue wave, highlighted by Democrat Zach Dembo’s 9‑point win in Kentucky’s 6th District, signaling a massive shift toward Democrats nationwide.",
-    "Vice President J.D. Vance publicly blamed the GOP’s loss on the Iran war and called for a pivot to cost‑of‑living issues, Israel policy changes, and ending the war—an unprecedented critique from a Trump ally.",
-    "Trump’s own response was detached, focusing on personal projects like a new East Wing ballroom while the GOP, including figures like DeSantis and Carlson, openly questioned his leadership and the future of the party."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105120659.3.ca61028f8633d397@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "🫣 Republicans Groan: Trump and Stephen Miller ‘Screwed’ Us, and Killed Our 2026 Dreams!",
-   "date": "2026-11-05T04:06-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/republicans-groan-trump-and-stephen",
-   "bullets": [
-    "Republican elites blame President Trump and his adviser Stephen Miller for the GOP’s 2026 midterm losses, citing Trump’s illegal Iran war, rising costs, and mass deportations that eroded Hispanic support.",
-    "The blame focuses on Trump’s policy failures—particularly the 2024 immigration crackdown and the “War Secretary” Pete Hegseth’s Iran campaign—while Miller’s domestic agenda is singled out for causing voter backlash.",
-    "The narrative frames the GOP’s defeat as a direct result of Trump’s actions, with donors and lawmakers reluctant to name him publicly due to fear of backlash and career damage."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105120345.3.4b6e6382597bef15@mg-d0.substack.com",
-   "newsletter": "James Horton, PhD. from Moonshots",
-   "pub": "jimhorton",
-   "subject": "Chase Your Phantoms",
-   "date": "2026-11-05T04:03-08:00",
-   "url": "https://jimhorton.substack.com/p/echoes-down-the-cave",
-   "bullets": [
-    "James Horton shifted to a 25‑hour circadian rhythm in late 2025, eliminating morning grogginess and seasonal depression, but discovered Wellbutrin XL causes cloud‑brain when not depressed, leading to a summer of mental fog.",
-    "He completed two of four 8,000‑word academic journal articles, delaying Substack output; his pattern of “purpose creep” has inflated his posts to over 3,000 words, prompting a new strategy to finish one long piece per month while experimenting with shorter formats."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105112437.3.c8ac396e009475e3@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "What Democrats Can Do",
-   "date": "2026-11-05T03:24-08:00",
-   "url": "https://paulkrugman.substack.com/p/what-democrats-can-do",
-   "bullets": [
-    "Democrats should use their new committee control to launch subpoenas exposing Trump’s corruption while passing popular, progressive legislation—like ACA subsidy restoration, Medicare expansions, and stronger Ukraine aid—knowing Trump will veto and forcing Republican votes on overrides.",
-    "By forcing Trump’s vetoes on well‑crafted bills, Democrats can highlight Republican complicity, potentially win some GOP overrides on issues such as sanctions on Russia, and build a policy platform for the 2028 elections.",
-    "Krugman notes the market’s reaction: oil prices fell and the Dow rose 1,500 points after the midterms, reflecting reduced war risk despite Trump’s continued veto power."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105110301.3.ab353c145f040c8e@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump’s Crushing Defeat Just Changed How the World Sees America",
-   "date": "2026-11-05T03:03-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-crushing-defeat-just-changed",
-   "bullets": [
-    "Former CIA officer Marc Polymeropoulos and journalist Michael Weiss argue that Trump’s midterm losses have prompted allies to celebrate, seeing a shift away from his destabilizing foreign policy.",
-    "They warn the results empower Ukraine against Russia, constrain Iran’s aggression, and expose Netanyahu’s gamble on MAGA as costly for Israel.",
-    "The hosts predict intense congressional investigations of Trump’s inner circle and forecast that JD Vance and Elon Musk will suffer major political setbacks from the election outcome."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 90,
-  "total": 358
+  "shown": 88,
+  "total": 353
  },
  "brief_status": {
-  "tried": "2026-12-05T20:04-08:00",
+  "tried": "2026-12-06T13:59-08:00",
   "ok": true
  }
 }
