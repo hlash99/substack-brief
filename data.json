@@ -1,30 +1,18 @@
 {
- "updated": "2026-12-05T13:58-08:00",
+ "updated": "2026-12-05T20:04-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s alleged facilitation of Nvidia chip exports to China has ignited a bipartisan scandal, with Republicans accusing the administration of shielding the tech giant while Democrats push for investigations and sanctions (Krugman, The Bulwark, Zeteo).",
-   "The midterm surge of culturally conservative GOP members—like New York’s Anthony Constantino—illustrates how MAGA’s appeal is now being leveraged by candidates who blend populist rhetoric with unconventional personal brands (Zeteo).",
-   "ICE’s violent detentions of legal travelers and the administration’s hefty fee earnings highlight ongoing civil‑rights concerns amid a broader debate over border enforcement and executive overreach (This Week in Democracy).",
-   "AI’s rapid cryptographic breakthroughs are forcing U.S. firms and the NSA to accelerate post‑quantum encryption adoption, raising fears that current RSA standards could be cracked by state‑aligned actors (Citrini).",
-   "The Democratic Party’s internal “civil war” over leadership and policy direction continues to stall decisive action on key issues like the filibuster and climate legislation, as new leaders like Chuck Schumer face criticism for perceived ineffectiveness (The Bulwark, The Message Box).",
-   "Independent journalism is expanding its reach with discounted subscriptions and on‑ground coverage of the West Bank and UN climate talks, underscoring the growing demand for alternative narratives amid mainstream media controversies (Smart People Talking)."
+   "Measles cases in the U.S. have surged to record highs, prompting a CDC alert and sparking debate over vaccine policy and political blame (Bulwark Takes).",
+   "The Trump‑era “NVIDIA scandal”—alleged illicit chip transfers to China—has become a flashpoint for GOP corruption accusations while the administration shields former President Trump, deepening public distrust (The Message Box, Paul Krugman).",
+   "Gaza’s winter storm has killed a newborn and drowned a child, with 20,000 tents flooded, highlighting the humanitarian crisis amid ongoing conflict (Zeteo).",
+   "The U.S. labor market is stagnating: job growth has collapsed to roughly 33,000 per month, and the unemployment rate is falling as the labor force shrinks, signaling a “Trump Stall” (Paul Krugman).",
+   "Siberian cold‑snap temperatures are projected to plunge to –45 °C, threatening German gas supplies and potentially triggering a European energy crisis (Doomberg).",
+   "Texas Governor‑elect Gina Hinojosa plans to dismantle Abbott’s border crackdown and end the Dilley detention center, reshaping state immigration enforcement (Jim Swift)."
   ],
   "by": "groq",
   "ids": [
-   "20261202112327.3.6bb07162cce8f8f6@mg-d1.substack.com",
-   "20261202113053.3.50dcef33db6adb5d@mg-d1.substack.com",
-   "20261202120428.3.c04c1553013f3d1c@mg-d0.substack.com",
-   "20261202121714.3.6365af14b3ea375c@mg-d1.substack.com",
-   "20261202141150.3.1d44e0e26cbe2801@mg2.substack.com",
-   "20261202173524.3.0a9ecfb8a0867873@mg-d1.substack.com",
-   "20261202180134.3.90f6c983ea820d0b@mg-d0.substack.com",
-   "20261202192504.3.27738bf4caf34219@mg-d0.substack.com",
-   "20261202203433.3.924bca3a3de9849d.pu7q8l4c@mg1.substack.com",
-   "20261202220139.3.ed2f2a36bdffe732@mg-d1.substack.com",
-   "20261203000136.3.340df202397b7dc4@mg-d1.substack.com",
-   "20261203010038.3.bc5797c52a665b0f@mg2.substack.com",
    "20261203113317.3.cde493a3d4c7bd2a@mg2.substack.com",
    "20261203121626.3.215365d648e41e37@mg2.substack.com",
    "20261203140054.3.b521afbd60ba9774@mg2.substack.com",
@@ -51,12 +39,50 @@
    "20261204220125.3.a930f626ae638361@mg-d0.substack.com",
    "20261205001538.3.995b3bc4b3a47630@mg-d1.substack.com",
    "20261205020051.3.00c73a810b9785b7@mg-d1.substack.com",
-   "20261205023028.3.c9adfcf7707eeb7b@mg-d0.substack.com"
+   "20261205023028.3.c9adfcf7707eeb7b@mg-d0.substack.com",
+   "20261205100151.3.4ca26b2167eba5a4@mg-d1.substack.com",
+   "20261205113048.3.badbda739aca5624@mg2.substack.com",
+   "20261205132929.3.53cb6921363cf7a1@mg2.substack.com",
+   "20261205134016.3.7b415624268d0433@mg-d1.substack.com",
+   "20261205140213.3.50ae01773935b253@mg-d1.substack.com",
+   "20261205161026.3.647dd6b597a92968@mg2.substack.com",
+   "20261205190205.3.8a3842ce95606dd8@mg-d0.substack.com",
+   "20261205204530.3.291b260b1de8397a@mg2.substack.com",
+   "20261206003031.3.4ac28b5c52f4070f@mg-d0.substack.com",
+   "20261206024527.3.82f432681586e415@mg2.substack.com"
   ],
-  "updated": "2026-12-04T20:31-08:00",
+  "updated": "2026-12-05T20:04-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261206024527.3.82f432681586e415@mg2.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "America’s Measles Numbers Should Stop Everyone in Their Tracks",
+   "date": "2026-12-05T18:45-08:00",
+   "url": "https://www.thebulwark.com/p/americas-measles-numbers-should-stop",
+   "bullets": [
+    "Sam Stein and Jonathan Cohn warn that U.S. measles cases have surged to record levels, with a CDC health alert noting a sharp rise in child deaths nationwide.",
+    "They criticize RFK Jr.’s Fox News interview that blames the Biden administration for the outbreak, while noting the Trump administration’s proposal to alter the MMR vaccine schedule.",
+    "The authors argue the incoming Congress must pressure HHS to enforce stricter vaccination policies and improve outbreak reporting."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206003031.3.4ac28b5c52f4070f@mg-d0.substack.com",
+   "newsletter": "Mona Charen - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "JD Vance’s Populist Makeover Has One Obvious Problem (w/ Edward Luce)",
+   "date": "2026-12-05T16:30-08:00",
+   "url": "https://www.thebulwark.com/p/jd-vances-populist-makeover-has-one",
+   "bullets": [
+    "Mona Charen and FT’s Edward Luce warn that Trump’s former Silicon Valley allies face a growing political backlash as tech billionaires adopt increasingly nationalist, anti‑regulation ideologies that clash with mainstream politics.",
+    "They argue JD Vance and Marco Rubio are unlikely to shed Trump’s political baggage, limiting their appeal despite recent populist rebranding efforts.",
+    "The hosts flag the Nvidia insider‑trading scandal as a catalyst for a wave of congressional investigations that could expose and curb the power of America’s corporate elite."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261205204530.3.291b260b1de8397a@mg2.substack.com",
    "newsletter": "Bulwark Takes",
@@ -4861,81 +4887,14 @@
     "The hosts predict intense congressional investigations of Trump’s inner circle and forecast that JD Vance and Elon Musk will suffer major political setbacks from the election outcome."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261105023042.3.2d5caa72c1bb2da2@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Will Sommer & Sam Stein: MAGA is Losing Their Effing Minds",
-   "date": "2026-11-04T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/maga-is-losing-their-effing-minds",
-   "bullets": [
-    "Donald Trump ignored the midterm defeat, instead touring a White House ballroom construction site to admire chandeliers, kitchen layouts and a steel beam, prioritizing a vanity project over political fallout.",
-    "Republican leaders such as Laura Loomer, Marjorie Taylor Greene, Mark Levin, and Nancy Mace engaged in a heated blame game, trading insults and pointing fingers at each other for the losses, while Trump remained absent from the scene."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105020053.3.5ee9e79f961fe76b@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Will the Democratic Leadership Dare to Be Bold?",
-   "date": "2026-11-04T18:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/will-the-democratic-leadership-dare",
-   "bullets": [
-    "The 2026 midterms saw Democrats win Senate seats in Kansas, Maine, Ohio, Iowa, North Carolina (20‑point margin), South Carolina (4‑point margin) and Texas (James Talarico beat Ken Paxton by 12 points), giving the party 54‑56 Senate seats in 2027 and likely 250+ House seats.",
-    "The massive Democratic majorities mean no single caucus—whether the left‑leaning “Squad” or centrist figures like Senator John Fetterman—can control the agenda, but they also face high expectations to act decisively against the Trump administration amid a party split on ideology and tactics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105010308.3.cacf085e179b5a44@mg2.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Sh*t Just Got a Lot Easier for the Democratic Party Project",
-   "date": "2026-11-04T17:03-08:00",
-   "url": "https://www.thebulwark.com/p/midterms-2026-democratic-party-project-maps-candidates",
-   "bullets": [
-    "Trump’s 2016 win shattered Democratic confidence, leading to a defensive posture that treated large swaths of the country as unwinnable; recent 2024 results challenge that narrative.",
-    "In 2024, Democrats won key Senate races—Cooper (NC), Talarico (TX), Andrews (SC), Hamilton (KS), Brown (OH), Turek (IA)—and flipped governorships in Georgia, Iowa, Texas, Ohio, and Nevada, plus major state‑legislature gains."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261104231529.3.5d1ba423bbe0b0ce@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Fox Finds Itself In a ‘Hell of a Pickle’ as America Turns on Trump",
-   "date": "2026-11-04T15:15-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/fox-finds-itself-in-a-hell-of-a-pickle",
-   "bullets": [
-    "Fox News struggled to blame Trump for the 2024 blue wave, yet avoided attacking him, revealing a deep identity crisis as the network tries to pivot while still tied to his brand.",
-    "The network’s election‑night coverage devolved into a prolonged struggle session, with hosts scrambling for excuses to explain the GOP’s blowout, highlighting their inability to distance themselves from Trump’s influence."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261104220539.3.9cb76740e4760d5e@mg2.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "‘Latino Fury’: How Anti-ICE Fervor Helped Democrats Take Back Congress",
-   "date": "2026-11-04T14:05-08:00",
-   "url": "https://www.thebulwark.com/p/latino-fury-how-anti-ice-fervor-helped-democrats-midterms-blue-wave-immigration-economy",
-   "bullets": [
-    "Latino voters swung decisively toward Democrats in 2024, driven by anti‑ICE sentiment and economic concerns, with Latino turnout in Texas’s Rio Grande Valley surpassing 2024 levels and a 70‑point swing for Democrat James Talarico in 97‑percent Latino Starr County.",
-    "Talarico’s campaign spent over $16 million on TV ads, including $5 million on primary TV and $10 million in the fall, using stark language about ICE as a “secret police force” and highlighting the kidnapping of children to galvanize Latino voters.",
-    "Democratic consultants ran targeted Spanish‑language ads across red states—Kansas, Nebraska, Texas—emphasizing ICE abuses and Trump’s immigration policies, successfully unseating Republican incumbents like Monica De La Cruz in Texas’s 15th Congressional District."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
   "shown": 90,
-  "total": 361
+  "total": 358
  },
  "brief_status": {
-  "tried": "2026-12-05T13:58-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-05T20:04-08:00",
+  "ok": true
  }
 }
