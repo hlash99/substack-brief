@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:59-08:00",
+ "updated": "2026-12-06T20:21-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -50,6 +50,61 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261207021531.3.d90f146275be6c9c@mg-d1.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Andrew Weissmann Has Had Enough of Todd Blanche",
+   "date": "2026-12-06T18:15-08:00",
+   "url": "https://www.thebulwark.com/p/andrew-weissmann-has-had-enough-of",
+   "bullets": [
+    "Andrew Weissmann argues that Nvidia’s missing SEC filing signals deeper misconduct that remains undisclosed, citing his Enron prosecution experience as evidence that more damning proof is forthcoming.",
+    "Todd Blanche is portrayed as attempting to minimize the Nvidia scandal, while the article criticizes the Trump administration for evading accountability over the issue."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206234709.3.13d3ae99a30ebb54@mg-d1.substack.com",
+   "newsletter": "Jonathan Cohn - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Inside Story of El-Sayed’s Chaotic, Brutal, Winning Campaign",
+   "date": "2026-12-06T15:47-08:00",
+   "url": "https://www.thebulwark.com/p/inside-story-el-sayed-chaotic-brutal-campaign-bullied-bullies-michigan-senate",
+   "bullets": [
+    "Abdul El‑Sayed narrowly won Michigan’s Senate primary on Aug 3, 2026, after early Detroit precincts overperformed for opponent Haley Stevens by 50‑plus points, prompting a tense, late‑night count before the AP called the race at 10 a.m. the next day.",
+    "Republican nominee Mike Rogers, a seven‑term former congressman and Trump‑aligned Senate hopeful, shifted from a pro‑business record to echoing Trump’s election‑fraud claims, avoiding direct mentions of the president while still courting his base amid declining Trump popularity in Michigan.",
+    "The NRSC launched attack ads within 24 hours of the primary, accusing El‑Sayed of supporting “releasing murderers” through sentencing reform and of associating with extremist figures, marking the start of an unusually brutal general‑election campaign."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206230430.3.c0680c1532a819bd@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "The Trump Era Is Evil: We Should Say It Out Loud",
+   "date": "2026-12-06T15:04-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/the-trump-era-is-evil-we-should-say",
+   "bullets": [
+    "General Mark Milley called Trump “fascist to the core,” but the term fell out of use as media and critics preferred “authoritarian,” softening public alarm despite continued abuses.",
+    "The 2024 midterm Democrats’ win reflected widespread revulsion to Trump-era moral corruption, not just economic concerns, as voters rejected officials who traded political power for cryptocurrency gains.",
+    "The author’s new book, Call It Evil, argues that labeling Trump’s era as “evil” captures the profound moral decay better than softer terms, despite the word’s controversial, incendiary nature."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261206223037.3.997cb48d5e859afe@mg2.substack.com",
+   "newsletter": "Marc & Michael - Reporter and The Spy",
+   "pub": "thebulwark",
+   "subject": "Trump Has His Eye on a Replacement for Pete Hegseth",
+   "date": "2026-12-06T14:30-08:00",
+   "url": "https://www.thebulwark.com/p/scoop-the-cia-had-secret-role-in",
+   "bullets": [
+    "Marc and Michael dissect Nvidia CEO Jensen Huang’s Senate testimony, focusing on his SF‑86 disclosures and Q‑clearance eligibility, suggesting potential security clearance concerns for tech leaders.",
+    "They argue Trump is pressuring European allies to purchase U.S. weapons, while Europe pushes for an independent defense industrial base, raising tensions over NATO’s transatlantic security role.",
+    "The episode also examines Ukraine’s covert operations against Russia, assessing what these actions reveal about Kyiv’s capabilities and the conflict’s evolving dynamics."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com",
    "newsletter": "Bulwark Takes",
@@ -4759,62 +4814,6 @@
     "Pfeiffer warns that misreading this victory—like Republicans did after 1994 and 2010—could lead to strategic errors in candidate selection, electability narratives, and congressional priorities for the next two years."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261106033040.3.1ab8ed45149b71de@mg2.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Supreme Court Plans Just Hit a Massive Roadblock",
-   "date": "2026-11-05T19:30-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-supreme-court-plans-just-hit",
-   "bullets": [
-    "Longwell and Weissmann argue that the recent judicial defeats of Trump’s election interference limit his ability to shape the Supreme Court, forcing a shift to congressional accountability measures.",
-    "They outline how Congress can use its new investigative powers and potential legislation to impose stronger guardrails on executive misconduct.",
-    "The episode promotes a 20% discount on Bulwark+ subscriptions, urging listeners to support continued coverage of these accountability efforts."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106012856.3.82e276be6e5ec639@mg-d0.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Revenge of the (Democratic Budget) Nerds",
-   "date": "2026-11-05T17:28-08:00",
-   "url": "https://www.thebulwark.com/p/revenge-of-the-democratic-budget-nerds-russell-vought-omb",
-   "bullets": [
-    "Democratic leaders plan to restore Congress’s budgetary authority by targeting OMB Director Russell Vought, whom Rep. Brendan Boyle calls the “most dangerous man in America.”",
-    "Vought, a former Trump‑era official, is credited with enabling authoritarian budget moves and is described by Georgetown professor David A. Super as “evil” despite his competence.",
-    "The article outlines constitutional threats posed by Vought’s actions and urges the new Democratic majorities to use budget powers to reinstate separation of powers and punish him."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105230930.3.63e44a7a431a83a6@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "MAGA Influencer Russell Brand Convicted of Rape",
-   "date": "2026-11-05T15:09-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/maga-influencer-russell-brand-convicted",
-   "bullets": [
-    "A UK jury convicted Russell Brand of one count of rape and three counts of sexual assault involving four women for incidents between 2004 and 2009, and denied his bail request pending a significant prison term.",
-    "The conviction follows Brand’s rapid right‑wing shift since 2023, including appearances with Trump allies, a public conversion to Christianity, and participation in MAGA‑aligned events such as the 2024 RNC and 2025–2026 MAHA summits.",
-    "The article links Brand’s case to a broader pattern of sexual‑misconduct allegations among Trump‑associated figures, citing convictions and accusations against Donald Trump, Mike Tyson, Ted Nugent, George Nader, Pete Hegseth, Matt Gaetz, Elon Musk, and others."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261105230115.3.c9c1cc1948a833ed@mg-d1.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "JD Vance Attacked His Faith. Now He’s Headed to the Senate. (w/ Adam Hamilton & Rob Flaherty)",
-   "date": "2026-11-05T15:01-08:00",
-   "url": "https://www.thebulwark.com/p/adam-hamilton-knock-holes-in-the",
-   "bullets": [
-    "Methodist pastor Adam Hamilton, upset by ICE policies, healthcare cuts and perceived Christian hypocrisy in D.C., defeated incumbent Roger Marshall in Kansas and is now senator‑elect.",
-    "Tim Miller’s show features Hamilton and former Kamala campaign staffer Rob Flaherty discussing the rise of midterm stars, Democratic messaging challenges, big GOP wins in GA, NC and PA, and the new Congress’s AI policy worries.",
-    "The episode also includes a interview with North Carolina’s Anderson Clayton and links to campaign ads and a ‘Nobody Knows Anything’ podcast from Flaherty."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -4822,7 +4821,8 @@
   "total": 353
  },
  "brief_status": {
-  "tried": "2026-12-06T13:59-08:00",
-  "ok": true
+  "tried": "2026-12-06T20:21-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
