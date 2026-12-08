@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:21-08:00",
+ "updated": "2026-12-07T19:40-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -50,6 +50,115 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261208033048.3.67a2c1fdbba30de8@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "An Old Natalie Harp Video Makes Her Story Even Stranger",
+   "date": "2026-12-07T19:30-08:00",
+   "url": "https://www.thebulwark.com/p/natalie-harps-story-doesnt-add-up",
+   "bullets": [
+    "New York Magazine’s investigation casts doubt on Natalie Harp’s cancer narrative, citing inconsistencies in her medical history, experimental treatment claims, and sterile‑water story.",
+    "Harps’ rapid rise to Trump’s inner circle is examined, highlighting how a figure with many unanswered questions gained extraordinary presidential access.",
+    "The piece underscores the growing scrutiny of Harp’s background amid ongoing political and media investigations."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208011028.3.8c3101856e6552e0@mg-d1.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Candace Owens Is Getting the Candace Owens Treatment",
+   "date": "2026-12-07T17:10-08:00",
+   "url": "https://www.thebulwark.com/p/candace-owens-is-getting-the-candace-owens-treatment-conspiracy-theories-glacier",
+   "bullets": [
+    "Candace Owens’ 2025‑2026 rise was fueled by conspiracy claims about Charlie Kirk’s murder and Turning Point USA, leading to two libel suits and a growing but volatile fanbase.",
+    "Owens’ October 2026 ad for the Glacier VPN—promised by former SEAL Shawn Ryan as a “Tier One” privacy tool—triggered backlash from her own conspiracy‑theorist followers, who accused her of deep‑state collusion and urged her to drop the endorsement."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207231035.3.17298629bef97bbd@mg-d0.substack.com",
+   "newsletter": "George Conway - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Bizarre Speeches Are Becoming Impossible to Spin (w/ Aaron Rupar)",
+   "date": "2026-12-07T15:10-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-bizarre-speeches-are-becoming",
+   "bullets": [
+    "Aaron Rupar reveals that Trump’s recent speeches are increasingly erratic, with bizarre statements that are hard to spin or contextualize for mainstream media.",
+    "Conway argues that Trump’s inner circle has built a fantasy world around him, shielding him from accountability while he loses political power.",
+    "He questions whether Trump’s loss of influence could prompt Republicans to consider removing him from office, citing growing internal dissent."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207180622.3.acfd96d2dc3ae1d7@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Huangageddon",
+   "date": "2026-12-07T10:06-08:00",
+   "url": "https://www.thebulwark.com/p/huangageddon",
+   "bullets": [
+    "Jensen Huang’s Nvidia has engineered a “chip‑backed” subprime‑style financing system, lending to AI firms and taking equity stakes that create artificial demand and expose Nvidia to high debt and collateral risk.",
+    "The model mirrors 2008’s mortgage‑backed securities: Nvidia’s loans are backed by chips whose value can plummet if AI demand drops, potentially turning Nvidia into a national security and financial crisis trigger.",
+    "Huang’s aggressive tactics—including alleged secret deals with China and a willingness to break laws—have amplified investor confidence but also raised concerns about regulatory compliance and long‑term stability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207160230.3.38c7bff8f2e7318b@mg-d1.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "Should Iran Have a Nuclear Weapon? Legendary U.S. Scholar John Mearsheimer Thinks So",
+   "date": "2026-12-07T08:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/should-iran-have-a-nuclear-weapon",
+   "bullets": [
+    "John Mearsheimer argues the Iran war shows the U.S. remains powerful but has limits on projecting power, and that Iran’s leaders are rational, cautious actors who would pursue nuclear weapons if they could.",
+    "Mearsheimer claims Israel’s influence, via AIPAC, shapes negative U.S. views of the Middle East and that new Israeli leadership may or may not bring lasting change."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207142846.3.f6472a06c470c4e2@mg2.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Chuck Schumer and the Twilight of the Boomers",
+   "date": "2026-12-07T06:28-08:00",
+   "url": "https://www.thebulwark.com/p/chuck-schumer-and-the-twilight-of-the-boomers-senate-leader-democrats-majority-retire-2028",
+   "bullets": [
+    "Chuck Schumer announced on Sunday he will not run in 2028, marking the end of the last senior Democrat who rose to power in the 1980s‑90s alongside figures like Mitch McConnell, Harry Reid, Joe Biden and the Clintons.",
+    "The piece argues Schumer’s legacy is mixed: he drove major Senate victories and gun‑control initiatives such as post‑Brady interstate trafficking laws, but lacked the Machiavellian reputation of McConnell or the charismatic appeal of Bill Clinton.",
+    "Anecdotes from former staffers highlight Schumer’s personal quirks—his flip phone, karaoke habit, and love of a Capitol Hill Chinese eatery—while noting his behind‑the‑scenes work, like persuading Lisa Murkowski to help defeat the 2017 ACA repeal."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207121545.3.b1a37632a7939e4c@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Will AOC Run for Senate… and AES for President?",
+   "date": "2026-12-07T04:15-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/will-aoc-run-for-senate-and-aes-for",
+   "bullets": [
+    "AOC praised retiring Senate Majority Leader Chuck Schumer but stayed silent on whether she’ll run for his New York seat in 2028, fueling speculation that she might aim for the presidency, especially after the New York DSA urged her to consider a White House bid.",
+    "Michigan Senate‑elect Abdul El‑Sayed told CNN he has no interest in a presidential run, focusing on his six‑year Senate term, though his new Penguin Random House book deal hints at future national ambitions."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261207113857.3.3d57317696af34ba@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Making America Shrink Again",
+   "date": "2026-12-07T03:38-08:00",
+   "url": "https://paulkrugman.substack.com/p/making-america-shrink-again",
+   "bullets": [
+    "The Brookings analysis cited shows hundreds of thousands of deportations and similar numbers of voluntary departures under Trump, turning net immigration negative and risking a 2026 population decline—the first in U.S. history.",
+    "Krugman argues that the anti‑immigrant crackdown has stalled job growth by shrinking the labor pool, while native‑born unemployment has remained unchanged, disproving the claim that immigrants take jobs.",
+    "He warns that a shrinking, less‑immigrant workforce will lower per‑capita GDP and strain Social Security and Medicare, urging Democrats to pursue bipartisan immigration reform if they secure a 2028 trifecta."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261207021531.3.d90f146275be6c9c@mg-d1.substack.com",
    "newsletter": "Sarah Longwell - The Bulwark",
@@ -4637,191 +4746,14 @@
     "Doomberg argues the delayed attacks signal a broader Russian strategy to split Ukraine and may presage a larger escalation they label a looming World War III scenario involving Iran."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261107020100.3.ee1b0ca5aa92037c@mg-d0.substack.com",
-   "newsletter": "This Week in Democracy",
-   "pub": "zeteo",
-   "subject": "This Week in Democracy – Week 94: Stephen Miller’s Promotion Shows Exactly What’s Ahead From Lame Duck Trump",
-   "date": "2026-11-06T18:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-94-stephen",
-   "bullets": [
-    "Trump appointed Stephen Miller, the chief architect of his hard‑line immigration policies, as White House chief of staff on Nov. 6, signaling a continued authoritarian push despite his lame‑duck status.",
-    "Midterm results produced a historic Democratic wave: control of both chambers, the first Muslim senator (Abdul El‑Sayed), record women governors, and the first openly gay U.S. senator (Chris Pappas).",
-    "The DOJ moved again to vacate Steve Bannon’s 2022 contempt of Congress conviction, claiming doubts about trial fairness, while DHS claimed 300,000 non‑citizens on voter rolls despite evidence that non‑citizen voting is exceedingly rare."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106221426.3.5a11b1679e8bfb2a@mg-d1.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Abdul El-Sayed Talks to Zeteo About His Historic Victory",
-   "date": "2026-11-06T14:14-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/abdul-el-sayed-talks-to-zeteo-about",
-   "bullets": [
-    "Abdul El‑Sayed won Michigan’s Senate race by seven points, becoming the first Muslim U.S. senator despite record outside spending, Islamophobia and a split with Haley Stevens.",
-    "In a special interview, El‑Sayed says he’ll push Trump to sign a Medicare‑for‑All bill, hold the administration accountable for corruption, and hints at possible leadership changes in the Senate.",
-    "He also discusses J.D. Vance’s role in swearing him in, critiques the GOP’s midterm losses, and addresses racist backlash to his victory‑speech phrases “Inshallah” and “Alhamdulillah.”"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106220144.3.247c24a7f3f6d84f@mg-d0.substack.com",
-   "newsletter": "Sonny Bunch - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The All-Encompassing Terror of ‘Godzilla Minus Zero’",
-   "date": "2026-11-06T14:01-08:00",
-   "url": "https://www.thebulwark.com/p/the-all-encompassing-terror-of-godzilla-minus-zero-review",
-   "bullets": [
-    "Godzilla Minus Zero hits IMAX this weekend with an overwhelming soundscape and graphic civilian casualties, earning an R‑rating for its vivid nuclear‑war imagery and anti‑heroic themes rooted in Japan’s wartime trauma.",
-    "The film continues the post‑Godzilla narrative two years later, focusing on emergency leader Mr. Noda, ex‑kamikaze pilot Kōichi Shikishima, and their families as they confront the even louder, four‑headed Ghidorah.",
-    "The newsletter also notes the underwhelming effect of the vice president’s Texas swing on turnout and promotes a Bulwark+ flash sale plus a new interview with filmmaker Daniel Roher about his documentary ‘Navalny’ and the thriller ‘Tuner’."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106204649.3.e42cbe786a6d3299@mg-d1.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Day After Deliverance",
-   "date": "2026-11-06T12:46-08:00",
-   "url": "https://www.thebulwark.com/p/the-day-after-deliverance",
-   "bullets": [
-    "The Secret Podcast episode features Sarah and JVL reacting to recent political events, debating Democratic Congress actions, Trump‑related questions, and a satirical segment on Susan Collins, promoted with a 20% flash sale for Bulwark+ members."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106200150.3.7d7e10386bbb931d@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "BREAKING: Trump Names Stephen Miller as Chief of Staff",
-   "date": "2026-11-06T12:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/breaking-trump-names-stephen-miller",
-   "bullets": [
-    "Stephen Miller, Trump’s chief policy architect, was named White House chief of staff, replacing Susie Wiles, amid a national blue wave that critics see as a rebuke of his hardline agenda.",
-    "Miller has engineered Trump’s most controversial policies, including mass deportations to third‑country prisons, the use of the Insurrection Act to justify deploying troops in urban areas, and targeted prosecutions of political opponents.",
-    "Sources claim Miller deliberately provoked unrest to create a pretext for military intervention, and he has openly advocated sending deportees to countries with poor human‑rights records to ensure compliance with U.S. demands."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106171324.3.908d92c45e1bf9c0@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trumpfall",
-   "date": "2026-11-06T09:13-08:00",
-   "url": "https://www.thebulwark.com/p/trumpfall-did-we-finally-break-trump",
-   "bullets": [
-    "The author claims Trump’s physical decline—obesity, fatigue, and health issues—has finally broken his once‑strong will to dominate after the election.",
-    "He argues that the post‑election accountability fight is now urgent, urging readers to join Bulwark+ with a 20% discount to support the effort."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106153415.3.2d2e3bb221cad342@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Trio: Laura Loomer Is Not Taking This Election Well",
-   "date": "2026-11-06T07:34-08:00",
-   "url": "https://www.thebulwark.com/p/the-trio-meet-the-most-revolting",
-   "bullets": [
-    "Tim Miller, Sam Stein, and Will Sommer dissect the 2024 midterm, mocking JD Vance’s manosphere backlash, Tim Pool’s election breakdown, and MAGA defeats like Brandon Herrera’s loss, celebrating the GOP’s failures",
-    "Laura Loomer and Benny Johnson debate the results while Will Sommer introduces a prominent right‑wing streamer, highlighting his shocking living conditions, and notes Russell Brand’s rape conviction after a Trump‑era appearance"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106142228.3.829742b956496940@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Got One Thing Right: We’re Not Tired of Winning",
-   "date": "2026-11-06T06:22-08:00",
-   "url": "https://www.thebulwark.com/p/trump-got-one-thing-right-were-not-tired-winning-midterms-senate-house-blue-wave-tsunami-republicans-trans-vibe-shift",
-   "bullets": [
-    "The 2024 midterms left the U.S. with 56 Democratic senators, ~260 Democratic House members, and Democratic governors in 13 of the 14 largest states, giving Democrats 60% of House seats and 70% of governorships.",
-    "Trump’s first post‑election act was an executive order designating the Oval Office a “national landmark,” a symbolic move that Kristol mocks as meaningless and uses to extend a celebratory weekend for Democrats.",
-    "Republicans’ heavy focus on trans‑panic ads in 2024 backfired; despite passing ballot measures restricting trans participation in sports, voters elected Democrats in key districts, showing that anti‑trans rhetoric was misread as a political advantage rather than a genuine policy shift."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106133154.3.6fc4bc08fdc1e666@mg-d0.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "What many get wrong about Amish or Plain Anabaptist communities, measles, and health",
-   "date": "2026-11-06T05:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/what-many-get-wrong-about-amish-or",
-   "bullets": [
-    "Three unvaccinated measles deaths occurred this week in different states, the first such fatalities in over 30 years, highlighting reliance on herd immunity for infants too young to vaccinate.",
-    "Outbreaks are now emerging in Plain Anabaptist groups like the Amish and Mennonites, whose cultural practices and misconceptions about health complicate disease control, according to rural health researcher Tristan Sharratt.",
-    "Understanding these tight‑knit communities’ values and self‑protection strategies is essential for preventing a broader measles surge and improving overall health outreach."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106121343.3.bed79571ba331109@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "The Inconvenient Truth About Jewish Opinion on Zohran, Abdul, AIPAC, and Netanyahu",
-   "date": "2026-11-06T04:13-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/the-inconvenient-truth-about-jewish",
-   "bullets": [
-    "The newsletter argues that media outlets are applying a double or triple standard by linking criticism of Israel to anti‑Jewish sentiment, especially when left‑leaning figures like AOC gain traction.",
-    "It highlights a recent interview where Sara Haines asked Muslim senator‑elect Abdul El‑Sayed to address extremist views within Islam, noting the lack of comparable questioning of Christian or Jewish politicians.",
-    "The issue is framed alongside criticism of Defense Secretary Pete Hegseth’s decisions and escalating concerns about Donald Trump’s approach to Iran."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106113609.3.071b2b022d41bbb6@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "America’s Backlash Against Oligarchy",
-   "date": "2026-11-06T03:36-08:00",
-   "url": "https://paulkrugman.substack.com/p/americas-backlash-against-oligarchy",
-   "bullets": [
-    "The 2022 midterms saw a broad voter backlash against Trump‑aligned policies, with the billionaire oligarch class—top 0.0001% now holding over seven times their 1980 wealth—spending heavily on Republicans yet losing key races, including Elon Musk’s >$200 million Texas effort that failed to keep Ken Paxton or a GOP governor.",
-    "Krugman argues that big money is self‑defeating: Republican messaging on the economy, health care, and the Iran war alienated voters, while the visible influence of oligarchic donors amplified perceptions of corruption, making wealth‑driven support a liability rather than an asset.",
-    "He identifies four limiting factors on oligarchic power—self‑defeating spending, corruption feedback, billionaire delusion, and party bubble‑ness—suggesting that without reforms to curb extreme wealth concentration, future elections will remain vulnerable to these same backlashes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106113110.3.3d9c6f372cc9fb00@mg2.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Dems Put Up Saddam Numbers in Cheesecake Factory Districts",
-   "date": "2026-11-06T03:31-08:00",
-   "url": "https://www.thebulwark.com/p/democrats-midterms-put-up-saddam-hussein-numbers-in-cheesecake-factory-congressional-house-districts",
-   "bullets": [
-    "Obama’s joke likening Trump’s White House décor to “Saddam Hussein opened a Cheesecake Factory” sparked Republican outrage, framed as elitist snobbery against a symbol of middle‑class prosperity.",
-    "Despite the controversy, Democrats won 108 of the 175 congressional districts that contain a Cheesecake Factory, and under the 2026 map those restaurants sit in 171 districts, still favoring Democrats."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261106113047.3.35dddda942298405@mg2.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Why Democrats Won So Big",
-   "date": "2026-11-06T03:30-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/why-democrats-won-so-big",
-   "bullets": [
-    "Democrats are on track for the largest House majority in decades and an unprecedented 56 Senate seats, far exceeding expectations for a ‘Blue Wave’.",
-    "Exit polls show 96% of voters said cost of living mattered, with 82% rating it very important, and they perceived Democrats as more focused on affordability than Republicans.",
-    "Pfeiffer warns that misreading this victory—like Republicans did after 1994 and 2010—could lead to strategic errors in candidate selection, electability narratives, and congressional priorities for the next two years."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 88,
-  "total": 353
+  "shown": 83,
+  "total": 348
  },
  "brief_status": {
-  "tried": "2026-12-06T20:21-08:00",
+  "tried": "2026-12-07T19:40-08:00",
   "ok": false,
   "note": "unusable reply"
  }
