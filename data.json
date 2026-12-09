@@ -1,55 +1,258 @@
 {
- "updated": "2026-12-07T19:40-08:00",
+ "updated": "2026-12-08T16:52-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The looming health crises—from record measles spikes to a projected 2029 healthcare collapse—are dominating bipartisan debate, with the Bulwark and Paul Krugman warning of political fallout (Bulbark Takes, Paul Krugman).",
-   "Trump’s entanglement in the NVIDIA scandal and his broader pattern of shielding allies while blaming elites is fueling Republican infighting and public anger (The Bulwark, Dan Pfeiffer, Tim Miller).",
-   "A surge in anti‑Muslim hate crimes and rising Islamophobia is reshaping the national conversation on religious tolerance and security (Zeteo).",
-   "MAGA’s cultural crisis is evident as young right‑wing men rebel against traditionalist advice and the party loses Latino support, signaling a demographic shift (Will Sommer, Sarah Longwell).",
-   "Energy insecurity is tightening as Siberian cold snaps threaten European gas supplies amid low storage, highlighting climate‑linked geopolitical risks (Doomberg).",
-   "Tech‑driven job anxiety and AI‑induced career uncertainty are prompting personal reckonings about future work and purpose (The Substack Post, Citrini)."
+   "Republicans are splintering as Paul Ryan warns that Stephen Miller’s hard‑line agenda threatens fiscal stability and the national debt, urging new Speaker Hakeem Jeffries to prioritize debt reduction (The Bulwark).",
+   "Alexandria Ocasio‑Cortez’s decision to run for Senate instead of president reshapes the 2028 Democratic primary, opening space for a new wave of progressive contenders (Zeteo, The Message Box).",
+   "Nvidia’s CEO Jensen Huang is at the center of a bipartisan security scandal, with allegations of Chinese espionage, risky financing practices, and aggressive congressional scrutiny (The Bulwark, Paul Krugman).",
+   "A wave of public‑health alerts—from a new Covid‑19 variant PJ.2.1 to record measles cases and an early‑season “mystery” cold—highlights mounting epidemiological challenges as the U.S. heads into 2027 (Your Local Epidemiologist, Bulwark Takes).",
+   "Exit‑poll data show only a modest shift of former Trump voters to Democrats, underscoring the difficulty of building a broad coalition despite isolated gains in key states (The Message Box).",
+   "India’s ban of a Netflix series over Kashmir‑related content signals escalating Indo‑Pak tensions and growing governmental control of media narratives (Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261203231641.3.641f60e45abd67ab@mg-d1.substack.com",
-   "20261204003053.3.e87971811316e4ce@mg-d1.substack.com",
-   "20261204011626.3.22e643acf37ed436@mg-d1.substack.com",
-   "20261204020056.3.74c22fd9a763c141@mg-d0.substack.com",
-   "20261204112619.3.434f2890e42bb3d4@mg2.substack.com",
-   "20261204120632.3.915c9def318c8d6c@mg-d1.substack.com",
-   "20261204142130.3.b64bd380ae6277a6@mg-d1.substack.com",
-   "20261204154534.3.ffcb52cef79215fc@mg2.substack.com",
-   "20261204171908.3.399a532b7402c708@mg-d0.substack.com",
-   "20261204180837.3.87b38c919827010b@mg-d1.substack.com",
-   "20261204183515.3.4c16bc4e330f27ff@mg-d0.substack.com",
-   "20261204194727.3.818b8d55af72df50@mg2.substack.com",
-   "20261204215318.3.5a0772123e01060a@mg-d1.substack.com",
-   "20261204220125.3.a930f626ae638361@mg-d0.substack.com",
-   "20261205001538.3.995b3bc4b3a47630@mg-d1.substack.com",
-   "20261205020051.3.00c73a810b9785b7@mg-d1.substack.com",
-   "20261205023028.3.c9adfcf7707eeb7b@mg-d0.substack.com",
-   "20261205100151.3.4ca26b2167eba5a4@mg-d1.substack.com",
-   "20261205113048.3.badbda739aca5624@mg2.substack.com",
-   "20261205132929.3.53cb6921363cf7a1@mg2.substack.com",
-   "20261205134016.3.7b415624268d0433@mg-d1.substack.com",
-   "20261205140213.3.50ae01773935b253@mg-d1.substack.com",
-   "20261205161026.3.647dd6b597a92968@mg2.substack.com",
-   "20261205190205.3.8a3842ce95606dd8@mg-d0.substack.com",
-   "20261205204530.3.291b260b1de8397a@mg2.substack.com",
-   "20261206003031.3.4ac28b5c52f4070f@mg-d0.substack.com",
    "20261206024527.3.82f432681586e415@mg2.substack.com",
    "20261206120207.3.90ee3689a20f1409@mg-d0.substack.com",
    "20261206121314.3.168bf97458e94d5c@mg-d0.substack.com",
    "20261206130209.3.21d6d9db79c03352@mg2.substack.com",
    "20261206150206.3.b5febcc55b19d9d3@mg-d0.substack.com",
-   "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com"
+   "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com",
+   "20261206223037.3.997cb48d5e859afe@mg2.substack.com",
+   "20261206230430.3.c0680c1532a819bd@mg-d1.substack.com",
+   "20261206234709.3.13d3ae99a30ebb54@mg-d1.substack.com",
+   "20261207021531.3.d90f146275be6c9c@mg-d1.substack.com",
+   "20261207113857.3.3d57317696af34ba@mg-d0.substack.com",
+   "20261207121545.3.b1a37632a7939e4c@mg-d0.substack.com",
+   "20261207142846.3.f6472a06c470c4e2@mg2.substack.com",
+   "20261207160230.3.38c7bff8f2e7318b@mg-d1.substack.com",
+   "20261207180622.3.acfd96d2dc3ae1d7@mg-d0.substack.com",
+   "20261207231035.3.17298629bef97bbd@mg-d0.substack.com",
+   "20261208011028.3.8c3101856e6552e0@mg-d1.substack.com",
+   "20261208033048.3.67a2c1fdbba30de8@mg-d0.substack.com",
+   "20261208110923.3.31822bfceb4cfddd.rrf7c5a5@mg1.substack.com",
+   "20261208113050.3.f91e43e69856d9dc@mg-d0.substack.com",
+   "20261208114028.3.d15e9c96cae40b79@mg2.substack.com",
+   "20261208121931.3.c64b12dd680255a8@mg-d0.substack.com",
+   "20261208122131.3.46a78334d6aec359@mg-d1.substack.com",
+   "20261208143054.3.a1c7151d870b0383@mg-d0.substack.com",
+   "20261208144655.3.fa522873cc21bac3@mg-d0.substack.com",
+   "20261208161707.3.3a1d9b1a9739e180@mg-d0.substack.com",
+   "20261208173102.3.3ab171837f48f8fb@mg-d0.substack.com",
+   "20261208173956.3.e07dd61fd8d0aa54@mg-d1.substack.com",
+   "20261208191031.3.81d5555ba5cf9610@mg-d1.substack.com",
+   "20261208200209.3.dd759a428dc8479f@mg2.substack.com",
+   "20261208220512.3.fed14d5f862252c7@mg-d1.substack.com",
+   "20261208232331.3.8358aa8e286a1f73@mg-d1.substack.com",
+   "20261208233051.3.518904ea9c77c04e@mg2.substack.com"
   ],
-  "updated": "2026-12-06T13:59-08:00",
+  "updated": "2026-12-08T16:52-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261208233051.3.518904ea9c77c04e@mg2.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Paul Ryan Thinks Stephen Miller Could Derail Trump’s Second Term Agenda",
+   "date": "2026-12-08T15:30-08:00",
+   "url": "https://www.thebulwark.com/p/paul-ryan-thinks-stephen-miller-could",
+   "bullets": [
+    "Paul Ryan argues Republicans have abandoned fiscal conservatism, warning that the national debt is now a mounting risk to the economy.",
+    "He says Stephen Miller's promotion threatens to derail Trump’s second-term agenda, especially on tariffs that are causing GOP discontent.",
+    "Ryan advises new House Speaker Hakeem Jeffries to prioritize debt reduction and resist Miller’s hard‑line policies."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208232331.3.8358aa8e286a1f73@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "7 Progressives Who Could Run for President Instead of AOC",
+   "date": "2026-12-08T15:23-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/7-progressives-who-could-run-for",
+   "bullets": [
+    "The 2028 Democratic primary is open as AOC may run for Senate, leaving the progressive left to consider candidates like Rep. Ro Khanna, UAW President Shawn Fain, flight‑attendant leader Sara Nelson, Sen. Chris Van Hollen, Rep. Rashida Tlaib, and Sen‑elect Abdul El‑Sayed, each with distinct strengths and obstacles such as low name‑recognition, age, or political baggage."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208220512.3.fed14d5f862252c7@mg-d1.substack.com",
+   "newsletter": "JVL @ The Bulwark",
+   "pub": "thebulwark",
+   "subject": "How it started. How it’s going.",
+   "date": "2026-12-08T14:05-08:00",
+   "url": "https://www.thebulwark.com/p/how-it-started-how-its-going",
+   "bullets": [
+    "The Bulwark, founded in December 2018 by Sarah, Bill, and JVL, moved into its first dedicated office in December 2026 after expanding its daily podcast lineup with three new shows, including Catherine Rampell's Receipts and George Conway's Psycho Politics.",
+    "Founding memberships, introduced years ago to fund growth before profitability, now enable free Bulwark+ access for those unable to pay and will receive a new benefit announced at the virtual Town Hall on December 9, 2026.",
+    "JVL emphasizes the outlet's commitment to radical candor and its mission to counter post-liberal movements, urging members to support the effort through continued involvement and founding membership."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208200209.3.dd759a428dc8479f@mg2.substack.com",
+   "newsletter": "Joe Perticone - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Can’t Be Bothered to Care About Abortion",
+   "date": "2026-12-08T12:02-08:00",
+   "url": "https://www.thebulwark.com/p/trump-cant-be-bothered-to-care-about",
+   "bullets": [
+    "Republican pro‑life leaders like Tony Perkins and Sen. James Lankford criticize Trump for ignoring the Biden‑era rule that permits mail‑order mifepristone, noting the FDA’s safety review—started in September 2025—won’t finish until March 2027, fueling frustration and a sense of political apathy among evangelicals.",
+    "Sen. Josh Hawley’s bill to ban mifepristone sales and allow lawsuits against manufacturers, and Sen. Mike Rounds’ doubts about Senate priority, highlight congressional inertia on the issue as the year ends.",
+    "A feud between Sen. Ted Cruz and right‑wing podcaster Tucker Carlson escalated at the Doha Forum, with Cruz accusing Carlson of taking money from hostile regimes and Carlson retorting by calling Cruz a “Nazi,” while a leaked NSC report alleges Carlson earns $10.5‑$39.5 million from foreign audiences."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208191031.3.81d5555ba5cf9610@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "India Is So Afraid of Pakistan, It Won’t Even Let Indians Watch a Netflix Show",
+   "date": "2026-12-08T11:10-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/india-pakistan-jo-bachay-netflix-fight",
+   "bullets": [
+    "India’s Ministry of Information and Broadcasting has blocked the Netflix series ‘The Kashmir Files: The Lost Chapter’, citing national security concerns over alleged anti‑Indian content involving Pakistan.",
+    "The ban reflects heightened Indo‑Pak tensions, with officials warning that the show could inflame public sentiment amid ongoing disputes over Kashmir, water rights, and cross‑border terrorism.",
+    "Critics argue the move signals increasing censorship in India’s media landscape, as the government expands its control over foreign streaming platforms amid broader geopolitical rivalry."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208173956.3.e07dd61fd8d0aa54@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Spies Like Us",
+   "date": "2026-12-08T09:39-08:00",
+   "url": "https://www.thebulwark.com/p/spies-like-us-nvidia-jensen-huang-potus-trump-foreign-asset",
+   "bullets": [
+    "The newsletter claims the CIA and NSC warned that Jensen Huang, CEO of Nvidia, was having an affair with Alice Huang—a MSS-linked contact—and that his devices were likely compromised, prompting a briefing to National Security Advisor Marco Rubio and President Trump.",
+    "It alleges Trump ignored the intelligence, allowing Huang onto Air Force One for a China trip, thereby exposing the president to MSS influence and compromising national security."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208173102.3.3ab171837f48f8fb@mg-d0.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "How AOC’s Decision Reshapes the 2028 Field",
+   "date": "2026-12-08T09:31-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/how-aocs-decision-reshapes-the-2028",
+   "bullets": [
+    "Alexandria Ocasio‑Cortez announced on Tuesday she will not run for president but will seek the New York Senate seat, a move that surprised many who expected a Senate run after Chuck Schumer’s retirement.",
+    "Her decision has immediate strategic implications: it removes a high‑profile, progressive contender from the 2028 presidential race, prompting other potential candidates—such as Beshear, Buttigieg, Newsom, Pritzker, Booker, Kelly, Shapiro, and Khanna—to shift focus from whether to run to when to announce, as most have already decided to enter the race."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208161707.3.3a1d9b1a9739e180@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "One Thing Chuck Schumer and Democratic Voters Agree On",
+   "date": "2026-12-08T08:17-08:00",
+   "url": "https://www.thebulwark.com/p/one-thing-chuck-schumer-and-democratic-voters-retire-sentate-leader",
+   "bullets": [
+    "Chuck Schumer announced he will not run for re‑election in 2028 just five days after being chosen Senate majority leader, sparking debate over his ability to oppose Trump’s agenda.",
+    "Democratic voters, frustrated with pre‑Trump era leaders, demand Schumer bring “aggression, determination and grit” to the Senate, echoing calls from voters in Wisconsin and Arizona for a more forceful stance.",
+    "Schumer’s lack of experience as majority leader under an opposing‑party president fuels concerns that he may fail to check Trump’s impulses, prompting focus groups to highlight a desire for a fresh, wartime‑style Democratic leadership."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208144655.3.fa522873cc21bac3@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "BREAKING: AOC Is Running for Senate",
+   "date": "2026-12-08T06:46-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/breaking-aoc-is-running-for-senate",
+   "bullets": [
+    "Alexandria Ocasio‑Cortez announced on December 6, 2026 that she will run for U.S. Senate in 2028, leaving the left‑wing 2028 presidential field open and making her the presumptive Senate favorite after Chuck Schumer’s retirement.",
+    "She plans to launch her Senate campaign in early 2027, focusing on Medicare for All, anti‑war efforts, and dismantling Trump‑era corruption, while keeping her eyes on a possible 2028 presidential bid.",
+    "Her Senate run would replace Schumer in New York, potentially shifting the state’s representation toward a progressive stance on single‑payer healthcare and reduced military aid to Israel."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208143054.3.a1c7151d870b0383@mg-d0.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Defense Department’s Language Police",
+   "date": "2026-12-08T06:30-08:00",
+   "url": "https://www.thebulwark.com/p/defense-department-language-police-hegseth-friendly-fire-fratricide-china-hawks-colby-huang-nvidia",
+   "bullets": [
+    "The Defense Department’s press release on the Strait of Hormuz shoot‑down replaced the term “friendly fire” with “incorrect targeting,” a linguistic shift the author argues diverts attention from preventing future fratricide incidents that have already killed U.S. soldiers in past conflicts such as Desert Storm and the 2024 Red Sea incident.",
+    "The article critiques Republican China hawks’ renewed scrutiny of Nvidia CEO Jensen Huang, noting that GOP leaders like Rep. Brian Mast and Sen. Michael McCaul labeled his actions as “borderline treason and espionage,” while the GOP’s historical shift from isolationism to a hard‑line China stance has been used to rally right‑wing nationalism and counter Democratic foreign‑policy narratives."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208122131.3.46a78334d6aec359@mg-d1.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+   "date": "2026-12-08T04:21-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+   "bullets": [
+    "Flu-like illness cases are rising exponentially across the U.S., with early-season hospitalizations the highest since 2010‑2011, though severity is increasing more slowly than in past years.",
+    "The new Covid‑19 variant PJ.2.1, first detected in Canada, carries 24 spike‑protein mutations and now accounts for about 20% of CDC samples, but shows no increased severity and vaccines still boost antibodies roughly three‑fold.",
+    "A “mystery illness” is likely just one of over 200 common respiratory viruses not covered by home tests; rhinovirus/enterovirus, parainfluenza, adenovirus, HMPV and seasonal coronaviruses are all on the rise."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208121931.3.c64b12dd680255a8@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Elon Musk: ‘Monarchy Is Underrated’",
+   "date": "2026-12-08T04:19-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/elon-musk-monarchy-is-underrated",
+   "bullets": [
+    "Elon Musk spent nearly $500 million in 2026 to buy the U.S. midterm elections, failed, and now publicly says monarchy or oligarchy would be better than democracy, tweeting he wants a king and praising a “super‑confident king.”",
+    "Trump’s administration, with Musk’s help, has pursued aggressive actions—shredding due process, bombing countries, executing people without trial, and using a $300 million TikTok settlement to fund a “Arc de Trump”—while Musk warned that failure to pass voter‑ID legislation would end democracy and urged Republicans to “save our democracy.”",
+    "Vice President JD Vance reported a U.S. jet was downed by friendly fire over the Strait of Hormuz, noting increased activity but claiming the U.S. is not in a major combat operation, while Trump reiterated this stance."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208114028.3.d15e9c96cae40b79@mg2.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "How Democrats Won Over These Trump Voters",
+   "date": "2026-12-08T03:40-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/how-democrats-won-over-these-trump",
+   "bullets": [
+    "Exit polls show only 7% of 2024 Trump voters switched to Democrats in 2026, slightly down from the 8% flip rate in 2018, indicating limited voter migration.",
+    "In key races, Democratic candidates captured notable shares of Trump voters—Gina Hinojosa (10%) and James Talarico (11%) in Texas, and Rob Sand (16%) in Iowa—but these flips alone don’t account for the overall Democratic landslide."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208113050.3.f91e43e69856d9dc@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "No More Walking With the Gods",
+   "date": "2026-12-08T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/no-more-walking-with-the-gods",
+   "bullets": [
+    "Elizabeth Warren is set to chair the Senate Banking Committee and has already grilled Nvidia CEO Jensen Huang, whose testimony sparked rare bipartisan hostility toward a major tech CEO.",
+    "Krugman links Huang’s fallout to a broader “omniscandal” involving export‑control evasion, alleged Trump‑era corruption, and Commerce Secretary Howard Lutnick’s interference despite his firm’s $1.2 billion Nvidia stake.",
+    "He argues the 2024 election’s “vibe shift” was a myth and that with Democrats gaining power, the era of corporate “ethics‑off”—buying off regulators—ends, opening a window for real accountability and transparency."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261208110923.3.31822bfceb4cfddd.rrf7c5a5@mg1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "🗓️ Paul Krugman is going live on Dec 9 at 9:00 AM PST: “Lunch Money with Paul Krugman and Heather Cox Richardson”",
+   "date": "2026-12-08T03:09-08:00",
+   "url": null,
+   "bullets": [
+    "The live “Lunch Money” session on Dec 9 at 9 AM PST features Paul Krugman and Heather Cox Richardson discussing current economic and political issues."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261208033048.3.67a2c1fdbba30de8@mg-d0.substack.com",
    "newsletter": "Sarah Longwell - The Bulwark",
@@ -4598,163 +4801,14 @@
     "They warn Miller’s appointment would shift internal power dynamics, concentrating policy control in his hands and marginalizing traditional officials like Pete Hegseth, whose loyalty may not protect his job as the Iran conflict continues."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261107223358.3.2f72564f322c0a38@mg-d1.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Michael Steele: A Total and Complete Schlonging",
-   "date": "2026-11-07T14:33-08:00",
-   "url": "https://www.thebulwark.com/p/michael-steele-a-total-and-complete",
-   "bullets": [
-    "The MAGA coalition is fracturing as Fox News reels and Trump faces rejection from large swaths of the electorate, prompting Republicans who supported the ten‑year party hijack to seek redemption.",
-    "Steele praises recent DEI gains, noting a diverse slate of statewide winners and Texas’s dominance for GOP, while suggesting a national popular‑vote election is becoming more feasible.",
-    "The episode also speculates Marco Rubio’s likely departure from the administration and revisits Tim Miller’s 2012 ‘autopsy’ of the party’s direction."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107200058.3.fe93b9ec4e3e4183@mg-d1.substack.com",
-   "newsletter": "Jim Swift - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s ICE Backlash and Ohio’s Victory Dance",
-   "date": "2026-11-07T12:00-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-ice-backlash-and-ohios-victory",
-   "bullets": [
-    "Adrian Carrasquillo argues that anger over Trump’s ICE policies shifted Latino voters toward Democrats, helping secure Ohio’s Democratic victory party.",
-    "Brendan Hartnett uses a ‘Cheesecake Factory’ metric to identify which House districts flipped Democratic, highlighting the narrow margins that decided the race.",
-    "Will Saletan and Joshua Tait examine how much Trump cost the GOP in the midterms and debate the party’s strategic path forward, with Bill Kristol and Mike Murphy discussing these issues on Sunday’s live show."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107190534.3.6572591bef526e93@mg-d1.substack.com",
-   "newsletter": "This Week in Palestine | Zeteo",
-   "pub": "zeteo",
-   "subject": "This Week in Palestine: Two Babies Die in Gaza Tent Fire as UN Issues Dire Warning Ahead of Winter",
-   "date": "2026-11-07T11:05-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-palestine-two-babies",
-   "bullets": [
-    "Two infants died in a Gaza tent fire amid ongoing Israeli strikes that have killed nearly two dozen Palestinians, including children, this week.",
-    "The UN warned that the approaching winter will exacerbate humanitarian suffering in Gaza as the conflict continues.",
-    "In the West Bank, Israeli settlers seized Palestinian homes and the Israeli military compelled Palestinians to demolish their own houses."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107170230.3.fbdcd7651ce1f85b@mg-d1.substack.com",
-   "newsletter": "Adrian Carrasquillo",
-   "pub": "thebulwark",
-   "subject": "Dems Have Their Finger on the Impeachment Trigger",
-   "date": "2026-11-07T09:02-08:00",
-   "url": "https://www.thebulwark.com/p/democrats-have-their-finger-on-the-impeachment-trigger-ice-dhs-investigations-consequences",
-   "bullets": [
-    "Rep. Robert Garcia, incoming House Oversight chair, is pushing Democrats to use the new majority to investigate Trump-era ICE and DHS abuses, citing voter anger and Latino backlash as key motivators.",
-    "Democratic leaders like Rep. Delia Ramirez and Sen. Ruben Gallego plan to build legal cases against ICE/DHS officials—especially Noem, Lewandowski, and former ICE director Todd Lyons—by documenting contract kickbacks, budget reallocation, and deadly inaction.",
-    "The agenda prioritizes accountability over retaliation, aiming to hold Trump administration officials criminally and politically responsible for deportation chaos, racial profiling, and the deaths of migrants such as Alex Pretti and Renée Good."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107142342.3.78ca917a4a60f85e@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Nate Silver: Trump’s Collapse May Be Irreversible",
-   "date": "2026-11-07T06:23-08:00",
-   "url": "https://www.thebulwark.com/p/nate-silver-trumps-collapse-may-be",
-   "bullets": [
-    "Tuesday night’s election results delivered the largest margin defeat for Donald Trump and MAGA to date, prompting questions about how much of the electorate remains contestable.",
-    "Nate Silver argues the scale of the loss signals a potentially irreversible collapse for Trump, with repercussions that could shape political dynamics well beyond the 2026 cycle."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107140534.3.75ec8d25077ba6a6@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "‘MAGA Self-Immolated’: How EVERYTHING Fell Apart for Trump and Republicans This Year",
-   "date": "2026-11-07T06:05-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/maga-self-immolated-how-everything",
-   "bullets": [
-    "Midterm elections produced a sweeping Democratic “blue tsunami,” with GOP losses in Senate, House, governors and traditionally red states like Texas and Kansas, far exceeding Trump‑aligned forecasts.",
-    "Trump’s attempts to influence the 2026 election and suppress Black voting were rebuffed by robust voting‑rights protections and a record‑high “Blacklash,” while massive spending by Elon Musk failed to rescue the party.",
-    "Prominent Republicans such as Ted Cruz and Ron DeSantis publicly distanced themselves from Trump as the GOP’s base fractured over unpopular policies, including the Iran war, economic woes, and anti‑immigrant rhetoric, leading to sharp declines among working‑class and Hispanic voters."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107140325.3.2c7e01618eceb8a1@mg-d1.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "“What can I do but oblige the wishes of the dying?”",
-   "date": "2026-11-07T06:03-08:00",
-   "url": "https://post.substack.com/p/what-can-i-do-but-oblige-the-wishes",
-   "bullets": [
-    "Phillip Picardi mourns his cat Juniper, who after 12 years and a terminal cancer diagnosis, is dying and he reflects on grief and the wish to obey the dying’s desires\",\"Comedian Stef Dag documents a month‑long, doom‑scroll‑free experiment, noting how constant phone reliance feels like a ‘God complex’ and how she struggles when disconnected\",\"Mentalist Matt Cooper demonstrates elaborate mind‑reading tricks in NYC, revealing his methods and staging a ruse that leaves participants convinced he can plant thoughts"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107134837.3.8006e8c90414a8f9@mg2.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Can Democrats Finally Kill the Electoral College?",
-   "date": "2026-11-07T05:48-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/can-democrats-finally-kill-the-electoral",
-   "bullets": [
-    "Pfeiffer argues that Democrats’ 2024 landslide could make any Republican in a district Trump won by less than 9 points unelectable, signaling a dramatic shift.",
-    "He explains the National Popular Vote Interstate Compact, which would allocate all state electoral votes to the national popular‑vote winner once states controlling 270 electoral votes join, offering a constitutional‑bypass route to end the Electoral College."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107120330.3.992a3868d587afb9@mg2.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Dems Aren’t Backing Off Their Own Redistricting Push",
-   "date": "2026-11-07T04:03-08:00",
-   "url": "https://www.thebulwark.com/p/democrat-not-backing-off-their-own-redistricting-push-after-2026-midterms",
-   "bullets": [
-    "Democrats, fresh from sweeping midterm wins that gave them the House, Senate, governorships and most state legislatures, are already planning to resume mid‑decade redistricting efforts they paused last year.",
-    "Party officials told The Bulwark the redistricting drive is both an offensive tactic to capture additional House seats and a defensive hedge against GOP redistricting moves in Republican‑run states.",
-    "The top target states for the renewed Democratic redistricting push were not listed in the excerpt, but officials emphasized it as a “top agenda item” for the party."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107113058.3.57574ac9d2f790b9@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Talking to Martin Wolf About the Midterms",
-   "date": "2026-11-07T03:30-08:00",
-   "url": "https://paulkrugman.substack.com/p/talking-to-martin-wolf-about-the",
-   "bullets": [
-    "Krugman’s video features a conversation with FT columnist Martin Wolf analyzing the 2024 midterm elections and their implications for the Democratic agenda."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261107100227.3.d074031766555833@mg-d1.substack.com",
-   "newsletter": "Doomberg",
-   "pub": "doomberg",
-   "subject": "Attrition Pocket",
-   "date": "2026-11-07T02:02-08:00",
-   "url": "https://open.substack.com/pub/doomberg/p/attrition-pocket",
-   "bullets": [
-    "The Soviet‑built Southern (Pivdennyi) Bridge in Kyiv, a vital Dnipro crossing for Western aid to Ukraine’s east front, was first hit by Russian drones and missiles in mid‑May, marking a shift to targeting key logistics after months of restraint.",
-    "Repeated strikes have forced partial or full closure of Kyiv’s major river bridges, threatening to sever supply lines that funnel shells, vehicles and fuel from the west to front‑line armies in the east.",
-    "Doomberg argues the delayed attacks signal a broader Russian strategy to split Ukraine and may presage a larger escalation they label a looming World War III scenario involving Iran."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 83,
-  "total": 348
+  "shown": 85,
+  "total": 352
  },
  "brief_status": {
-  "tried": "2026-12-07T19:40-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-08T16:52-08:00",
+  "ok": true
  }
 }
