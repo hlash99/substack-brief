@@ -5,70 +5,160 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>📬 Substack Brief</title>
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="92">📬</text></svg>'>
-<meta name="theme-color" content="#0a141f">
+<meta name="theme-color" content="#070b18">
 <meta name="description" content="Rolling brief of the latest Substack newsletters — cross-newsletter themes plus per-email bullets, refreshed server-side twice a day.">
 <style>
-:root{--bg:#0a141f;--panel:#121f30;--panel2:#16273c;--line:#1f3450;--txt:#dce7f5;
---dim:#8fa5c0;--teal:#3ec9c4;--gold:#ffd34d;--green:#4ade80;--red:#f87171}
+:root{--bg:#070b18;--panel:#111a2e;--panel2:#18223c;--line:rgba(255,255,255,.08);--txt:#e4eaf8;
+--dim:#97a6c4;--teal:#3ec9c4;--gold:#ffd34d;--green:#4ade80;--red:#f87171;
+--accent:#8f94ff;--indigo:#5c5cf0;--violet:#b48cff;--peri:#b9c2ff;
+--glass:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-color:var(--txt);background:var(--bg);
-background-image:radial-gradient(1100px 600px at 75% -10%,#12233a 0%,transparent 60%),
-radial-gradient(900px 500px at -10% 110%,#0e1e33 0%,transparent 55%);min-height:100vh}
-.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
-h1{font-size:26px;margin:0 0 2px}
-.sub{color:var(--dim);font-size:13.5px;margin:0 0 18px}
-.sub b{color:var(--teal);font-weight:600}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 18px}
-.brief{border-color:#4a3d14;background:linear-gradient(180deg,#181f2b,#121f30)}
-.brief h2{margin:0 0 10px;font-size:15px;color:var(--gold);letter-spacing:.4px;text-transform:uppercase}
-.brief ul{margin:0;padding-left:20px}
-.brief li{margin:7px 0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;
+color:var(--txt);background:transparent;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(143,148,255,.35)}
+/* slow-drifting aurora behind everything (transform-only) */
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:.55;will-change:transform}
+.aurora i:nth-child(1){left:-25vmax;top:-30vmax;background:radial-gradient(circle,rgba(92,92,240,.32),transparent 62%);animation:drift1 26s ease-in-out infinite alternate}
+.aurora i:nth-child(2){right:-30vmax;top:-18vmax;background:radial-gradient(circle,rgba(180,140,255,.24),transparent 62%);animation:drift2 32s ease-in-out infinite alternate}
+.aurora i:nth-child(3){left:-10vmax;bottom:-40vmax;background:radial-gradient(circle,rgba(143,148,255,.20),transparent 62%);animation:drift3 38s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(18vmax,22vmax) scale(1.15)}}
+@keyframes drift2{to{transform:translate(-20vmax,26vmax) scale(.9)}}
+@keyframes drift3{to{transform:translate(24vmax,-18vmax) scale(1.2)}}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px;position:relative}
+header.hd{display:flex;align-items:center;gap:16px}
+header.hd .ttl{flex:1;min-width:0}
+h1{font-size:28px;margin:0 0 4px;font-weight:800;letter-spacing:-.025em;line-height:1.15}
+h1 .ico{display:inline-block;animation:bob 3.4s ease-in-out infinite;filter:drop-shadow(0 4px 14px rgba(143,148,255,.55))}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-4px) rotate(6deg)}}
+.grad{background:linear-gradient(92deg,#fff 0%,#dfe3ff 30%,var(--accent) 62%,var(--violet) 100%);background-size:200% 100%;
+-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:sheen 9s ease-in-out infinite alternate}
+@keyframes sheen{to{background-position:100% 0}}
+.updated{display:inline-flex;align-items:center;gap:8px;margin:8px 0 20px;max-width:100%;
+background:rgba(17,26,46,.72);border:1px solid rgba(74,222,128,.22);border-radius:16px;padding:6px 13px;box-shadow:0 0 24px rgba(74,222,128,.07)}
+.pulse{width:7px;height:7px;border-radius:99px;background:var(--green);flex:none;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.45)}70%{box-shadow:0 0 0 7px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.sub{color:#b9c6dd;font-size:13.5px;margin:0}
+.updated .sub{line-height:1.45}
+.sub b{color:var(--peri);font-weight:750;font-variant-numeric:tabular-nums;text-shadow:0 0 14px rgba(143,148,255,.55)}
+/* ring: share of this week's newsletters that are new since the last visit */
+.ring{flex:none;width:78px;height:78px;position:relative;display:none}
+.ring.on{display:block;animation:pop .6s cubic-bezier(.2,.9,.3,1.25) both}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.ring .trk{fill:none;stroke:rgba(255,255,255,.08);stroke-width:8}
+.ring .arc{fill:none;stroke:url(#ringgrad);stroke-width:8;stroke-linecap:round;stroke-dasharray:289;stroke-dashoffset:289;
+transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 6px rgba(143,148,255,.65))}
+.ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring .mid b{font-size:19px;font-weight:850;font-variant-numeric:tabular-nums;line-height:1}
+.ring .mid span{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-top:3px}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.92)}to{opacity:1;transform:none}}
+
+.panel{background:var(--glass),rgba(17,26,46,.72);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:0 0 20px;position:relative;box-shadow:0 18px 50px -24px rgba(0,0,0,.7)}
+/* the Brief is the hero: rotating light around its edge */
+.brief{overflow:hidden;
+background:radial-gradient(520px 240px at 100% 0%,rgba(143,148,255,.22),transparent 65%),radial-gradient(420px 220px at 0% 100%,rgba(180,140,255,.13),transparent 65%),
+linear-gradient(140deg,#1c2350,#121a35 58%,#0d1428);
+box-shadow:0 20px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.02) inset}
+.brief::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+background:conic-gradient(from var(--ang),transparent 0 62%,rgba(92,92,240,.9) 72%,rgba(185,194,255,.95) 80%,rgba(180,140,255,.75) 88%,transparent 96%);
+-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 7s linear infinite}
+@keyframes spin{to{--ang:360deg}}
+.brief::after{content:'';position:absolute;inset:0;background:radial-gradient(420px 180px at 85% 0%,rgba(185,194,255,.07),transparent 70%);pointer-events:none}
+.brief > *{position:relative;z-index:1}
+.brief h2{margin:0 0 12px;font-size:14px;color:var(--peri);letter-spacing:.09em;text-transform:uppercase;font-weight:800;text-shadow:0 0 18px rgba(143,148,255,.5)}
+.brief ul{margin:0;padding:0;list-style:none}
+.brief li{margin:9px 0;padding-left:20px;position:relative;animation:rise .55s both}
+.brief li::before{content:'';position:absolute;left:3px;top:.62em;width:7px;height:7px;border-radius:99px;
+background:linear-gradient(135deg,var(--peri),var(--indigo));box-shadow:0 0 10px rgba(143,148,255,.8)}
+.brief li:nth-child(1){animation-delay:.08s}.brief li:nth-child(2){animation-delay:.16s}.brief li:nth-child(3){animation-delay:.24s}
+.brief li:nth-child(4){animation-delay:.32s}.brief li:nth-child(5){animation-delay:.4s}.brief li:nth-child(6){animation-delay:.48s}
+.brief li:nth-child(n+7){animation-delay:.56s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
-.chip{border:1px solid var(--line);background:var(--panel);color:var(--dim);border-radius:999px;
-padding:4px 12px;font-size:13px;cursor:pointer;user-select:none}
-.chip.on{color:#06231f;background:var(--teal);border-color:var(--teal);font-weight:600}
-.day{margin:22px 0 10px;font-size:13px;color:var(--dim);letter-spacing:.6px;text-transform:uppercase;
+.chip{border:1px solid rgba(255,255,255,.1);background:rgba(17,26,46,.75);color:#b3c0d8;border-radius:999px;
+padding:5px 12px;font-size:13px;cursor:pointer;user-select:none;position:relative;overflow:hidden;z-index:0;
+transition:transform .15s,border-color .2s,color .2s,box-shadow .2s;animation:pop .5s cubic-bezier(.2,.9,.3,1.25) both}
+/* soft fill behind each chip: its share of the week's newsletters */
+.chip::before{content:'';position:absolute;left:0;top:0;bottom:0;width:var(--w,0%);z-index:-1;
+background:linear-gradient(90deg,rgba(143,148,255,.24),rgba(143,148,255,.06));transform-origin:left;animation:grow 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:.15s}
+@keyframes grow{from{transform:scaleX(0)}}
+.chip:hover{transform:translateY(-1px);border-color:rgba(143,148,255,.5);color:var(--txt)}
+.chip.on{color:#0d0f2e;background:linear-gradient(135deg,var(--peri),var(--accent) 55%,var(--violet));border-color:transparent;font-weight:700;
+box-shadow:0 0 18px -3px rgba(143,148,255,.7)}
+.chip.on::before{display:none}
+.chip:nth-child(2){animation-delay:.03s}.chip:nth-child(3){animation-delay:.06s}.chip:nth-child(4){animation-delay:.09s}.chip:nth-child(5){animation-delay:.12s}
+.chip:nth-child(6){animation-delay:.15s}.chip:nth-child(7){animation-delay:.18s}.chip:nth-child(n+8){animation-delay:.21s}
+.day{margin:24px 0 10px;font-size:12.5px;color:#aab6d0;letter-spacing:.08em;text-transform:uppercase;font-weight:700;
 display:flex;align-items:center;gap:10px}
-.day::after{content:"";flex:1;height:1px;background:var(--line)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin:0 0 10px}
+.day::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(143,148,255,.45),rgba(255,255,255,.06) 60%,transparent)}
+.card{background:var(--glass),rgba(17,26,46,.7);border:1px solid var(--line);border-radius:16px;padding:13px 16px;margin:0 0 10px;
+position:relative;box-shadow:0 12px 34px -22px rgba(0,0,0,.8);transition:transform .2s,border-color .2s,box-shadow .2s;animation:rise .5s both}
+.card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.16);box-shadow:0 16px 40px -20px rgba(0,0,0,.85)}
+.dayb .card:nth-child(1){animation-delay:.02s}.dayb .card:nth-child(2){animation-delay:.06s}.dayb .card:nth-child(3){animation-delay:.1s}
+.dayb .card:nth-child(4){animation-delay:.14s}.dayb .card:nth-child(5){animation-delay:.18s}.dayb .card:nth-child(6){animation-delay:.22s}
+.dayb .card:nth-child(7){animation-delay:.26s}.dayb .card:nth-child(8){animation-delay:.3s}.dayb .card:nth-child(n+9){animation-delay:.34s}
 .card .top{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
-.badge{font-size:11.5px;font-weight:700;letter-spacing:.3px;padding:2px 8px;border-radius:999px;
-background:var(--panel2);border:1px solid var(--line);white-space:nowrap}
+.badge{font-size:11.5px;font-weight:750;letter-spacing:.3px;padding:2px 9px;border-radius:999px;
+background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);white-space:nowrap;text-shadow:0 0 10px currentColor;box-shadow:0 0 14px -6px currentColor}
 .subj{font-weight:650;font-size:15.5px}
-a.subj{color:var(--txt);text-decoration:none;border-bottom:1px dotted #3a557c}
-a.subj:hover{color:var(--teal);border-color:var(--teal)}
+a.subj{color:var(--txt);text-decoration:none;border-bottom:1px dotted rgba(185,194,255,.35);transition:color .15s,border-color .15s}
+a.subj:hover{color:var(--peri);border-color:var(--peri)}
 .when{color:var(--dim);font-size:12px;margin-left:auto;white-space:nowrap}
 .card ul{margin:8px 0 2px;padding-left:20px}
 .card li{margin:4px 0;font-size:14.5px}
+.card li::marker{color:var(--accent)}
 .card.ex li{color:var(--dim);font-style:italic}
-.exnote{font-size:11.5px;color:#c9a13d;margin-top:6px}
+.exnote{font-size:11.5px;color:#d9b25a;margin-top:6px}
 .empty{color:var(--dim);text-align:center;padding:40px 0}
-.foot{color:#5c7392;font-size:12px;margin-top:34px;line-height:1.7}
-.foot a{color:#7fa3c9}
-.asof{display:block;margin-top:2px;color:var(--dim);font-weight:400;letter-spacing:0;text-transform:none;font-size:12.5px}
-.asof.old,.sub .old{color:#e0a64a}
+.foot{color:#6f81a3;font-size:12px;margin-top:34px;line-height:1.7}
+.foot a{color:var(--peri)}
+.asof{display:block;margin-top:3px;color:var(--dim);font-weight:500;letter-spacing:0;text-transform:none;font-size:12.5px;text-shadow:none}
+.asof.old,.sub .old{color:#e8b05a}
 .day{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
-.day .n{letter-spacing:0;text-transform:none;font-size:12px;white-space:nowrap}
-.day .tw{display:inline-block;width:10px;font-size:10px;transition:transform .12s}
+.day:hover{color:var(--txt)}
+.day .n{letter-spacing:0;text-transform:none;font-size:11.5px;white-space:nowrap;padding:1px 8px;border-radius:99px;
+background:rgba(143,148,255,.14);color:var(--peri);border:1px solid rgba(143,148,255,.25);font-variant-numeric:tabular-nums}
+.day .tw{display:inline-block;width:10px;font-size:10px;transition:transform .2s;color:var(--accent)}
 .day.shut .tw{transform:rotate(-90deg)}
 .day.shut+.dayb{display:none}
-.card.new{border-left:3px solid var(--teal);padding-left:14px}
-.newtag{font-size:10.5px;font-weight:700;letter-spacing:.5px;color:var(--teal);text-transform:uppercase}
-.chip.nw{color:var(--teal);border-color:#23605f}
+.card.new{border-left:3px solid var(--accent);padding-left:14px;
+background:linear-gradient(90deg,rgba(143,148,255,.12),transparent 45%),var(--glass),rgba(17,26,46,.72);box-shadow:-4px 0 18px -8px rgba(143,148,255,.8),0 12px 34px -22px rgba(0,0,0,.8)}
+.newtag{font-size:10.5px;font-weight:800;letter-spacing:.5px;color:var(--peri);text-transform:uppercase;text-shadow:0 0 10px rgba(143,148,255,.8)}
+.chip.nw{color:var(--peri);border-color:rgba(143,148,255,.45)}
+/* day groups glide in as they scroll into view (only when JS is running) */
+.js-reveal .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.js-reveal .reveal.in{opacity:1;transform:none}
 @media(max-width:540px){.when{margin-left:0;width:100%}
-.wrap{padding:22px 14px 50px}.panel{padding:14px 15px}.brief li{font-size:15px;margin:6px 0}
+.wrap{padding:22px 14px 50px}.panel{padding:15px 15px;border-radius:18px}.brief li{font-size:15px;margin:7px 0}
+h1{font-size:23px}.ring{width:64px;height:64px}.ring .mid b{font-size:16px}.ring .mid span{font-size:8px}
 .card{padding:12px 14px}.card.new{padding-left:12px}}
-  .crumb{font-size:13px;color:var(--muted,#6b7280);margin-bottom:8px}
-  .crumb a{color:inherit;text-decoration:none}
-  .crumb a:hover{text-decoration:underline}
+  .crumb{font-size:13px;color:var(--dim);margin-bottom:10px}
+  .crumb a{color:inherit;text-decoration:none;transition:color .12s}
+  .crumb a:hover{color:var(--peri)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js-reveal .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
   <div class="crumb"><a href="https://hlash99.github.io/">&larr; hlash99 dashboard</a></div>
-<h1>📬 Substack Brief</h1>
-<p class="sub" id="sub">loading…</p>
+<header class="hd">
+  <div class="ttl">
+    <h1><span class="ico">📬</span> <span class="grad">Substack Brief</span></h1>
+    <div class="updated"><span class="pulse"></span><p class="sub" id="sub">loading…</p></div>
+  </div>
+  <div class="ring" id="ring" aria-hidden="true">
+    <svg viewBox="0 0 108 108"><defs><linearGradient id="ringgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9c2ff"/><stop offset=".5" stop-color="#8f94ff"/><stop offset="1" stop-color="#b48cff"/></linearGradient></defs>
+      <circle class="trk" cx="54" cy="54" r="46"/><circle class="arc" id="ringarc" cx="54" cy="54" r="46"/></svg>
+    <div class="mid"><b id="ringn">0</b><span>new</span></div>
+  </div>
+</header>
 
 <div class="panel brief" id="brief" hidden>
   <h2 id="briefHd">The Brief</h2>
@@ -86,6 +176,67 @@ Older days are folded — tap a day header to open or close it.
 </p>
 </div>
 
+<script>
+/* ── Look only: count-ups, "new" ring, chip share bars, day groups gliding in.
+   It reads what render() already put on the page and changes none of it. ── */
+(function(){
+  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const last = new Map();
+  // Count an element's number up from what it showed last time, ending on the exact original text.
+  function countUp(el, key){
+    const txt = el.textContent, m = /(\d[\d,]*)/.exec(txt);
+    if(!m) return;
+    const to = +m[1].replace(/,/g,''), from = last.has(key) ? last.get(key) : 0;
+    last.set(key, to);
+    if(REDUCED || from === to) return;
+    const pre = txt.slice(0, m.index), post = txt.slice(m.index + m[1].length), t0 = performance.now(), dur = 1100;
+    el.dataset.cv = txt;
+    const step = now => {
+      if(el.dataset.cv !== txt || !el.isConnected) return;
+      const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = k < 1 ? pre + Math.round(from + (to - from) * e) + post : txt;
+      if(k < 1) requestAnimationFrame(step);
+    };
+    el.textContent = pre + from + post;
+    requestAnimationFrame(step);
+  }
+  const sub = document.getElementById('sub'), ring = document.getElementById('ring');
+  function onSub(){
+    const bs = sub.querySelectorAll(':scope > b');
+    const total = bs[0] ? parseInt(bs[0].textContent, 10) : NaN;
+    const nb = [...bs].find(b => /new/.test(b.textContent));
+    const nNew = nb ? parseInt(nb.textContent, 10) : 0;
+    if(bs[0]) countUp(bs[0], 'total');
+    if(nb) countUp(nb, 'new');
+    if(!ring) return;
+    if(nNew > 0 && total > 0){
+      const pct = Math.min(100, nNew / total * 100);
+      ring.classList.add('on');
+      const rb = document.getElementById('ringn'); rb.textContent = nNew; countUp(rb, 'ring');
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        document.getElementById('ringarc').style.strokeDashoffset = (289 * (1 - pct / 100)).toFixed(1); }));
+    } else ring.classList.remove('on');
+  }
+  const chips = document.getElementById('chips');
+  function onChips(){
+    const cs = [...chips.querySelectorAll('.chip')], n = c => { const m = /(\d+)\s*$/.exec(c.textContent); return m ? +m[1] : 0; };
+    const all = cs.find(c => c.dataset.p === 'all'), tot = all ? n(all) : Math.max(0, ...cs.map(n));
+    if(tot) cs.forEach(c => c.style.setProperty('--w', Math.min(100, n(c) / tot * 100).toFixed(1) + '%'));
+  }
+  let io = null;
+  if(!REDUCED && 'IntersectionObserver' in window){
+    document.documentElement.classList.add('js-reveal');
+    io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }),
+      { threshold: 0, rootMargin: '0px 0px -30px 0px' });
+  }
+  const feed = document.getElementById('feed');
+  function onFeed(){ if(io) feed.querySelectorAll(':scope > .dayb').forEach(b => { b.classList.add('reveal'); io.observe(b); }); }
+  if('MutationObserver' in window){
+    const watch = (el, fn) => el && new MutationObserver(() => { try{ fn(); }catch(e){} }).observe(el, { childList: true });
+    watch(sub, onSub); watch(chips, onChips); watch(feed, onFeed);
+  }
+})();
+</script>
 <script>
 const $=s=>document.querySelector(s);
 const PUB={thebulwark:"The Bulwark",zeteo:"Zeteo",paulkrugman:"Krugman",doomberg:"Doomberg",
