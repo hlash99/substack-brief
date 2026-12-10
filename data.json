@@ -1,28 +1,18 @@
 {
- "updated": "2026-12-08T16:52-08:00",
+ "updated": "2026-12-09T21:07-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Republicans are splintering as Paul Ryan warns that Stephen Miller’s hard‑line agenda threatens fiscal stability and the national debt, urging new Speaker Hakeem Jeffries to prioritize debt reduction (The Bulwark).",
-   "Alexandria Ocasio‑Cortez’s decision to run for Senate instead of president reshapes the 2028 Democratic primary, opening space for a new wave of progressive contenders (Zeteo, The Message Box).",
-   "Nvidia’s CEO Jensen Huang is at the center of a bipartisan security scandal, with allegations of Chinese espionage, risky financing practices, and aggressive congressional scrutiny (The Bulwark, Paul Krugman).",
-   "A wave of public‑health alerts—from a new Covid‑19 variant PJ.2.1 to record measles cases and an early‑season “mystery” cold—highlights mounting epidemiological challenges as the U.S. heads into 2027 (Your Local Epidemiologist, Bulwark Takes).",
-   "Exit‑poll data show only a modest shift of former Trump voters to Democrats, underscoring the difficulty of building a broad coalition despite isolated gains in key states (The Message Box).",
-   "India’s ban of a Netflix series over Kashmir‑related content signals escalating Indo‑Pak tensions and growing governmental control of media narratives (Zeteo)."
+   "Nvidia’s looming collapse, likened to Enron, is sparking bipartisan alarm over AI‑driven finance and national‑security risks, with the CEO’s ties to the CIA and Congress under intense scrutiny (The Bulwark, Bill Kristol & Andrew Egger, Paul Krugman).",
+   "Alexandria Ocasio‑Cortez’s decision to run for New York Senate reshapes the 2028 Democratic field, prompting a scramble for progressive heirs like Abdul El‑Sayed, Ro Khanna and Shawn Fain (The Bulwark, Dan Pfeiffer – The Message Box, Zeteo).",
+   "A rare bipartisan breakthrough on the Bipartisan American Affordability and Jobs Act fast‑tracks energy permitting, fueling an unexpected U.S. energy boom despite climate rhetoric (Doomberg).",
+   "Democratic senators are pushing a funding‑bill amendment to end U.S. military aid to Iran and halt the nine‑month war, though Republican procedural moves threaten its passage (Zeteo).",
+   "Medicare for All gains momentum as Democrats hire health‑policy experts and staff, signaling a renewed congressional push after the midterm promise (The Bulwark).",
+   "Trump’s inner circle faces mounting criticism, from bizarre public speeches to alleged intelligence failures over Nvidia and ongoing legal battles, indicating a fracturing of his post‑presidential influence (The Bulwark, George Conway)."
   ],
   "by": "groq",
   "ids": [
-   "20261206024527.3.82f432681586e415@mg2.substack.com",
-   "20261206120207.3.90ee3689a20f1409@mg-d0.substack.com",
-   "20261206121314.3.168bf97458e94d5c@mg-d0.substack.com",
-   "20261206130209.3.21d6d9db79c03352@mg2.substack.com",
-   "20261206150206.3.b5febcc55b19d9d3@mg-d0.substack.com",
-   "20261206201030.3.4e82f0da26a18c8a@mg-d1.substack.com",
-   "20261206223037.3.997cb48d5e859afe@mg2.substack.com",
-   "20261206230430.3.c0680c1532a819bd@mg-d1.substack.com",
-   "20261206234709.3.13d3ae99a30ebb54@mg-d1.substack.com",
-   "20261207021531.3.d90f146275be6c9c@mg-d1.substack.com",
    "20261207113857.3.3d57317696af34ba@mg-d0.substack.com",
    "20261207121545.3.b1a37632a7939e4c@mg-d0.substack.com",
    "20261207142846.3.f6472a06c470c4e2@mg2.substack.com",
@@ -45,12 +35,243 @@
    "20261208200209.3.dd759a428dc8479f@mg2.substack.com",
    "20261208220512.3.fed14d5f862252c7@mg-d1.substack.com",
    "20261208232331.3.8358aa8e286a1f73@mg-d1.substack.com",
-   "20261208233051.3.518904ea9c77c04e@mg2.substack.com"
+   "20261208233051.3.518904ea9c77c04e@mg2.substack.com",
+   "20261209022029.3.018792e1726b45d6@mg-d0.substack.com",
+   "20261209043040.3.6836d2e69a4671ca@mg-d0.substack.com",
+   "20261209100159.3.56311e8ba5af7de4@mg2.substack.com",
+   "20261209113116.3.97476b596ef8c602@mg2.substack.com",
+   "20261209121920.3.e79621e004460ba3@mg-d1.substack.com",
+   "20261209130808.3.f485020688a44e6a@mg2.substack.com",
+   "20261209144010.3.be25eb8af6bee073@mg-d0.substack.com",
+   "20261209154530.3.d52577f709e485ec@mg-d1.substack.com",
+   "20261209160148.3.f86dcd7eba6d72ee@mg2.substack.com",
+   "20261209161556.3.860bb2abd946dce0@mg-d0.substack.com",
+   "20261209171601.3.d4e3884efef89b6f@mg-d0.substack.com",
+   "20261209180409.3.f50b879aaa41fe28@mg2.substack.com",
+   "20261209220851.3.9fb9076987b06d58@mg-d0.substack.com",
+   "20261210003041.3.75f18945e4468db5@mg-d1.substack.com",
+   "20261210020702.3.5e224c3a7795a5b8@mg-d0.substack.com",
+   "20261210025153.3.ba04e894dd97f312@mg2.substack.com"
   ],
-  "updated": "2026-12-08T16:52-08:00",
+  "updated": "2026-12-09T21:07-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261210025153.3.ba04e894dd97f312@mg2.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Rubio’s Attack on Zelensky Leaves Tim and Bill Fuming",
+   "date": "2026-12-09T18:51-08:00",
+   "url": "https://www.thebulwark.com/p/rubios-attack-on-zelensky-leaves",
+   "bullets": [
+    "Rubio balked at questions about Kash Patel’s secret Moscow visit and publicly urged Ukrainian President Zelensky to express more gratitude toward the U.S., prompting Tim Miller and Bill Kristol’s ire.",
+    "The hosts note a Washington Post report that the CIA is handing secret economic intelligence to major AI companies, raising national‑security concerns.",
+    "They also discuss Rubio’s attempts to distance himself from JD Vance, his possible break with the Trump administration, and the broader implications of these moves."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210020702.3.5e224c3a7795a5b8@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "CBS Staffers Roll Eyes as Bari Weiss’s Puppet Says He Has ‘No Regrets’",
+   "date": "2026-12-09T18:07-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/cbs-staffers-roll-eyes-as-bari-weisss",
+   "bullets": [
+    "Tony Dokoupil appeared on the libertarian podcast ‘The Fifth Column’ with Matt Welch and Michael Moynihan, defending his controversial tenure at CBS Evening News and declaring he has ‘no regrets’ after a 90‑minute bourbon‑filled interview.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210003041.3.75f18945e4468db5@mg-d1.substack.com",
+   "newsletter": "Lauren Egan - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A Word of 2028 Caution to the Progressive Posers",
+   "date": "2026-12-09T16:30-08:00",
+   "url": "https://www.thebulwark.com/p/a-word-of-2028-caution-to-the-progressive-posers-aoc-lane",
+   "bullets": [
+    "AOC’s choice to run for Senate in 2026 opens a contested progressive lane for 2028, with operatives eyeing figures like Ro Khanna, Abdul El‑Sayed, JB Pritzker, Chris Van Hollen, UAW chief Shawn Fain and flight‑attendant leader Sara Nelson as possible heirs to Bernie Sanders’s base.",
+    "The article cites Tom Steyer’s 2020 self‑funded $300 million Senate bid—finishing seventh in Iowa, sixth in New Hampshire, third in South Carolina, and dropping out before Super Tuesday—as a cautionary example that policy checklists and anti‑corporate rhetoric alone won’t win left‑wing voters without authentic progressive roots.",
+    "Strategists like Chuck Rocha and Josh Orton argue that genuine lived‑experience and consistent values, not ideological “lanes,” are essential for winning the Democratic primary, noting that candidates who transcend boxes—like Donald Trump—often succeed."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209220851.3.9fb9076987b06d58@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Voters Betrayed: Democratic and Republican Hawks Deal Blow to End Iran War",
+   "date": "2026-12-09T14:08-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/voters-betrayed-democratic-and-republican",
+   "bullets": [
+    "In December 2026, Democratic senators Tim Kaine, Tammy Duckworth, and Jeff Merkley negotiated a funding‑bill amendment to prohibit U.S. military aid and blockades against Iran, aiming to end a nine‑month war that escalated after Iran seized the Strait of Hormuz.",
+    "The amendment negotiations were stalled when outgoing Republican House Speaker Mike Johnson enacted a procedural move that effectively halted the Kaine‑Duckworth‑Merkley effort, undermining a bipartisan push to end the conflict."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209180409.3.f50b879aaa41fe28@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Is Nvidia Enron 2.0?",
+   "date": "2026-12-09T10:04-08:00",
+   "url": "https://www.thebulwark.com/p/is-nvidia-enron-2-point-0",
+   "bullets": [
+    "Nvidia faces a potential collapse likened to Enron or WorldCom, with the company’s future uncertain as power centers—CEO Jensen Huang, the board, the federal government, and PwC—enter a conflict that could damage the firm.",
+    "The author argues that Nvidia’s survival hinges on how these four groups align, noting that the company’s fate will affect stakeholders even if investors do not own Nvidia stock."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209171601.3.d4e3884efef89b6f@mg-d0.substack.com",
+   "newsletter": "Here Be Dragons from Barbara F. Walter",
+   "pub": "barbarafwalter",
+   "subject": "What Will Happen to the People Who Helped Trump?",
+   "date": "2026-12-09T09:16-08:00",
+   "url": "https://barbarafwalter.substack.com/p/what-will-happen-to-the-people-who",
+   "bullets": [
+    "Trump’s rise relied on a coalition of billionaires and law firms—Elon Musk, Jeff Bezos, Mark Zuckerberg, Paul Weiss, Skadden, Kirkland & Ellis, Paramount, and Columbia—who cut federal jobs, dismantled agencies, and secured lucrative deals while protecting their interests.",
+    "After Trump’s departure, most of these allies are likely to retain their positions, wealth, and influence, as history shows former collaborators often return to power, exemplified by West Germany’s reintegration of ex-Nazi civil servants in the 1950s.",
+    "Despite this, a minority of high‑profile figures—Liz Cheney, Brad Raffensberger, Perkins Coie, Jenner & Block, WilmerHale, Susman Godfrey, and Harvard officials—stood against Trump, signaling that some elites still defend democratic norms and may inspire future vigilance."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209161556.3.860bb2abd946dce0@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Live With Heather Cox Richardson, 12 ET",
+   "date": "2026-12-09T08:15-08:00",
+   "url": "https://paulkrugman.substack.com/p/live-with-heather-cox-richardson-c18",
+   "bullets": [
+    "Paul Krugman announces a live stream with Heather Cox Richardson scheduled for 12 ET on December 9, 2026, highlighting their discussion of current political events and historical context."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209160148.3.f86dcd7eba6d72ee@mg2.substack.com",
+   "newsletter": "We're Not Kidding | Zeteo",
+   "pub": "zeteo",
+   "subject": "Ava DuVernay on ‘Evil’ Trump and Why Abdul El-Sayed Should Run For President",
+   "date": "2026-12-09T08:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/ava-duvernay-14th-amendment-documentary",
+   "bullets": [
+    "Ava DuVernay explains the 14th Amendment’s five sections—birthright citizenship, equal protection, due process, Reconstruction, and apportionment—and warns the Trump administration’s policies threaten these pillars, citing Stephen Miller as a key antagonist.",
+    "DuVernay discusses her 2025 Film Workers For Palestine pledge, noting Hollywood blacklisting risks for artists boycotting Israeli film institutions linked to genocide and apartheid.",
+    "The episode covers the 2026 midterm “bluenami,” Chuck Schumer’s return as Senate majority leader, Zohran Mamdani’s appeal, and DuVernay’s endorsement of Abdul El‑Sayed as a 2028 Democratic presidential candidate."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209154530.3.d52577f709e485ec@mg-d1.substack.com",
+   "newsletter": "Jonathan Cohn - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "How to Tell Dems Are Taking Medicare for All Seriously",
+   "date": "2026-12-09T07:45-08:00",
+   "url": "https://www.thebulwark.com/p/how-to-tell-democrats-are-taking-medicare-for-all-seriously",
+   "bullets": [
+    "Democrats are hiring new staff for the Senate Health, Education, Labor and Pensions Committee, including physician Micah Johnson, who co‑authored the book \"Medicare for All: A Citizen’s Guide\" with Senator Abdul El‑Sayed.",
+    "The addition of Johnson, a Boston‑based policy researcher, signals a renewed congressional push for Medicare for All, following the party’s midterm promise of swift health‑care action."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209144010.3.be25eb8af6bee073@mg-d0.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Jensen Huang Is No Babe Ruth",
+   "date": "2026-12-09T06:40-08:00",
+   "url": "https://www.thebulwark.com/p/jensen-huang-is-no-babe-ruth-democratic-capitalism-cao-navy-suicides",
+   "bullets": [
+    "Donald Trump compares Jensen Huang to Babe Ruth, claiming Huang’s leadership is essential for U.S. “Super Intelligence” dominance, but the author argues the metaphor is flawed and that corporate leaders should be held accountable rather than idolized.",
+    "The newsletter highlights a growing critique of the tech‑bro aristocracy, citing historical thinkers like Adam Smith, Alexis de Tocqueville, and Abraham Lincoln to argue for a balanced defense of democratic capitalism that protects labor and limits corporate excesses.",
+    "Mark Hertling reports Navy suicide data: since the Iran war began, 124 attempts and 14 deaths, with over half occurring in non‑deployed strike groups, underscoring a broader military suicide crisis that has yet to be fully quantified by the Defense Suicide Prevention Office."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209130808.3.f485020688a44e6a@mg2.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "How I navigate the respiratory (and measles) season",
+   "date": "2026-12-09T05:08-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/how-i-navigate-the-respiratory-and",
+   "bullets": [
+    "During respiratory season the author wears an N95 in crowded, poorly ventilated spaces (subway, airport gate) but not in high‑ceiling grocery stores or gyms, balancing risk factors of distance, time, and airflow.",
+    "Contagiousness is judged by fever and energy level; stay home 24 h after fever breaks for flu, but up to 10 days for COVID‑19 and 8 days for RSV, with 17‑25 % remaining contagious past day 7 for COVID‑19.",
+    "At‑home tests cover only flu, COVID‑19, and RSV; positive results are reliable, negative results may need repeat testing, and expired kits (over two years past printed date) should be discarded due to false‑negative risk."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209121920.3.e79621e004460ba3@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Leading Pro-Israel Democrat Takes Back Outrageous Lie About Child Amputee in Gaza",
+   "date": "2026-12-09T04:19-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/leading-pro-israel-democrat-takes",
+   "bullets": [
+    "Democratic Reps. Jared Moskowitz and Josh Gottheimer co‑signed a letter with Rep. Randy Fine calling Gaza amputee Meral al‑Babli “fictional,” but Moskowitz later called that claim a mistake after being confronted on Capitol Hill.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209113116.3.97476b596ef8c602@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Crowding Out America",
+   "date": "2026-12-09T03:31-08:00",
+   "url": "https://paulkrugman.substack.com/p/crowding-out-america",
+   "bullets": [
+    "The Fed is expected to raise its target rate by a quarter point on Dec 9, a move Krugman says is appropriate despite Trump’s calls for cuts, and it won’t reverse the AI‑driven investment surge that’s crowding out housing and manufacturing construction.",
+    "Real‑adjusted spending since Oct 2024 shows residential construction down ~13% and manufacturing down ~40%, while data‑center construction jumped 153%, indicating AI‑focused capital is displacing other sectors.",
+    "Krugman argues that the crowding‑out problem stems from policy choices and the AI boom—not the Fed’s rates—and that only long‑term bond yields, not the Fed funds rate, affect non‑AI investment, so rate cuts would be misguided unless the AI bubble bursts."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209100159.3.56311e8ba5af7de4@mg2.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Bipartisan Abundance",
+   "date": "2026-12-09T02:01-08:00",
+   "url": "https://open.substack.com/pub/doomberg/p/bipartisan-abundance",
+   "bullets": [
+    "The Bipartisan American Affordability and Jobs Act of 2026 cleared the Senate and, after a razor‑thin 213‑210 rule vote that blocked amendments, passed the House 249‑176",
+    "Democratic leaders used the lame‑duck session to fast‑track permitting reform, effectively accelerating the U.S. energy boom despite public climate rhetoric",
+    "The author argues this legislative maneuver will reshape global energy flows, creating unexpected winners and losers as the new mental model takes hold"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209043040.3.6836d2e69a4671ca@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Trio: Alex Jones Got Into a Screaming Match With a Woman Who Doesn’t Exist",
+   "date": "2026-12-08T20:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-trio-alex-jones-got-into-a-screaming",
+   "bullets": [
+    "Alex Jones spent 55 minutes arguing with an AI chatbot, a segment highlighted alongside Haley Stevens’ flirtation with a potential Trump administration role and revived right‑wing conspiracy theories about the January 6 pipe bomber.",
+    "The newsletter details an escalating power struggle within the Austin Young Republicans, a conservative commentator’s claim that raw milk caused his rapid hair and fingernail growth, and a Republican congressman facing repercussions for undisclosed misconduct.",
+    "It promotes the Bulwark’s live show in Biloxi, Mississippi on January 8, with tickets on sale Friday via the provided link."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261209022029.3.018792e1726b45d6@mg-d0.substack.com",
+   "newsletter": "Tim, Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Next Level: Trump’s Inner Circle Is in for Two Years of HELL",
+   "date": "2026-12-08T18:20-08:00",
+   "url": "https://www.thebulwark.com/p/the-next-level-trumps-inner-circle",
+   "bullets": [
+    "AOC announced a Senate run in New York, a move the hosts say could reshape the 2028 presidential field.",
+    "JD Vance is pivoting hard on healthcare to outflank Democrats, even as Marco Rubio leads him in a new poll.",
+    "Nvidia faces a sharp downturn, while the White House Press Office is set for major staffing changes."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261208233051.3.518904ea9c77c04e@mg2.substack.com",
    "newsletter": "Catherine Rampell - The Bulwark",
@@ -4650,165 +4871,14 @@
     "If Texas remains reliably Democratic, its outsized influence on national issues—like textbook standards via the Texas Board of Education—could reshape U.S. politics and curb authoritarian trends."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261109024534.3.0934c37d0ad4ad80@mg-d0.substack.com",
-   "newsletter": "Sam Stein & Tim Miller @ The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Todd Blanche’s CNN Interview Could Come Back to Bite Him",
-   "date": "2026-11-08T18:45-08:00",
-   "url": "https://www.thebulwark.com/p/todd-blanches-cnn-interview-could",
-   "bullets": [
-    "Todd Blanche appeared on CNN defending Trump’s threats to imprison Democrats, denying allegations against Susie Wiles, and pledging to shield Stephen Miller from congressional probes.",
-    "Will Saletan and Catherine Rampell argue that Blanche’s attempts to preempt investigations actually furnish Democrats with additional grounds to launch inquiries into his actions."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109000148.3.e2b7b97d8eeaf366@mg-d1.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Dems Won Big. Naturally, They’re Fighting About It.",
-   "date": "2026-11-08T16:01-08:00",
-   "url": "https://www.thebulwark.com/p/democrats-won-big-midterms-naturally-theyre-fighting-about-it-factions-intraparty",
-   "bullets": [
-    "Democrats won big in the midterms, with candidates like Roy Cooper (won by 20 points), Abdul El‑Sayed, Jamie Ager, Randy Villegas, James Talarico and Annie Andrews securing victories by blending economic populism and cultural moderation.",
-    "Despite the wins, party operatives quickly resumed factional fights over issues such as Israel, Medicare for All, and campaign strategy, a pattern the author says reflects entrenched, dopamine‑driven infighting.",
-    "Strategists note the success came from a historic populist vein—heavy on economic concerns, light on culture—mirroring Sanders‑era and Clinton‑era Democrats, and warn that renewed infighting risks disconnecting from voters."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108230152.3.3dfdc8d4479ba4d1@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Author of IHRA Antisemitism Definition Tells Zeteo It’s ‘So Poisoned I Wouldn’t Use It’",
-   "date": "2026-11-08T15:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/author-of-ihra-antisemitism-definition",
-   "bullets": [
-    "Kenneth Stern, lead drafter of the IHRA antisemitism definition, told Zeteo UK the definition is “so poisoned I wouldn’t use it,” warning it could increase antisemitism and silence Palestine discussion in schools.",
-    "Stern argues the definition, never meant for education, encourages groupthink and makes teachers fearful of teaching about Israel‑Palestine, contrary to Sir David Bell’s recommendation that schools adopt it.",
-    "Despite the government’s immediate acceptance of Bell’s 27‑point report urging IHRA adoption, Stern says the policy will deter critical thinking and harm free debate on the issue."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108223045.3.13ca850cca9f4d50@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Republicans Have a Choice to Make After Trump’s Crushing Defeat (w/ Mike Murphy) | Bulwark on Sunday",
-   "date": "2026-11-08T14:30-08:00",
-   "url": "https://www.thebulwark.com/p/republicans-have-a-choice-to-make",
-   "bullets": [
-    "Bill Kristol and Mike Murphy argue that Trump’s midterm loss could push Republicans toward a post‑Trump realignment, citing internal chaos like Stephen Miller’s growing influence and Pete Hegseth’s precarious position.",
-    "They warn of a potential Nixon‑style collapse of the party’s leadership, suggesting the GOP must confront its dependence on Trump to avoid further electoral damage.",
-    "Looking ahead to 2028, they contend JD Vance faces a far tougher path than expected, given the lingering fallout from Trump’s dominance and the party’s internal fractures."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108210550.3.e5b1caa367ca7c08@mg-d1.substack.com",
-   "newsletter": "JVL, Tim, & Sarah—The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Reminder: 20% OFF Bulwark+ Ends Tonight",
-   "date": "2026-11-08T13:05-08:00",
-   "url": "https://www.thebulwark.com/p/reminder-20-off-bulwark-ends-tonight",
-   "bullets": [
-    "The Bulwark offers a 20% flash sale on Bulwark+ subscriptions, ending tonight at midnight.",
-    "The newsletter frames the midterm Democratic win as the start of a longer fight against MAGA and Trumpism, urging readers to join their mission.",
-    "Support from members, not billionaires, funds their investigative reporting and liberal advocacy over the next two years."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108174053.3.06e0cfd2e78a0e98@mg-d0.substack.com",
-   "newsletter": "Sam Stein & Tim Miller @ The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Picking the Biggest 2026 GOP Loser Is Harder Than You Think",
-   "date": "2026-11-08T09:40-08:00",
-   "url": "https://www.thebulwark.com/p/picking-the-biggest-2026-gop-loser",
-   "bullets": [
-    "Tim Miller and Sam Stein create a fantasy draft ranking the biggest Republican failures of 2026, highlighting defeats of figures like Vivek Ramaswamy and Ken Paxton.",
-    "The Bulwark promotes a 20% flash sale on its subscription service, emphasizing its commitment to liberal reporting and accountability while offering the draft as entertaining analysis."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108140335.3.2986964183d1b937@mg-d1.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Can Chuck Schumer Be Stopped? Mehdi Talks to Commentator and Socialist Emma Vigeland",
-   "date": "2026-11-08T06:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/emma-vigeland-schumer-aoc",
-   "bullets": [
-    "Emma Vigeland says progressives should oust Senate leader Chuck Schumer and House leader Hakeem Jeffries, blaming Schomer for enabling fascism and failing to back progressive candidates like Angie Nixon’s Florida Senate run",
-    "The interview argues that Democratic establishment’s support acts as a ‘jet pack’ for candidates, and discusses whether AOC should run for president in 2028",
-    "The episode is freely available and invites listeners to become paid subscribers or donate to support the newsletter’s independent journalism"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108122039.3.436627daf90a8704@mg-d0.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "We Convened a Group of Committed GOP Voters to See How They’re Coping",
-   "date": "2026-11-08T04:20-08:00",
-   "url": "https://www.thebulwark.com/p/republican-voters-focus-group-coping-with-midterm-defeat",
-   "bullets": [
-    "A focus group of voters who supported Trump in 2020, 2024 and most 2024 midterms blamed the Republican establishment, not Trump, for the party’s defeat.",
-    "Participants said GOP leaders failed to communicate policy successes and alienated the base, citing a lack of clear messaging and internal infighting.",
-    "They expressed frustration that the party prioritized culture wars over economic issues, believing this cost them broader electoral appeal."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108120316.3.87632279d73a2336@mg-d1.substack.com",
-   "newsletter": "James Horton, PhD. from Moonshots",
-   "pub": "jimhorton",
-   "subject": "On Capacity",
-   "date": "2026-11-08T04:03-08:00",
-   "url": "https://jimhorton.substack.com/p/on-capacity",
-   "bullets": [
-    "The article argues that modern cultural praxis for self‑improvement is broken, especially for disciplined, long‑term goals that require “doing the wise thing,” leading to chronic failure despite motivation.",
-    "Horton links this failure to mismatched beliefs and lack of reliable cultural tools, noting that even well‑studied problems like procrastination remain unsolved across domains such as health, finance, and infrastructure.",
-    "He suggests the core challenge is creating systems that help people reliably achieve major behavioral changes, rather than blaming individuals or relying on vague policy fixes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108114718.3.c95d3877f92bece9@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "After the Bubble Bursts",
-   "date": "2026-11-08T03:47-08:00",
-   "url": "https://paulkrugman.substack.com/p/after-the-bubble-bursts",
-   "bullets": [
-    "AI capital spending, especially on data centers, has surged but investors now face a “Wile E. Coyote” risk as hyperscaler stocks have fallen 27% and AI‑bond insurance costs have spiked, hinting a possible bubble burst.",
-    "Krugman argues that if the AI bubble bursts, it will likely trigger a recession deeper than the late‑1990s tech slump, with a slow recovery and elevated unemployment lasting years.",
-    "He will later outline historical recession patterns, why post‑bubble recoveries are sluggish, compare an AI bust to the dot‑com crash, and argue policy responses will be insufficient."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261108013029.3.031eb68e54f14e93@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Stephen Miller May Now Be the De Facto President",
-   "date": "2026-11-07T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/stephen-miller-may-now-be-the-de",
-   "bullets": [
-    "Bill Kristol and former Trump aide Sarah Matthews argue that after the GOP’s midterm loss, Trump may elevate Stephen Miller to run the White House, effectively making him the de facto president.",
-    "They warn Miller’s appointment would shift internal power dynamics, concentrating policy control in his hands and marginalizing traditional officials like Pete Hegseth, whose loyalty may not protect his job as the Iran conflict continues."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
   "shown": 85,
-  "total": 352
+  "total": 357
  },
  "brief_status": {
-  "tried": "2026-12-08T16:52-08:00",
+  "tried": "2026-12-09T21:07-08:00",
   "ok": true
  }
 }
