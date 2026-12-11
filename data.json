@@ -1,26 +1,18 @@
 {
- "updated": "2026-12-09T21:07-08:00",
+ "updated": "2026-12-10T23:12-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Nvidia’s looming collapse, likened to Enron, is sparking bipartisan alarm over AI‑driven finance and national‑security risks, with the CEO’s ties to the CIA and Congress under intense scrutiny (The Bulwark, Bill Kristol & Andrew Egger, Paul Krugman).",
-   "Alexandria Ocasio‑Cortez’s decision to run for New York Senate reshapes the 2028 Democratic field, prompting a scramble for progressive heirs like Abdul El‑Sayed, Ro Khanna and Shawn Fain (The Bulwark, Dan Pfeiffer – The Message Box, Zeteo).",
-   "A rare bipartisan breakthrough on the Bipartisan American Affordability and Jobs Act fast‑tracks energy permitting, fueling an unexpected U.S. energy boom despite climate rhetoric (Doomberg).",
-   "Democratic senators are pushing a funding‑bill amendment to end U.S. military aid to Iran and halt the nine‑month war, though Republican procedural moves threaten its passage (Zeteo).",
-   "Medicare for All gains momentum as Democrats hire health‑policy experts and staff, signaling a renewed congressional push after the midterm promise (The Bulwark).",
-   "Trump’s inner circle faces mounting criticism, from bizarre public speeches to alleged intelligence failures over Nvidia and ongoing legal battles, indicating a fracturing of his post‑presidential influence (The Bulwark, George Conway)."
+   "The GOP’s senior senators are finally publicly denouncing Trump, signaling a shift in the party’s post‑Trump era and a potential realignment of Republican leadership (The Bulwark).",
+   "Supreme Court reform proposals—expanding the court, term limits, and banning billionaire gifts—are gaining traction as lawmakers fear the court could block accountability for former President Trump (The Bulwark, Sarah Longwell).",
+   "Abdul El‑Sayed’s rapid rise to national name‑recognition and his 2028 presidential bid illustrate the Democratic Party’s search for a new progressive face after AOC’s Senate pivot (Zeteo).",
+   "Israel’s longest‑serving prime minister Netanyahu has been ousted, a move that could reshape U.S.–Middle East policy and alter the geopolitical balance in the region (Zeteo).",
+   "Nvidia’s looming collapse and the ensuing tech‑bro scrutiny highlight growing concerns over corporate influence on national security and the economy (The Bulwark).",
+   "The Bipartisan American Affordability and Jobs Act’s passage amid a lame‑duck session underscores the Senate’s willingness to push energy and permitting reforms despite public climate rhetoric (Doomberg)."
   ],
   "by": "groq",
   "ids": [
-   "20261207113857.3.3d57317696af34ba@mg-d0.substack.com",
-   "20261207121545.3.b1a37632a7939e4c@mg-d0.substack.com",
-   "20261207142846.3.f6472a06c470c4e2@mg2.substack.com",
-   "20261207160230.3.38c7bff8f2e7318b@mg-d1.substack.com",
-   "20261207180622.3.acfd96d2dc3ae1d7@mg-d0.substack.com",
-   "20261207231035.3.17298629bef97bbd@mg-d0.substack.com",
-   "20261208011028.3.8c3101856e6552e0@mg-d1.substack.com",
-   "20261208033048.3.67a2c1fdbba30de8@mg-d0.substack.com",
    "20261208110923.3.31822bfceb4cfddd.rrf7c5a5@mg1.substack.com",
    "20261208113050.3.f91e43e69856d9dc@mg-d0.substack.com",
    "20261208114028.3.d15e9c96cae40b79@mg2.substack.com",
@@ -51,12 +43,228 @@
    "20261209220851.3.9fb9076987b06d58@mg-d0.substack.com",
    "20261210003041.3.75f18945e4468db5@mg-d1.substack.com",
    "20261210020702.3.5e224c3a7795a5b8@mg-d0.substack.com",
-   "20261210025153.3.ba04e894dd97f312@mg2.substack.com"
+   "20261210025153.3.ba04e894dd97f312@mg2.substack.com",
+   "20261210113057.3.e56f7856b238e518@mg-d1.substack.com",
+   "20261210121005.3.8872c7808585f5e2@mg-d0.substack.com",
+   "20261210123411.3.274a15cc2f480580@mg-d1.substack.com",
+   "20261210143102.3.4bae3384ac35c181@mg-d1.substack.com",
+   "20261210145903.3.31822bfceb4cfddd.33gkxnlv@mg1.substack.com",
+   "20261210150001.3.43d7fd45164a858c@mg-d0.substack.com",
+   "20261210160205.3.1e1d53df8a1c4e39@mg2.substack.com",
+   "20261210160334.3.50d309f08bb350a7@mg-d0.substack.com",
+   "20261210173050.3.ec9167b5fc8619bf@mg-d0.substack.com",
+   "20261210200322.3.d9a8afe174ad330f@mg-d0.substack.com",
+   "20261210203755.3.2bc481de0e75c334@mg2.substack.com",
+   "20261210230103.3.1256d579c1e44940@mg-d1.substack.com",
+   "20261211000128.3.b2cbd75fbff7a0f1@mg-d1.substack.com",
+   "20261211013030.3.ea1ecc1809e83184@mg2.substack.com",
+   "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com"
   ],
-  "updated": "2026-12-09T21:07-08:00",
+  "updated": "2026-12-10T23:12-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "GOP Senators Are Finally Turning on Trump as They Head for the Exits",
+   "date": "2026-12-10T20:30-08:00",
+   "url": "https://www.thebulwark.com/p/gop-senators-are-finally-turning",
+   "bullets": [
+    "Retiring Republican senators—including Bill Cassidy, Joni Ernst, Thom Tillis, John Cornyn and Mitch McConnell—are now publicly denouncing Donald Trump, echoing criticisms long held by insiders like Sam Stein and Sarah Longwell.",
+    "The author frames these farewell speeches as attempts at legacy rehabilitation, suggesting the senators finally feel free to reveal what they “knew all along” about Trump’s impact on the GOP."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211013030.3.ea1ecc1809e83184@mg2.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Supreme Court’s Ethics Scandals Are Far From Over (w/ Kate Shaw)",
+   "date": "2026-12-10T17:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-supreme-courts-ethics-scandals",
+   "bullets": [
+    "Sarah Longwell and constitutional law professor Kate Shaw debate reforms for the Supreme Court, including expanding its size, imposing term limits, banning billionaire gifts, and curbing the shadow docket.",
+    "They argue the Court may become the biggest obstacle to holding former President Trump accountable after he leaves office.",
+    "The newsletter links to Kate Shaw’s Strict Scrutiny podcast and ProPublica’s series on justices’ billionaire benefactors."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211000128.3.b2cbd75fbff7a0f1@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Yes, Abdul El-Sayed Can Run for President in 2028",
+   "date": "2026-12-10T16:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/yes-abdul-el-sayed-can-run-for-president",
+   "bullets": [
+    "Abdul El‑Sayed, a newly elected Michigan Democrat, won his Senate race by seven points despite being outspent by $50 million and is already 68% name‑recognized nationally, ranking in the top 25 Democrats per YouGov.",
+    "Historical precedents—Obama, Wilson, Clinton, Vance, Trump, and Buttigieg—show candidates have run for higher office within two years of taking office, so El‑Sayed’s potential 2028 presidential bid would not be unprecedented.",
+    "Polls indicate El‑Sayed leads potential rivals like Kamala Harris and Gavin Newsom among Democratic primary voters, and his Medicare‑for‑All stance enjoys broad public support, countering claims he’s unelectable or too radical."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210230103.3.1256d579c1e44940@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Jane Coaston: We Need to Have a Serious Talk About Natalie Harp",
+   "date": "2026-12-10T15:01-08:00",
+   "url": "https://www.thebulwark.com/p/jane-coaston-whatever-major-loser",
+   "bullets": [
+    "Marco Rubio is preparing to deny past support for Trump’s policies while his makeup artist publicly mocked him at a year‑end press conference, highlighting Rubio’s attempt to rewrite his record.",
+    "Bill Cassidy claims his vote against Jan. 6 impeachment absolves him of failing to oppose Trump 2.0, a stance criticized by fellow Republicans like Joni Ernst, who says Hegseth has performed poorly but won’t push for his removal from the Pentagon."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210203755.3.2bc481de0e75c334@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Good Riddance to Bibi, Who Genocided Palestinians, Made Jews Less Safe, and Wrecked Israel’s Alliance with America",
+   "date": "2026-12-10T12:37-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/good-riddance-netanyahu-legacy-genocide-eisenkot",
+   "bullets": [
+    "Benjamin Netanyahu, Israel’s longest‑serving prime minister, has been ousted after a parliamentary vote that elected former military chief Gadi Eisenkot to form a new government on 10 Dec 2026.",
+    "Netanyahu’s tenure is characterized by accusations of genocide against Palestinians, increased security threats to Jews, and a strained alliance with the United States, according to the newsletter’s critique."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210200322.3.d9a8afe174ad330f@mg-d0.substack.com",
+   "newsletter": "Joe Perticone - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Mike Johnson’s Legacy: A Thin Record and Lots of Days Off",
+   "date": "2026-12-10T12:03-08:00",
+   "url": "https://www.thebulwark.com/p/119th-congress-mike-johnson-legacy-show-up",
+   "bullets": [
+    "The 119th Congress held just under 200 days in session, losing more than 120 days to shutdowns and Speaker Mike Johnson’s frequent cancellations, a sharp drop from previous terms.",
+    "Republican majority’s record is described as thin, with Johnson repeatedly abandoning the work schedule to avoid political embarrassments, prompting criticism from Democrats like Rep. Brendan Boyle.",
+    "Boyle, newly elected Budget Committee chair, vows to use his position to prevent similar abuses and plans an early hearing to address the issue."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210173050.3.ec9167b5fc8619bf@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Shrimp Maximizer Problem",
+   "date": "2026-12-10T09:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai",
+   "bullets": [
+    "The newsletter recounts Tim's interview with Kevin Roose, who claims that post‑Anthropic IPO, philanthropists will fund shrimp welfare, citing the massive annual shrimp deaths as a major suffering source.",
+    "Roose argues shrimp welfare is a legitimate, though often overlooked, effective altruism cause, suggesting that the scale of shrimp suffering rivals that of all humans historically.",
+    "The author dismisses the claim as a troll but acknowledges shrimp welfare is a real, albeit niche, philanthropic focus."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210160334.3.50d309f08bb350a7@mg-d0.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "HEATED DEBATE: Is the West to Blame for Russia’s Invasion of Ukraine? Mehdi vs John Mearsheimer",
+   "date": "2026-12-10T08:03-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/mearsheimer-mehdi-russia-ukraine",
+   "bullets": [
+    "John Mearsheimer argues that the West’s push to admit Ukraine to NATO forced Putin’s 2022 invasion, claiming U.S. actions are a primary catalyst for the war.",
+    "Mearsheimer contends that the conflict has strengthened NATO, citing Finland and Sweden’s recent accession and asserting Ukraine’s strategic importance outweighs Finland’s.",
+    "He criticizes the ICC’s arrest warrant for Putin and highlights Putin’s alleged kidnapping of thousands of Ukrainian children, while questioning the consistency of his views on Palestinian fighters versus Ukraine."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210160205.3.1e1d53df8a1c4e39@mg2.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Foes Freak Out After Mystery White House Office Targets Tucker",
+   "date": "2026-12-10T08:02-08:00",
+   "url": "https://www.thebulwark.com/p/trump-foes-freak-out-after-mystery-white-house-office-targets-tucker-carlson",
+   "bullets": [
+    "A newly formed National Security Council Office of Cognitive Advantage, created last year, reportedly analyzes how foreign rivals use U.S. content in information warfare, citing Tucker Carlson’s podcast as a target.",
+    "Leaked documents reveal that state‑run media in Russia and Iran amplify Carlson’s clips, allegedly driving $10.5–$39.5 million in annual revenue from new subscribers and viewership."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210150001.3.43d7fd45164a858c@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Ask Me Anything, Saturday 11 AM ET",
+   "date": "2026-12-10T07:00-08:00",
+   "url": "https://paulkrugman.substack.com/p/ask-me-anything-saturday-11-am-et",
+   "bullets": [
+    "Paul Krugman will host a live Q&A on Saturday 11 AM ET, inviting paid subscribers to submit questions via comments or chat, aiming to answer as many as possible on topics he knows about.",
+    "The event follows his regular Substack rhythm of daily free posts, a Saturday video/interview, and a Sunday paywalled primer, reflecting his recent in‑person talk experience."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210145903.3.31822bfceb4cfddd.33gkxnlv@mg1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "🗓️ Paul Krugman is going live on Dec 12 at 8:00 AM PST: “Live with Paul Krugman”",
+   "date": "2026-12-10T06:59-08:00",
+   "url": null,
+   "bullets": [
+    "Paul Krugman will host a live broadcast titled “Live with Paul Krugman” on December 12 at 8:00 AM PST."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210143102.3.4bae3384ac35c181@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "As Goes Steven Cheung, So Goes America",
+   "date": "2026-12-10T06:31-08:00",
+   "url": "https://www.thebulwark.com/p/as-goes-steven-cheung-so-goes-america-white-house-communications-russia-visit-kash-patel",
+   "bullets": [
+    "White House Communications Director Steven Cheung announced he will leave his post in early 2027 after two years with Trump, a move the author likens to the typical lucrative post‑White House jobs of former GOP spokespeople but questions his suitability given his history of vulgar, pro‑Trump rhetoric.",
+    "Cheung’s career, from UFC to MAGA Inc., is portrayed as built on bullying and loyalty to Trump rather than professional skill, raising doubts about how corporate boards will view his résumé once he enters the private sector.",
+    "FBI Director Kash Patel made the first FBI‑to‑Russia visit since 2013, meeting Russian officials amid intensified Ukraine attacks; the author argues the trip signals Trump’s deference to Putin rather than genuine law‑enforcement cooperation, noting Patel is slated to honor Trump at the FBI Academy."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210123411.3.274a15cc2f480580@mg-d1.substack.com",
+   "newsletter": "Paul Krugman and Heather Cox Richardson from Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Lunch Money with Paul Krugman and Heather Cox Richardson",
+   "date": "2026-12-10T04:34-08:00",
+   "url": "https://paulkrugman.substack.com/p/lunch-money-with-paul-krugman-and-cea",
+   "bullets": [
+    "The newsletter thanks listeners and announces a live video featuring economist Paul Krugman and historian Heather Cox Richardson, inviting the audience to join the next live session in the app."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210121005.3.8872c7808585f5e2@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "🧛 Stephen Miller Wants to Run for Office, Sources Tell ‘First Draft’",
+   "date": "2026-12-10T04:10-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/stephen-miller-wants-to-run-for-office",
+   "bullets": [
+    "Three sources say Stephen Miller, now White House chief of staff, has told close contacts—including his wife Katie—that he plans to run for elected office after Trump leaves power, though the White House denies it.",
+    "Miller, described by Newt Gingrich as one of the most effective people in the Trump White House, has amassed unprecedented unelected power and is reportedly considering a congressional seat, though his exact district remains unknown.",
+    "The House passed a funding bill extending government financing to mid‑March that includes 100 days of money for the ongoing Iran war, with only 50 Democrats and 23 Republicans voting against it; GOP leader John Thune is moving the bill in the Senate as the funding deadline approaches."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261210113057.3.e56f7856b238e518@mg-d1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Trump’s Fed Delusion",
+   "date": "2026-12-10T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/trumps-fed-delusion",
+   "bullets": [
+    "Trump allegedly emailed the Federal Reserve—via aide Natalie Harp—demanding rate cuts, arguing that higher rates punish economic success, a view Krugman calls a \"heterodox\" and historically inaccurate claim.",
+    "Krugman notes the Fed raised rates by a quarter point as expected, and argues Trump's misguided outreach shows he lacks any real influence over monetary policy and is out of touch.",
+    "The columnist warns that while Trump is unlikely to push the Fed toward inflationary policy, his continued meddling reflects a dangerous loss of reality in his economic understanding."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261210025153.3.ba04e894dd97f312@mg2.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4722,163 +4930,14 @@
     "National ILI rates are at 2.8% (just below the 2.9% sick‑season trigger), with the South and West at 3.3%; flu positivity is 9% and three child deaths have occurred this season, while CDC has not released fall vaccination rates, raising accountability concerns."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261110030045.3.4526025efabbe669@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "I Worked at the Pentagon. Congress Must Impeach and Remove Pete Hegseth Now",
-   "date": "2026-11-09T19:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/i-worked-at-the-pentagon-congress",
-   "bullets": [
-    "The author cites a recent video where Secretary of Defense Pete Hegseth threatened to use the U.S. military against “radical Democrats,” calling it evidence of violent extremism and psychological instability deserving impeachment.",
-    "He recounts whistleblowing on Hegseth’s illegal dismantling of the Pentagon’s civilian protection center and warns that his far‑right ideology is turning the U.S. into a fascist, globally domineering power."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110030044.3.3eda1925071921e5@mg-d1.substack.com",
-   "newsletter": "George Conway - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s End Could Come Sooner Than Anyone Thinks (w/ Mark Blumberg) | Psycho Politics",
-   "date": "2026-11-09T19:00-08:00",
-   "url": "https://www.thebulwark.com/p/an-army-of-investigators-is-going",
-   "bullets": [
-    "Conway warns that a politically weakened Trump, bolstered by Stephen Miller's rising influence, may pursue revenge-driven actions that could be more dangerous than before.",
-    "He and former federal prosecutor Mark Blumberg discuss the Rule of Law Project, which unites ex-DOJ lawyers, FBI agents, journalists, and whistleblowers to build criminal cases against Trump administration officials."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110011701.3.4f74f479f812405a@mg-d1.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Neo-Nazi Leader Accidentally Livestreams Masturbation Session",
-   "date": "2026-11-09T17:17-08:00",
-   "url": "https://www.thebulwark.com/p/neo-nazi-leader-accidentally-livestreams-masturbation-gooning-session",
-   "bullets": [
-    "Neo‑Nazi influencer Christopher Pohlhaus, known as “Hammer,” streamed a World of Warcraft session on Kick that unintentionally continued while he engaged in a two‑and‑a‑half hour cyber‑sex call with a woman using the screen name “Iron Maiden 14,” exposing the act to about fifteen viewers.",
-    "The incident, which occurred on the night of the midterm results on Tuesday, highlighted the hypocrisy of a white‑supremacist leader promoting “traditional values” while publicly masturbating, prompting horrified comments from viewers."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109234131.3.5c94d56852a4de49@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "BREAKING: Trump Hosts Ridiculous Press Conference with UFC CEO Dana White",
-   "date": "2026-11-09T15:41-08:00",
-   "url": "https://www.thebulwark.com/p/trump-hosts-ridiculous-press-conference",
-   "bullets": [
-    "Trump held an impromptu press conference where he evaded questions about a Chinese spy allegedly linked to Nvidia CEO Jensen Huang and rejected any softening of his immigration crackdown.",
-    "When pressed about Putin and commentator Pete Hegseth, Trump lashed out at reporters, displaying increasing hostility toward the press.",
-    "Trump attempted to recruit UFC CEO Dana White as his press secretary, but White rebuffed the offer, highlighting the awkwardness of the exchange."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109221035.3.5c067054bef18166@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Do Democrats Actually Have an ‘Affordability’ Agenda – or a Plan to Pass It?",
-   "date": "2026-11-09T14:10-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/democrats-affordability-agenda",
-   "bullets": [
-    "Democrats won a decisive midterm mandate, with 75% of voters rating the economy negatively and 59% citing gas, groceries, and healthcare costs as major concerns, yet the party’s “affordability” agenda remains vague and largely a return to pre‑Trump policies.",
-    "House Minority Leader Hakeem Jeffries and other moderates promise to reverse Trump’s healthcare cuts—ending Medicaid reductions, reauthorizing Obamacare subsidies, and stopping tariff‑driven gas price hikes—yet offer no substantive plan to lower overall healthcare costs or guarantee coverage for all Americans.",
-    "Progressive voices like Rep.-elect Melat Kiros criticize the current agenda as insufficient, noting that 61% of voters want a larger government role in healthcare, but Democrats have yet to present concrete measures beyond policy reversals to make healthcare truly affordable."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109193632.3.cfe9e450bf60040a@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump’s Interview Sends MAGA Into a Full-Blown Meltdown | MAGA Mondays",
-   "date": "2026-11-09T11:36-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-interview-sends-maga-into-368",
-   "bullets": [
-    "Will Sommer and Sam Stein report that Trump's post‑midterm interview, in which he floated an immigration deal with Democrats and claimed the elections were stolen, has sparked outrage among hard‑liners like Megyn Kelly and The Blaze, exposing fissures in the MAGA coalition.",
-    "The piece also highlights scrutiny of Laura Loomer's paid political posts, Russell Brand's prison sentence raising doubts about MAGA's tolerance of alleged predators, and escalating infighting over corruption allegations within Trump's White House."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109173014.3.d6f5887a898c64ff@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Defund WAR!",
-   "date": "2026-11-09T09:30-08:00",
-   "url": "https://www.thebulwark.com/p/defund-war-trump-iran-hegseth-congress-midterms",
-   "bullets": [
-    "The author urges Democrats, who now hold a historic mandate, to act immediately in Congress to end the Iran war, arguing it would curb inflation and price pressures.",
-    "He claims Democrats can force President Trump’s hand by using three legislative tools to compel a cease‑fire, without needing to sway public opinion, since Americans already oppose the conflict."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109170141.3.a2ff9d10cd4de42a@mg-d0.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Palestinian Suffering Was ‘Never Guiding’ Biden’s Gaza Policy, New Book Says",
-   "date": "2026-11-09T09:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/palestinian-suffering-was-never-guiding",
-   "bullets": [
-    "Akbar Shahid Ahmed’s new book, based on interviews with over 150 officials, argues Biden knew of Palestinian and Lebanese suffering during the Gaza war but let it not shape U.S. policy.",
-    "According to Ahmed, senior staff like Middle East coordinator Brett McGurk and National Security Advisor Jake Sullivan dismissed reports of Gaza starvation, claiming Palestinians ‘don’t look skinny in the photographs.’",
-    "The book also reveals a Biden aide who halted criticism of Russia solely to maintain U.S. support for Israel, a detail Ahmed describes as ‘insane.’"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109143245.3.116df833db1c80be@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "It’s Not a Pivot. It’s a Performance.",
-   "date": "2026-11-09T06:32-08:00",
-   "url": "https://www.thebulwark.com/p/its-not-a-pivot-its-a-performance-trump-douthat-interview-immigration-miller-corruption-enemies-hate-colom-mississippi",
-   "bullets": [
-    "Trump promoted Stephen Miller to chief of staff and hinted at a softer immigration stance to appease business interests, but dismissed any genuine empathy for migrants and doubted Democrats would drop investigations into his corruption.",
-    "In the 60 Minutes interview, Trump insisted he will never forgive his political enemies, reinforcing his unchanged hard‑line persona despite recent electoral setbacks.",
-    "Democrat Scott Colom is poised to become Mississippi’s first Black senator since Reconstruction, leading incumbent Cindy Hyde‑Smith by about 0.3% and winning roughly a quarter of the white vote, including strong support from younger white voters."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109121623.3.6441a38656ea18d8@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "🐊 ‘Didn’t Even Try’: How Chuck Schumer and Dem Elites Lost Florida",
-   "date": "2026-11-09T04:16-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/didnt-even-try-how-chuck-schumer",
-   "bullets": [
-    "Democrats celebrated sweeping midterm wins but suffered a notable loss in Florida, where GOP candidates Byron Donalds and Ashley Moody narrowly beat Democrats David Jolly and Angie Nixon, exposing vulnerability despite holding the state.",
-    "Strategists and pollsters on both sides say the Florida races were far tighter than expected, with the GOP fearing a deeper Democratic surge that could threaten their dominance in the Sunshine State.",
-    "Trump’s weekend speculation about appointing UFC CEO Dana White as press secretary added a farcical distraction amid the serious post‑election analysis."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261109112437.3.c489b4024d0410be@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Texas Miracle",
-   "date": "2026-11-09T03:24-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-texas-miracle",
-   "bullets": [
-    "Texas Democrats swept every statewide office in the 2026 midterms, with Gov. Gina Hinojosa winning by 7 points despite gerrymandered congressional districts that still favor Republicans.",
-    "The blue shift was driven by a dramatic leftward swing among Latino voters, who rejected Trump’s anti‑immigrant policies and ICE raids, suggesting a potentially lasting realignment similar to California’s post‑1994 shift.",
-    "If Texas remains reliably Democratic, its outsized influence on national issues—like textbook standards via the Texas Board of Education—could reshape U.S. politics and curb authoritarian trends."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 85,
-  "total": 357
+  "shown": 86,
+  "total": 361
  },
  "brief_status": {
-  "tried": "2026-12-09T21:07-08:00",
+  "tried": "2026-12-10T23:12-08:00",
   "ok": true
  }
 }
