@@ -1,35 +1,17 @@
 {
- "updated": "2026-12-10T23:12-08:00",
+ "updated": "2026-12-11T23:09-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The GOP’s senior senators are finally publicly denouncing Trump, signaling a shift in the party’s post‑Trump era and a potential realignment of Republican leadership (The Bulwark).",
-   "Supreme Court reform proposals—expanding the court, term limits, and banning billionaire gifts—are gaining traction as lawmakers fear the court could block accountability for former President Trump (The Bulwark, Sarah Longwell).",
-   "Abdul El‑Sayed’s rapid rise to national name‑recognition and his 2028 presidential bid illustrate the Democratic Party’s search for a new progressive face after AOC’s Senate pivot (Zeteo).",
-   "Israel’s longest‑serving prime minister Netanyahu has been ousted, a move that could reshape U.S.–Middle East policy and alter the geopolitical balance in the region (Zeteo).",
-   "Nvidia’s looming collapse and the ensuing tech‑bro scrutiny highlight growing concerns over corporate influence on national security and the economy (The Bulwark).",
-   "The Bipartisan American Affordability and Jobs Act’s passage amid a lame‑duck session underscores the Senate’s willingness to push energy and permitting reforms despite public climate rhetoric (Doomberg)."
+   "The fallout from Trump’s Iran war dominates politics, with bipartisan moves to end the conflict and criticism of his continued aggression (The Bulwark, Zeteo).",
+   "A surge in anti‑Muslim hate crimes, highlighted by a deadly Milwaukee mosque attack, underscores rising domestic extremism (Zeteo).",
+   "Nvidia’s looming collapse and the broader tech‑bro elite’s influence are sparking fresh calls for corporate accountability (The Bulwark, Zeteo).",
+   "U.S. population decline and restrictive immigration policies are reshaping the labor market and political calculus (The Bulwark).",
+   "AI’s existential risks are entering mainstream debate after a former Google DeepMind scientist warned of a one‑in‑three chance of catastrophic outcomes (Mehdi Unfiltered)."
   ],
   "by": "groq",
   "ids": [
-   "20261208110923.3.31822bfceb4cfddd.rrf7c5a5@mg1.substack.com",
-   "20261208113050.3.f91e43e69856d9dc@mg-d0.substack.com",
-   "20261208114028.3.d15e9c96cae40b79@mg2.substack.com",
-   "20261208121931.3.c64b12dd680255a8@mg-d0.substack.com",
-   "20261208122131.3.46a78334d6aec359@mg-d1.substack.com",
-   "20261208143054.3.a1c7151d870b0383@mg-d0.substack.com",
-   "20261208144655.3.fa522873cc21bac3@mg-d0.substack.com",
-   "20261208161707.3.3a1d9b1a9739e180@mg-d0.substack.com",
-   "20261208173102.3.3ab171837f48f8fb@mg-d0.substack.com",
-   "20261208173956.3.e07dd61fd8d0aa54@mg-d1.substack.com",
-   "20261208191031.3.81d5555ba5cf9610@mg-d1.substack.com",
-   "20261208200209.3.dd759a428dc8479f@mg2.substack.com",
-   "20261208220512.3.fed14d5f862252c7@mg-d1.substack.com",
-   "20261208232331.3.8358aa8e286a1f73@mg-d1.substack.com",
-   "20261208233051.3.518904ea9c77c04e@mg2.substack.com",
-   "20261209022029.3.018792e1726b45d6@mg-d0.substack.com",
-   "20261209043040.3.6836d2e69a4671ca@mg-d0.substack.com",
    "20261209100159.3.56311e8ba5af7de4@mg2.substack.com",
    "20261209113116.3.97476b596ef8c602@mg2.substack.com",
    "20261209121920.3.e79621e004460ba3@mg-d1.substack.com",
@@ -58,12 +40,229 @@
    "20261210230103.3.1256d579c1e44940@mg-d1.substack.com",
    "20261211000128.3.b2cbd75fbff7a0f1@mg-d1.substack.com",
    "20261211013030.3.ea1ecc1809e83184@mg2.substack.com",
-   "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com"
+   "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com",
+   "20261211113054.3.6c7c74dd68d69289@mg-d1.substack.com",
+   "20261211113431.3.dc9820709c484ed1@mg-d1.substack.com",
+   "20261211120203.3.099c605ec0a45cc8@mg-d0.substack.com",
+   "20261211120656.3.d68d52843da49d96@mg2.substack.com",
+   "20261211143907.3.f4f980d12fbf1a5e@mg2.substack.com",
+   "20261211151655.3.8f9ccddfa9749839@mg2.substack.com",
+   "20261211154337.3.dcdb72e5ec3d413f@mg-d0.substack.com",
+   "20261211160205.3.eb7bef458caebf95@mg-d1.substack.com",
+   "20261211162737.3.e7cc5539da5cb565@mg-d0.substack.com",
+   "20261211173114.3.97b09b119d2943f8@mg2.substack.com",
+   "20261211204855.3.e66c5bc65ae04973@mg-d1.substack.com",
+   "20261211221618.3.c562e1c94cb65547@mg-d0.substack.com",
+   "20261211223042.3.d4e4e62b2e12c166@mg-d1.substack.com",
+   "20261212013037.3.e5b89c6ca5428e54@mg2.substack.com",
+   "20261212013042.3.9ce2c7d46928f753@mg2.substack.com"
   ],
-  "updated": "2026-12-10T23:12-08:00",
+  "updated": "2026-12-11T23:09-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261212013042.3.9ce2c7d46928f753@mg2.substack.com",
+   "newsletter": "This Week in Democracy",
+   "pub": "zeteo",
+   "subject": "This Week in Democracy – Week 99: Missing Epstein Files Revealed, CBP Tasked with Tracking U.S. Citizens",
+   "date": "2026-12-11T17:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-99-missing",
+   "bullets": [
+    "The New York Times disclosed missing Epstein files containing footage of Steve Bannon interviewing Epstein and records linking Trump and Bill Barr to Epstein, while Trump refused to sign a second Epstein Transparency Act, calling it a waste of time.",
+    "CBP was instructed to develop an app to locate U.S. citizens with outstanding felony warrants, and DHS announced the end of Family Reunification Parole for nationals of seven countries, potentially affecting over 12,000 deportations.",
+    "The DOJ filed a motion, led by former Fox host Jeanine Pirro, to overturn Peter Navarro’s 2023 contempt of Congress conviction for defying a Jan. 6 committee subpoena."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212013037.3.e5b89c6ca5428e54@mg2.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Bob Kagan: Was Kash Patel Running an Errand for Trump?",
+   "date": "2026-12-11T17:30-08:00",
+   "url": "https://www.thebulwark.com/p/bob-kagan-was-kash-patel-running",
+   "bullets": [
+    "Kagan argues Kash Patel’s trip to Russia was likely to deliver a message from Putin to Trump, amid fears Putin may strike a NATO ally to test U.S. resolve, while European leaders warn of fabricated claims that France and Britain are preparing to attack Russia.",
+    "The U.S. administration is portrayed as pretending it hasn’t lost the war in Iran, Trump is accused of appeasing China, and Israel’s new ruling coalition is described as shaky, all contributing to a more dangerous global landscape."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211223042.3.d4e4e62b2e12c166@mg-d1.substack.com",
+   "newsletter": "Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Coward’s Valedictory",
+   "date": "2026-12-11T14:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-cowards-valedictory",
+   "bullets": [
+    "JVL and Sarah Longwell critique the retirement speeches of Senators Bill Cassidy, Joni Ernst, and Mitch McConnell on their members‑only Secret Podcast released Dec 11, 2026.",
+    "They preview upcoming 2028 Republican primary dynamics, mentioning Marco Rubio, John Kennedy, and Stephen Miller as potential contenders.",
+    "The hosts also joke about expanding the Supreme Court and Sarah opening a lesbian bar, with JVL wanting to join the venture."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211221618.3.c562e1c94cb65547@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "BREAKING: Mosque Attack in Milwaukee Leaves One Dead Amid Surge in Anti-Muslim Threats",
+   "date": "2026-12-11T14:16-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/breaking-mosque-attack-in-milwaukee",
+   "bullets": [
+    "A 19‑year‑old shooter, wearing military‑style gear and a bulletproof vest emblazoned with a swastika, killed one person and left another injured in a livestreamed attack on the Milwaukee Islamic Da’wa Center on 2026‑12‑11.",
+    "The incident occurs amid a surge of anti‑Muslim violence, including bomb threats, arson at mosques in Georgia, Texas, and 17 states, and a wave of hate messages targeting Islamic institutions."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211204855.3.e66c5bc65ae04973@mg-d1.substack.com",
+   "newsletter": "Sonny Bunch - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Hollywood Should Be the American Dream Factory",
+   "date": "2026-12-11T12:48-08:00",
+   "url": "https://www.thebulwark.com/p/hollywood-should-be-the-american-dream-factory",
+   "bullets": [
+    "A proposed federal film production tax credit of up to 30%—backed by bipartisan Congress and President Donald Trump—failed to pass in the lame‑duck session, despite lobbying by Ron Howard, Sean Astin, Jeremy Renner and others.",
+    "The author argues that U.S. film and TV are vital cultural assets that shape global perceptions of America, urging protection of Hollywood as the \"American Dream Factory\" amid foreign subsidies.",
+    "The newsletter promotes the latest episode of The Bulwark Goes to Hollywood, featuring an interview with director Joe Carnahan about his new 4K director’s cut of Copshop and the future impact of AI on Hollywood."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211173114.3.97b09b119d2943f8@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The World Trump Made",
+   "date": "2026-12-11T09:31-08:00",
+   "url": "https://www.thebulwark.com/p/the-world-trump-made",
+   "bullets": [
+    "Trump is portrayed as the most consequential U.S. president since FDR, fundamentally altering American democracy and global order, but in a negative way."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211162737.3.e7cc5539da5cb565@mg-d0.substack.com",
+   "newsletter": "Smart People Talking",
+   "pub": "smartpeopletalking",
+   "subject": "Complete the 2026 reader survey for a chance to win!",
+   "date": "2026-12-11T08:27-08:00",
+   "url": "https://smartpeopletalking.substack.com/p/complete-the-2026-reader-survey-for",
+   "bullets": [
+    "Mesoscale News invites readers to complete a voluntary, anonymous survey to learn who reads their content, what matters to them, and how they engage, aiming to shape future coverage and attract aligned sponsors.",
+    "Survey responses will not be sold or shared; only aggregated data will be used for audience research and partnership outreach.",
+    "Completing the survey gives participants a chance to win free merch from the newsletter’s shop via a provided link."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211160205.3.eb7bef458caebf95@mg-d1.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "Google Whistleblower: ‘1 in 3’ Chance AI Wipes Out 95% of Humanity",
+   "date": "2026-12-11T08:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/google-whistleblower-1-in-3-chance",
+   "bullets": [
+    "Alex Turner, former Google DeepMind scientist, resigned in July 2026 after Google agreed to give the U.S. government unrestricted AI access, citing distrust of the company’s direction.",
+    "Turner warns of a one‑in‑three chance that, within the next decade, AI could independently cause the deaths of 95% of humanity, possibly within six months to a year.",
+    "He also highlights risks of AI‑driven drone warfare, secret AI languages, and calls for regulation to prevent superintelligent AI from threatening global security."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211154337.3.dcdb72e5ec3d413f@mg-d0.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "The Old-Fashioned Way",
+   "date": "2026-12-11T07:43-08:00",
+   "url": "https://newsletter.doomberg.com/p/the-old-fashioned-way-ff4",
+   "bullets": [
+    "From Dec 11‑23, Doomberg offers new subscribers a free annual subscription that includes two Pro Tier presentations: Basin Kings (EQT’s rise from a $30 M venture to a multi‑billion natural gas player, covering the Rice family, Range Resources merger, and EQT’s future strategy) and North American Midstream (analysis of revenue models, MLP structure, asset quality, and a review of ten publicly traded midstream firms).",
+    "The newsletter emphasizes that all content is original, research‑driven, and technology‑augmented but not driven by it, and promises access to 520+ archived articles and a respected comment section for subscribers."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211151655.3.8f9ccddfa9749839@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Reminder: Ask Me Anything Dec. 12 (tomorrow), 11 AM",
+   "date": "2026-12-11T07:16-08:00",
+   "url": "https://paulkrugman.substack.com/p/reminder-ask-me-anything-dec-12-tomorrow",
+   "bullets": [
+    "Paul Krugman will livestream a Q&A on Dec. 12 at 11 AM, answering subscriber questions in real time, with the stream open to all but chat limited to paid members.",
+    "He encourages paid subscribers to post questions in comments on the Substack post; the event is an experiment to gauge audience engagement.",
+    "A recording of the session will be posted later for those who miss the live broadcast."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211143907.3.f4f980d12fbf1a5e@mg2.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Republicans Who Live in Glass Houses…",
+   "date": "2026-12-11T06:39-08:00",
+   "url": "https://www.thebulwark.com/p/republicans-who-live-in-glass-houses-huang-naive-kennedy-moolenaar-rubio-trump-cuba",
+   "bullets": [
+    "President Trump insists Iran war must continue to prevent a nuclear weapon, but IAEA chief Rafael Grossi says June 2025 strikes set Iran’s program back while the war has had no discernible effect on its nuclear plans.",
+    "Nvidia CEO Jensen Huang testified before the House Intelligence Committee; Republicans Pat Fallon and John Moolenaar criticized him as naïve about China, yet the author argues Huang is not naïve and the criticism is politically motivated."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211120656.3.d68d52843da49d96@mg2.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "A Congressman Told Me to ‘Drop Dead.’ I’d Asked About the U.S. Killing 120 Kids",
+   "date": "2026-12-11T04:06-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/a-congressman-told-me-to-drop-dead",
+   "bullets": [
+    "Congressman Dan Meuser told journalist Prem “drop dead” when asked who is accountable for the U.S. strike on a school in Minab, Iran that killed over 150 people, including 120 children, on the first day of Donald Trump’s illegal war",
+    "The newsletter links the incident to broader U.S. support for Israel, noting Israel has killed more than 260 journalists across Palestine, Lebanon, Yemen, and Iran",
+    "It updates on regional conflicts: Netanyahu claims the U.S. started the Iran war, UN peacekeepers will leave Lebanon on Dec 31, and Saudi‑backed forces in Yemen are striking Houthi rebels near Taiz"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211120203.3.099c605ec0a45cc8@mg-d0.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Make America Shrink Again",
+   "date": "2026-12-11T04:02-08:00",
+   "url": "https://www.thebulwark.com/p/trump-is-making-america-smaller-again",
+   "bullets": [
+    "The U.S. population is projected to shrink in 2026 for the first time since the world wars, driven by a birth‑death gap of ~500,000 and net outmigration of 340,000‑890,000, largely due to Trump‑era immigration policies that cut legal immigration by more than half and stripped work authorization from 2.5 million immigrants, according to Brookings/AEI research.",
+    "Job growth has stalled or turned negative seven times since Trump returned to office; the National Economic Council’s Kevin Hassett claims this is simply a consequence of a smaller labor force, but the Brookings/AEI paper shows that the shrinking workforce has already reduced the U.S. labor force by up to 5 million people, below Congressional Budget Office projections.",
+    "The decline in immigration is expected to shave 0.1–0.2 percentage points off GDP growth over the next few years, as fewer immigrants mean less production, lower consumer demand, and reduced productivity gains, while also increasing the share of retirees relative to workers and shrinking tax revenue streams."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211113431.3.dc9820709c484ed1@mg-d1.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "The viral 78% stat we wanted to believe",
+   "date": "2026-12-11T03:34-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/the-viral-78-stat-we-wanted-to-believe",
+   "bullets": [
+    "Australian researchers sampled 1,000 posts from 100 nutrition influencers (Mar 2024‑Mar 2025) and labeled 78.5% as misinformation, but their broad definition (including tone and framing) inflates the figure, with a stricter evidence‑only count dropping to about 40%.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261211113054.3.6c7c74dd68d69289@mg-d1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Facing the New China Shock",
+   "date": "2026-12-11T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/facing-the-new-china-shock",
+   "bullets": [
+    "China now manufactures about a third of global goods, and its massive export surplus has boosted its share of world manufacturing by roughly 7 percentage points in 2025, a figure likely higher in 2026.",
+    "These surpluses are driving deindustrialization in the West, concentrating job losses in regions like North Carolina’s furniture sector and threatening Europe’s auto industry, which fuels right‑wing populism.",
+    "Krugman argues that Trump’s protectionist blunders diverted attention from this deeper “China shock 2.0,” and urges immediate policy action to counter China’s manufacturing dominance."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4743,201 +4942,14 @@
     "The author questions whether Fervo’s ambitious goal of 1 GW by 2030 will revolutionize clean energy or prove to be an overhyped, truth‑bending promotion."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261111025751.3.8343a6cc37da6b38@mg2.substack.com",
-   "newsletter": "Tim, Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Republicans Lost So Badly They’re Now Fighting Over Who to Blame",
-   "date": "2026-11-10T18:57-08:00",
-   "url": "https://www.thebulwark.com/p/republicans-lost-so-badly-theyre",
-   "bullets": [
-    "Tim, Sarah and JVL dissect the post‑election GOP fallout, noting Stephen Miller’s appointment as White House chief of staff and Jim Jordan’s rise to House minority leader while criticizing Axios’s claim the system held against Trump interference.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111001933.3.baea80d7c860dbe9@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "How Trump’s Top Tech Ally Got Caught in a Honey Trap",
-   "date": "2026-11-10T16:19-08:00",
-   "url": "https://www.thebulwark.com/p/trump-was-warned-about-the-spy-in",
-   "bullets": [
-    "Marc Polymeropoulos, a 26‑year CIA veteran, and Michael Weiss detail alleged Chinese honey‑trap that seduced Nvidia CEO Jensen Huang, risking exposure of U.S. AI secrets.",
-    "U.S. intelligence reportedly uncovered the plot, Marco Rubio warned the White House, yet the Trump administration, including Jared Kushner and Steve Witkoff, appears reluctant to act."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110230134.3.4ce54e7d0271c6ef@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "The Dems Won Big. Now What Do They Do?",
-   "date": "2026-11-10T15:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/the-dems-won-big-now-what-do-they",
-   "bullets": [
-    "Democrats swept the 2026 midterms, crushing Trump’s MAGA movement and securing large majorities in both the House and Senate, reshaping the presidential map.",
-    "The new Congress faces pressure to address affordability issues and hold Trump accountable while internal left and center-left factions debate the party’s 21st‑century identity ahead of the 2028 nomination race.",
-    "A note that the usual ‘First Draft’ newsletter will skip Wednesday for Veterans Day and return Thursday."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110210038.3.f5c8e526cebc2474@mg2.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Stephen Miller Is a Problem",
-   "date": "2026-11-10T13:00-08:00",
-   "url": "https://www.thebulwark.com/p/white-house-chief-of-staff-stephen-miller-is-a-problem-republican-senators-react",
-   "bullets": [
-    "Donald Trump named Stephen Miller as White House chief of staff, prompting warnings from GOP senators like Thom Tillis that Miller’s racist, hard‑line agenda will intensify the administration’s combative policies",
-    "Senators Mike Rounds, James Lankford and Bernie Moreno defended Miller, arguing the president need not seek Senate approval and that Miller’s “smart and tough” approach signals a readiness for political war",
-    "The bipartisan Problem Solvers Caucus, once 43 members, now faces collapse after the midterms, with only seven Republicans expected to remain versus nineteen Democrats in the 120th Congress"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110182901.3.ff291e5874bc3847@mg2.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Dark Lesson From the Midterms",
-   "date": "2026-11-10T10:29-08:00",
-   "url": "https://www.thebulwark.com/p/the-dark-lesson-from-the-midterms",
-   "bullets": [
-    "The midterm results showed voters explicitly rejecting promises to lower prices, end wars, and curb corruption, demanding politicians stop making empty claims and focus on real policy outcomes.",
-    "Despite widespread criticism of democracy’s fragility, the author argues that American institutions—courts, press, and electoral processes—continued to function effectively, proving the system’s resilience.",
-    "The piece warns that unchallenged optimism about the past decade’s stability risks normalizing authoritarian tendencies and undermines vigilance against political erosion."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110180233.3.c7fbbae0e786031c@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Jensen Huang’s Affair Isn’t the Only Reason the U.S. Is Losing Ground to China in the Tech War",
-   "date": "2026-11-10T10:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/jensen-huangs-affair-isnt-the-only",
-   "bullets": [
-    "Nvidia CEO Jensen Huang admitted an affair with Chinese businesswoman Alice Huang, whom U.S. intelligence suspects of commercial espionage for China, sparking concerns over insider threats in U.S. tech firms.",
-    "The scandal exposes deeper vulnerabilities in U.S. economic dominance, highlighting how personal misconduct can intersect with national security risks and China's broader strategy to undermine American technological leadership."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110170312.3.c1b46ce044923e82@mg2.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "Why save the media?",
-   "date": "2026-11-10T09:03-08:00",
-   "url": "https://post.substack.com/p/why-save-the-media",
-   "bullets": [
-    "Hamish argues that saving the media means preserving its core function of scaling trust and understanding through stories, which has been eroded by the attention economy over the past decade.",
-    "He cites a 2006 Dominion Post piece on WWII veterans planning a Crete trip, whose personal impact on veterans’ families illustrates how even brief local stories can profoundly matter.",
-    "The author frames journalism as community‑service: by sharing geographically constrained narratives, media enables people to communicate, shape collective identity, and solve problems together."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110142200.3.fe67736ba49494b7@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Wannabe Fascist Has Lost His Fastball",
-   "date": "2026-11-10T06:22-08:00",
-   "url": "https://www.thebulwark.com/p/the-wannabe-fascist-has-lost-his-fastball-trump-stephen-miller-nvidia-jensen-huang",
-   "bullets": [
-    "Defense Secretary Pete Hegseth angrily defends himself at the Pentagon against impeachment, prompting a live‑stream analysis by Lt. Gen. Mark Hertling and Ben Parler on Substack and YouTube at 9:30 a.m. EST.",
-    "Donald Trump, after appointing Stephen Miller as chief of staff, remains in a state of “nostalgic” distraction, issuing election denial posts, hosting bizarre press conferences with UFC CEO Dana White, and appearing on a surprise CSPAN call‑in, signaling a dysfunctional White House and a lack of decisive action.",
-    "Trump’s National Security Council issued a classified memo warning that Nvidia CEO Jensen Huang is linked to Chinese spy Alice Huang, yet Trump invited Huang onto a presidential trip to China in May and continues to host him at the White House despite the intelligence warning, exposing a national‑security scandal involving the president."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110130404.3.79b486ef3780fe76@mg-d1.substack.com",
-   "newsletter": "Pete Buttigieg",
-   "pub": "petebuttigieg",
-   "subject": "Announcing NEXT",
-   "date": "2026-11-10T05:04-08:00",
-   "url": "https://petebuttigieg.substack.com/p/announcing-next",
-   "bullets": [
-    "Pete Buttigieg announces his new book NEXT, set to release on January 26, 2027, arguing for systemic change beyond party politics after the 2026 election shift.",
-    "The book will outline how to build a better America, offering principles rather than policy details, and is available for pre-order at local booksellers and major audiobook platforms."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110120041.3.9a89353fc8da1353@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Run, Chris, Run!",
-   "date": "2026-11-10T04:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/run-chris-run",
-   "bullets": [
-    "Chris Van Hollen is positioned to replace Chuck Schumer as Senate majority leader, citing Schumer’s low approval and history of backing Republicans and Israel’s policies, while Van Hollen’s support for progressive mayor Zohran Mamdani and activism abroad is highlighted as a contrast.",
-    "Neera Tanden, chief of a liberal think tank, urges Democratic activists not to demand special favors from the incoming Democratic-controlled Congress, warning that such requests could backfire.",
-    "Pete Hegseth faces potential impeachment this week, with the article noting the possibility of formal proceedings against the conservative commentator."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110115801.3.b51e2cc27f77297c@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Cyberpunking of America (Fixed)",
-   "date": "2026-11-10T03:58-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-cyberpunking-of-america-fixed",
-   "bullets": [
-    "Tesla is ending production of the Cybertruck, which critics described as a “mechanical cockroach” and a “culture war on wheels” that shifted from eco‑status symbol to MAGA signal over its seven‑year run.",
-    "Krugman links the Cybertruck’s failure and Zuckerberg’s $80 billion Metaverse loss to a broader cyberpunk‑inspired mindset among tech billionaires, who view dystopian futures as manifestos rather than warnings.",
-    "He warns that despite these tech elites’ grandiose visions, public opposition to data centers, AI, and such dystopian projects remains strong and could curb the ‘cyberpunking’ of America."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110115631.3.828d84a30bb0d453@mg2.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Republicans Outspent Democrats by $400 Million. Why Did They Still Lose?",
-   "date": "2026-11-10T03:56-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/republicans-outspent-democrats-by",
-   "bullets": [
-    "Republicans outspent Democrats by over $400 million across the 2026 cycle, with Elon Musk contributing more than $400 million—including $200 million for Texas candidate Ken Paxton, who lost by double digits.]",
-    "Despite the spending advantage, Democrats won due to favorable polls, candidate quality, and the inefficiency of $11 billion in TV ads, which struggle to reach persuadable voters as cord‑cutting rises."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110113812.3.9c06c87cf567d8a6@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Cyberpunking of America",
-   "date": "2026-11-10T03:38-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-cyberpunking-of-america",
-   "bullets": [
-    "Tesla is ending production of the Cybertruck, which the New York Times called a “mechanical cockroach” and a “culture war on wheels” after a seven‑year rise and fall tied to Elon Musk’s shifting public image.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261110113421.3.9a87cb7abb9eda9e@mg-d0.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Measles elimination decision brewing, where is the fall vaccination data, and good news you might have missed",
-   "date": "2026-11-10T03:34-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/measles-elimination-decision-brewing",
-   "bullets": [
-    "A secret panel of eight experts will decide by Nov 16 if the U.S. has lost measles elimination status after a continuous 12‑month spread of the same genotype, likely leading to an endemic label and higher disease burden.",
-    "National ILI rates are at 2.8% (just below the 2.9% sick‑season trigger), with the South and West at 3.3%; flu positivity is 9% and three child deaths have occurred this season, while CDC has not released fall vaccination rates, raising accountability concerns."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 86,
-  "total": 361
+  "shown": 88,
+  "total": 362
  },
  "brief_status": {
-  "tried": "2026-12-10T23:12-08:00",
+  "tried": "2026-12-11T23:09-08:00",
   "ok": true
  }
 }
