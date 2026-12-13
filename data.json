@@ -1,31 +1,17 @@
 {
- "updated": "2026-12-11T23:09-08:00",
+ "updated": "2026-12-12T21:40-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The fallout from Trump’s Iran war dominates politics, with bipartisan moves to end the conflict and criticism of his continued aggression (The Bulwark, Zeteo).",
-   "A surge in anti‑Muslim hate crimes, highlighted by a deadly Milwaukee mosque attack, underscores rising domestic extremism (Zeteo).",
-   "Nvidia’s looming collapse and the broader tech‑bro elite’s influence are sparking fresh calls for corporate accountability (The Bulwark, Zeteo).",
-   "U.S. population decline and restrictive immigration policies are reshaping the labor market and political calculus (The Bulwark).",
-   "AI’s existential risks are entering mainstream debate after a former Google DeepMind scientist warned of a one‑in‑three chance of catastrophic outcomes (Mehdi Unfiltered)."
+   "The fallout from Trump’s influence is reshaping the GOP, with retiring senators denouncing him and internal security offices targeting right‑wing media figures (The Bulwark).",
+   "Israel’s political shift—Netanyahu’s ouster and a new prime minister—opens a window to repair the strained U.S.–Israel partnership amid escalating civilian casualties in Gaza (The Bulwark, Zeteo).",
+   "A wave of extremist violence hits U.S. communities, from a swastika‑clad shooter in a Milwaukee mosque to rising anti‑Muslim threats nationwide (Zeteo).",
+   "AI‑related safety scares surface, from Amazon pulling AI toys that utter horror to a former Google DeepMind scientist warning a one‑in‑three chance of AI causing near‑extinction (The Bulwark, Mehdi Unfiltered).",
+   "Debates over Supreme Court reform intensify as scandals persist and Democrats weigh expansion versus political feasibility (The Message Box, The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261209100159.3.56311e8ba5af7de4@mg2.substack.com",
-   "20261209113116.3.97476b596ef8c602@mg2.substack.com",
-   "20261209121920.3.e79621e004460ba3@mg-d1.substack.com",
-   "20261209130808.3.f485020688a44e6a@mg2.substack.com",
-   "20261209144010.3.be25eb8af6bee073@mg-d0.substack.com",
-   "20261209154530.3.d52577f709e485ec@mg-d1.substack.com",
-   "20261209160148.3.f86dcd7eba6d72ee@mg2.substack.com",
-   "20261209161556.3.860bb2abd946dce0@mg-d0.substack.com",
-   "20261209171601.3.d4e3884efef89b6f@mg-d0.substack.com",
-   "20261209180409.3.f50b879aaa41fe28@mg2.substack.com",
-   "20261209220851.3.9fb9076987b06d58@mg-d0.substack.com",
-   "20261210003041.3.75f18945e4468db5@mg-d1.substack.com",
-   "20261210020702.3.5e224c3a7795a5b8@mg-d0.substack.com",
-   "20261210025153.3.ba04e894dd97f312@mg2.substack.com",
    "20261210113057.3.e56f7856b238e518@mg-d1.substack.com",
    "20261210121005.3.8872c7808585f5e2@mg-d0.substack.com",
    "20261210123411.3.274a15cc2f480580@mg-d1.substack.com",
@@ -55,12 +41,198 @@
    "20261211221618.3.c562e1c94cb65547@mg-d0.substack.com",
    "20261211223042.3.d4e4e62b2e12c166@mg-d1.substack.com",
    "20261212013037.3.e5b89c6ca5428e54@mg2.substack.com",
-   "20261212013042.3.9ce2c7d46928f753@mg2.substack.com"
+   "20261212013042.3.9ce2c7d46928f753@mg2.substack.com",
+   "20261212110137.3.6c41032ecd45a4e1@mg2.substack.com",
+   "20261212113314.3.997df86477253c12@mg-d1.substack.com",
+   "20261212133929.3.82dc339e96ad609c@mg-d0.substack.com",
+   "20261212135808.3.10e540195faf683a@mg-d0.substack.com",
+   "20261212140158.3.7a8a32f64d2da06d@mg-d0.substack.com",
+   "20261212152157.3.091614f845067c95@mg2.substack.com",
+   "20261212174046.3.b87778163c3a5b1c@mg-d1.substack.com",
+   "20261212180116.3.c173d8e68f757c0b@mg2.substack.com",
+   "20261212203029.3.60a9a4f3798a22b3@mg-d0.substack.com",
+   "20261212211647.3.4ef899818e6310fe@mg-d0.substack.com",
+   "20261212220056.3.00d11d30f28b2042@mg-d0.substack.com",
+   "20261213003027.3.1a8836437b387fce@mg-d0.substack.com",
+   "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com"
   ],
-  "updated": "2026-12-11T23:09-08:00",
+  "updated": "2026-12-12T21:40-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Amazon Pulls AI Toys After They Say Horrifying Things to Kids",
+   "date": "2026-12-12T19:00-08:00",
+   "url": "https://www.thebulwark.com/p/rfk-jrs-meeting-calendar-is-an-absolute",
+   "bullets": [
+    "The DHS memo would let the department investigate its own agents’ shootings, raising concerns about impartiality and potential conflicts of interest in oversight of law‑enforcement violence.",
+    "RFK Jr.’s HHS meetings feature fringe scientists and measles‑deniers, suggesting a troubling alignment with anti‑vaccine rhetoric and a departure from mainstream public health policy."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213003027.3.1a8836437b387fce@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Jeanine Pirro Keeps Losing Cases Before They Even Begin (w/ Liz Oyer)",
+   "date": "2026-12-12T16:30-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-doj-is-on-an-extraordinary",
+   "bullets": [
+    "Former DOJ attorney Liz Oyer and Sarah Longwell detail how Trump’s Department of Justice has a record of losing cases before they begin, citing recent defeats like Pete Hegseth’s lawsuit against Mark Kelly for ‘seditious’ remarks that was dismissed by a federal court.",
+    "They explain the growing distrust federal judges have toward government lawyers, noting the Trump administration’s revocation of the American Bar Association’s authority to accredit law schools and a DHS lawyer’s false claim that a judge leaked evidence that DHS had publicly released."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212220056.3.00d11d30f28b2042@mg-d0.substack.com",
+   "newsletter": "This Week in Palestine | Zeteo",
+   "pub": "zeteo",
+   "subject": "11-Day-Old Baby Dies From Cold. Palestinians Cry, ‘Have Some Compassion for Us’ as Storms Batter Gaza",
+   "date": "2026-12-12T14:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/11-day-old-baby-dies-from-cold-palestinians",
+   "bullets": [
+    "Israel’s winter bombardment and strict entry bans have flooded over 103,630 tents, killed an 11‑day‑old baby and more than a dozen Palestinians, while 6 people—including two children—were killed in a strike on Hamas’s military chief on Dec. 6.",
+    "Settler violence escalated as Israeli soldiers tipped off settlers to block the Tubasi family’s return to their West Bank home, and Israel briefly rearrested PFLP leader Khalida Jarrar after her release in a prisoner swap.",
+    "Despite a new Israeli government under Gadi Eisenkot, Israeli strikes on Dec. 11 killed at least 10 Palestinians, including a child and a national basketball player, showing little change in Gaza’s humanitarian crisis."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212211647.3.4ef899818e6310fe@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Live with Paul Krugman",
+   "date": "2026-12-12T13:16-08:00",
+   "url": "https://paulkrugman.substack.com/p/live-with-paul-krugman",
+   "bullets": [
+    "Paul Krugman thanks viewers for tuning into his live video, invites them to join his next session on the app, and promises a transcript when available."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212203029.3.60a9a4f3798a22b3@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Declares His Attraction to an Exceptionally Purple Man",
+   "date": "2026-12-12T12:30-08:00",
+   "url": "https://www.thebulwark.com/p/trump-declares-his-attraction-to",
+   "bullets": [
+    "Sam Stein and Will Somer expose the Trump National Security Council’s “Office of Cognitive Advantage,” a covert unit allegedly targeting Tucker Carlson and other right‑wing figures for political leverage.",
+    "The article details AI‑generated financial allegations against Carlson, claims foreign adversaries use him to advance their agendas, and recounts Somer’s comedic encounter with Seb Gorka during a Trump Hanukkah reception."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212180116.3.c173d8e68f757c0b@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Prem Talks to British MP Jeremy Corbyn About an International Gaza Tribunal",
+   "date": "2026-12-12T10:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/corbyn-prem-gaza-tribunal",
+   "bullets": [
+    "Jeremy Corbyn is pushing an international tribunal to hold European nations accountable for facilitating Israel’s genocide in Gaza through arms sales, citing new UK sanctions and restrictions under the Andy Burnham government.",
+    "Corbyn claims the UK’s policy shift was driven by massive public demonstrations supporting Palestinians, and he warns the British government will be forced to change its stance on Israel."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212174046.3.b87778163c3a5b1c@mg-d1.substack.com",
+   "newsletter": "Jim Swift - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A Stalin Reboot, a Shrinking America, and a Case for Making Movies Here in the US",
+   "date": "2026-12-12T09:40-08:00",
+   "url": "https://www.thebulwark.com/p/a-stalin-reboot-a-shrinking-america",
+   "bullets": [
+    "A Russian miniseries portrays Stalin as hero and Khrushchev as villain, prompting the author to review it for readers; the piece critiques this revisionist narrative.",
+    "Catherine Rampell argues the White House celebrates slowed U.S. population growth as a strategic win, warning that it could deepen economic and political divides.",
+    "Sonny Bunch advocates for revitalizing American film production, citing economic benefits and cultural sovereignty as key reasons to make movies in the U.S."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212152157.3.091614f845067c95@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Give a Gift That Actually Matters 🎁",
+   "date": "2026-12-12T07:21-08:00",
+   "url": "https://zeteo.com/p/give-a-gift-that-actually-matters",
+   "bullets": [
+    "Zeteo is promoting holiday gift subscriptions, offering recipients full, ad‑free access to its independent journalism, exclusive interviews, podcasts, documentaries, and original shows.",
+    "The subscription is positioned as a year‑round gift that supports fearless reporting without billionaire or corporate influence, with easy online purchase and scheduling options."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212140158.3.7a8a32f64d2da06d@mg-d0.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "“I have been everywhere but belonged nowhere”",
+   "date": "2026-12-12T06:01-08:00",
+   "url": "https://post.substack.com/p/i-have-been-everywhere-but-belonged",
+   "bullets": [
+    "Brett Gaffney recounts a Thanksgiving emergency where he experienced atrial fibrillation, received adenosine in the ER, briefly lost sensation, then recovered, describing the vivid five‑second near‑death vision.",
+    "James Factora describes being laid off from a coveted Condé Nast staff writer role in April 2026, reflecting on the precariousness of full‑time media jobs, burnout, and the challenge of finding sustainable writing work without AI‑driven pay.",
+    "Both pieces highlight personal crises—one medical, one professional—and the authors' search for meaning after confronting mortality or career collapse."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212135808.3.10e540195faf683a@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "These Women Want a Divorce From the GOP (w/ Katie Paris)",
+   "date": "2026-12-12T05:58-08:00",
+   "url": "https://www.thebulwark.com/p/these-women-want-a-divorce-from-the",
+   "bullets": [
+    "Suburban voters, especially women, have shifted dramatically blue during Donald Trump’s era, prompting many former Romney supporters to leave the GOP, a trend reinforced in the 2026 midterms.",
+    "Relational organizer Katie Paris joins Sarah Longwell to explain how her ‘Red, Wine, and Blue’ initiative engages suburban women and why she likens the GOP’s trust deficit to relationship therapist Esther Perel’s long‑term repair work.",
+    "The episode previews the challenges the Republican Party faces rebuilding credibility among these former female voters, offering insights into grassroots organizing and cultural dynamics."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212133929.3.82dc339e96ad609c@mg-d0.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Should Democrats Expand the Supreme Court?",
+   "date": "2026-12-12T05:39-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/should-democrats-expand-the-supreme",
+   "bullets": [
+    "Pfeiffer says Democrats must weigh both the substantive merits and political feasibility of court reform, acknowledging the debate is more complex than advocates admit"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212113314.3.997df86477253c12@mg-d1.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "MATCH Kings",
+   "date": "2026-12-12T03:33-08:00",
+   "url": "https://open.substack.com/pub/doomberg/p/match-kings",
+   "bullets": [
+    "The 1776 salute by the American brig Andrew Doria to Dutch Sint Eustatius marked the first international recognition of U.S. sovereignty, later leading to the Fourth Anglo-Dutch War and Dutch decline.",
+    "Dutch Prime Minister Rob Jetten called the U.S. MATCH Act, which would tighten export controls on advanced chipmaking equipment, \"exceptionally unwise and unnecessary,\" warning it could harm European semiconductor suppliers and reignite the US‑China trade war.",
+    "If passed, the MATCH Act could test a theory that U.S. AI labs have achieved recursive self‑improvement and are now using export restrictions to block China’s access to frontier technology."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261212110137.3.6c41032ecd45a4e1@mg2.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "How a New Israeli Government Can Help Repair the U.S.-Israel Relationship",
+   "date": "2026-12-12T03:01-08:00",
+   "url": "https://www.thebulwark.com/p/how-new-israeli-government-can-help-repair-us-israel-relationship-netanyahu-eisenkot",
+   "bullets": [
+    "Israel’s new prime minister Gadi Eisenkot, a career soldier who lost a son in the Gaza war, replaced Benjamin Netanyahu after the October 7 Hamas attack and a collapse of Netanyahu’s coalition from 68 to 53 Knesset seats, offering a chance to repair the U.S.-Israel partnership that had eroded under Netanyahu’s partisan politics and hard‑right policies.",
+    "Eisenkot has pledged to halt Jewish terrorism in the West Bank, work with the Palestinian Authority, curb settlement expansion, pursue a Trump‑style Gaza plan, and seek security deals with Syria, Egypt, Jordan and Abraham Accords partners, while insisting on Israel’s right to self‑defence and opposing a nuclear‑armed Iran.",
+    "The author advises U.S. Democrats and presidential hopefuls to welcome Eisenkot’s modest reforms, push for higher standards and use targeted sanctions to encourage further peace‑seeking actions, noting that U.S. military aid is winding down but Israel must retain defensive capability."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261212013042.3.9ce2c7d46928f753@mg2.substack.com",
    "newsletter": "This Week in Democracy",
@@ -4793,163 +4965,14 @@
     "Pfeiffer argues this leadership shift shows the GOP is denying the election reality and is poised to repeat the same losing approach in the 2028 cycle."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261112023037.3.b86f77351d83be88@mg-d0.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Vivek Ramaswamy Took Such a Beating That He Disappeared (w/ Nick Wright & Anderson Clayton)",
-   "date": "2026-11-11T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/nick-wright-and-anderson-clayton",
-   "bullets": [
-    "Tim Miller argues that many 2024 voters initially backed the Republican “bully” party but turned away after seeing harsh ICE policies and attempts to restrict voting rights",
-    "Nick Wright notes a growing recognition in the manosphere that overt meanness isn’t strength, while also criticizing sports commentators pandering to MAGA and lamenting his own mis‑call on Nikola Jokić",
-    "Tim calls for patience in the lame‑duck period and interviews young NC Democratic chair Anderson Clayton about the party’s surprising recent victories in the state"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112010042.3.2ea69154d3f1dbdb@mg2.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "One Easy Trick for Dems to Maintain Their Blue-Wave Gains",
-   "date": "2026-11-11T17:00-08:00",
-   "url": "https://www.thebulwark.com/p/one-easy-trick-for-democrats-to-maintain-their-blue-wave-gains-investment",
-   "bullets": [
-    "Democratic operatives warn that despite recent midterm gains in traditionally red states like Texas and South Carolina, state parties lack infrastructure and funding, risking missed opportunities in the 2028 election cycle.",
-    "DNC chair Ken Martin’s fifty‑state program now gives $1 million monthly to state parties, but fundraising shortfalls and recent staff layoffs raise doubts about sustaining long‑term investment in red‑state organization.",
-    "Leaders such as Sen. Raphael Warnock and former DNC chair Jaime Harrison urge presidential candidates to commit resources to voter registration, recruitment, and building durable state‑level organizations, proposing a 57‑state pledge to centralize effort."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111222851.3.95a1f7db2c54af3f@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Laura Loomer’s MAGA Pay-for-Play Feud Takes a Very Suspicious Turn | MAGA Wednesdays",
-   "date": "2026-11-11T14:28-08:00",
-   "url": "https://www.thebulwark.com/p/neo-nazi-accidentally-livestreams",
-   "bullets": [
-    "Sam Stein and Will Sommer host a special MAGA Wednesdays episode featuring a neo-Nazi leader who accidentally livestreamed a sex act, Mark Levin's public AOL account meltdown, and a lawsuit alleging foreign money and luxury gifts in Trump’s circle.",
-    "The episode also reports James Fishback receiving a $4 million judgment and Vivek Ramaswamy’s disappearance from Twitter, while MAGA media prepares to name a Citizen Journalist of the Year."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111205932.3.f2ec874a9b8c313a@mg-d1.substack.com",
-   "newsletter": "Here Be Dragons from Barbara F. Walter",
-   "pub": "barbarafwalter",
-   "subject": "I’m Thrilled Stephen Miller Is Chief of Staff",
-   "date": "2026-11-11T12:59-08:00",
-   "url": "https://barbarafwalter.substack.com/p/im-thrilled-stephen-miller-is-chief",
-   "bullets": [
-    "Stephen Miller’s appointment as White House Chief of Staff is seen as a strategic move by Trump to give Democrats a common enemy, forcing them to unite against his hard‑right agenda.",
-    "Miller’s uncompromising stance on mass deportations, anti‑immigrant policies and ending birthright citizenship will polarize Congress, prompting Democrats to rally quickly or risk being blamed for supporting these measures in 2028.",
-    "Political scientists Diana Evans and Berker Kavasoglu suggest that a strong opposition party is less likely to cooperate when ideologically distant, implying Miller will intensify partisan gridlock and force Democrats to sharpen their opposition tactics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111205429.3.c14199a2aaece4e4@mg2.substack.com",
-   "newsletter": "Adrian Carrasquillo",
-   "pub": "thebulwark",
-   "subject": "Stephen Miller Is Still Trump’s Daddy on Immigration",
-   "date": "2026-11-11T12:54-08:00",
-   "url": "https://www.thebulwark.com/p/stephen-miller-is-still-trumps-daddy-on-immigration",
-   "bullets": [
-    "Donald Trump, in a 60 Minutes interview, praised his party’s immigration enforcement but admitted the removal of some lawful workers, hinting a bipartisan deal could be “doable” in the next Congress, yet reversed this stance a day later, denying any amnesty and insisting his policy had not changed.",
-    "Homeland Security Secretary Markwayne Mullin echoed Trump’s claim that Democrats were reaching out for an immigration deal, suggested a DACA‑focused compromise, but mistakenly conflated “citizen” with “legal permanent resident” and insisted no amnesty could result, reflecting confusion within the administration."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111173958.3.685f77c1b833ee24@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Destroy All Monsters",
-   "date": "2026-11-11T09:39-08:00",
-   "url": "https://www.thebulwark.com/p/destroy-all-monsters-ruthless-aggression",
-   "bullets": [
-    "Trump, now backed by Stephen Miller and rallying behind Pete Hegseth, is actively fighting to retain control of the Republican Party and is using the Iran war as a political weapon against JD Vance.",
-    "The newsletter warns Democrats that their sole priority for the next two years should be to destroy Trump’s political standing, as he shows no signs of stepping aside and is willing to let the GOP lose ground to remain the party’s focal point.",
-    "JD Vance’s recent criticism of Trump’s war strategy has been turned against him by Trump, who framed a media question that forces Vance to publicly reaffirm support for the Iran war, limiting Vance’s options."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111160325.3.5585cbeefb7b5b79@mg-d1.substack.com",
-   "newsletter": "We're Not Kidding | Zeteo",
-   "pub": "zeteo",
-   "subject": "‘The Future Is F*ck You Politics’ – Jennifer Welch and Mehdi on the Midterms, Schumer & Jeffries, and… Charlie Kirk",
-   "date": "2026-11-11T08:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/jennifer-welch-midterms-schumer-jeffries-charlie-kirk",
-   "bullets": [
-    "Jennifer Welch and Mehdi analyze the 2026 midterm ‘Blue Wave’, debating whether Senate leaders Chuck Schumer and Hakeem Jeffries should be removed and mocking Ted Cruz as Texas’s sole remaining Republican elected official"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111153123.3.b887518298d078c2@mg-d0.substack.com",
-   "newsletter": "Jonathan Cohn - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "How Dems Can Avoid Another Self-Destructive Health Care Fight",
-   "date": "2026-11-11T07:31-08:00",
-   "url": "https://www.thebulwark.com/p/democrats-medicare-for-all-debate-single-payer-clash",
-   "bullets": [
-    "Senator Bernie Sanders is urging Democrats to use their new majorities, secured on Tuesday, to pass Medicare for All legislation quickly, while senators‑elect like Adam Hamilton of Kansas publicly oppose the plan.",
-    "The piece warns that a repeat of the 2020 intra‑party fight—where Medicare for All became an all‑or‑nothing litmus test—could derail health‑care reform as rising costs and Republican Medicaid cuts threaten coverage for millions.",
-    "It argues Democrats should avoid a self‑destructive split by finding a compromise path that expands coverage without the polarizing, single‑track approach championed by Sanders."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111142554.3.2bcff75c00601c5d@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Chipghazi",
-   "date": "2026-11-11T06:25-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-chipghazi-nvidia-huang-china-scandal-spy-coverup",
-   "bullets": [
-    "The New York Times reported that in May, Marco Rubio told President Trump on Air Force One that Nvidia CEO Jensen Huang was involved with a Chinese spy, a claim Trump allegedly ignored while continuing to consult Huang.",
-    "Politico and the Financial Times revealed that Commerce Department officials, led by Howard Lutnick, ignored dozens of warnings about Nvidia’s advanced chips being diverted to China and failed to place spy‑linked firm Megaspeed on the entity list despite $4.8 billion in chip sales.",
-    "Senate Minority Leader Chuck Schumer condemned Trump for knowing about Huang’s alleged espionage ties for over a year and doing nothing, while bipartisan congressional investigations are now promised to probe the scandal."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111113126.3.de91c852630d09d8@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Live Event with Heather Cox Richardson",
-   "date": "2026-11-11T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/live-event-with-heather-cox-richardson",
-   "bullets": [
-    "A live event with historian Heather Cox Richardson will stream on both Substack platforms, with a Zoom registration link provided.",
-    "Krugman promotes his new ebook, Navigating the Chaos, summarizing the past two years and outlining Democratic priorities for a lasting progressive movement, available on Amazon, Kobo, Bookshop, and Nook."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261111100247.3.a7a7f10ce10b6d0b@mg2.substack.com",
-   "newsletter": "Doomberg",
-   "pub": "doomberg",
-   "subject": "Cat-Scratch Fervo",
-   "date": "2026-11-11T02:02-08:00",
-   "url": "https://open.substack.com/pub/doomberg/p/cat-scratch-fervo",
-   "bullets": [
-    "A University of Florida study shows most tech IPOs now lose money, highlighting a decline in IPO quality as banks push risky deals despite abundant private capital.",
-    "Fervo Energy, a geothermal startup that went public in May 2026 raising over $2 billion, saw its share price plunge 70% below IPO price after a short‑seller report, then jump 25% on Q3 earnings.",
-    "The author questions whether Fervo’s ambitious goal of 1 GW by 2030 will revolutionize clean energy or prove to be an overhyped, truth‑bending promotion."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 88,
-  "total": 362
+  "shown": 91,
+  "total": 364
  },
  "brief_status": {
-  "tried": "2026-12-11T23:09-08:00",
+  "tried": "2026-12-12T21:40-08:00",
   "ok": true
  }
 }
