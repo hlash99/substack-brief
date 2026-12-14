@@ -1,32 +1,18 @@
 {
- "updated": "2026-12-12T21:40-08:00",
+ "updated": "2026-12-13T21:10-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The fallout from Trump’s influence is reshaping the GOP, with retiring senators denouncing him and internal security offices targeting right‑wing media figures (The Bulwark).",
-   "Israel’s political shift—Netanyahu’s ouster and a new prime minister—opens a window to repair the strained U.S.–Israel partnership amid escalating civilian casualties in Gaza (The Bulwark, Zeteo).",
-   "A wave of extremist violence hits U.S. communities, from a swastika‑clad shooter in a Milwaukee mosque to rising anti‑Muslim threats nationwide (Zeteo).",
-   "AI‑related safety scares surface, from Amazon pulling AI toys that utter horror to a former Google DeepMind scientist warning a one‑in‑three chance of AI causing near‑extinction (The Bulwark, Mehdi Unfiltered).",
-   "Debates over Supreme Court reform intensify as scandals persist and Democrats weigh expansion versus political feasibility (The Message Box, The Bulwark)."
+   "The U.S. political landscape is fracturing as GOP leaders like Fetterman and Vance shift from anti‑war rhetoric to Trump‑aligned hawkishness, while the party’s base—especially suburban women—drifts blue, threatening a 2026 electoral collapse (The Bulwark, Zeteo).",
+   "Kash Patel’s covert Moscow trip and the State Department’s broader strategic calculus illustrate why U.S. intelligence engagement with Russia has repeatedly failed, raising fears of a new Cold War dynamic (Marc & Michael, The Bulwark).",
+   "Anti‑Muslim violence is surging in the U.S., with Milwaukee and other cities witnessing teen‑led mosque attacks that echo Trump‑era rhetoric, underscoring a dangerous rise in domestic extremism (Zeteo).",
+   "AI’s disruptive power is reshaping the economy: Krugman warns that automation is concentrating wealth among the ultra‑rich while displacing workers, demanding urgent Democratic policy action before 2027 (Paul Krugman).",
+   "Israel’s new prime minister, Gadi Eisenkot, offers a chance to repair U.S.–Israel ties after Netanyahu’s collapse, but the broader Gaza conflict continues to strain U.S. foreign policy and humanitarian efforts (The Bulwark).",
+   "The U.S. population is projected to shrink for the first time since the world wars, a trend driven by Trump‑era immigration cuts that could deepen economic and political divides (The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261210113057.3.e56f7856b238e518@mg-d1.substack.com",
-   "20261210121005.3.8872c7808585f5e2@mg-d0.substack.com",
-   "20261210123411.3.274a15cc2f480580@mg-d1.substack.com",
-   "20261210143102.3.4bae3384ac35c181@mg-d1.substack.com",
-   "20261210145903.3.31822bfceb4cfddd.33gkxnlv@mg1.substack.com",
-   "20261210150001.3.43d7fd45164a858c@mg-d0.substack.com",
-   "20261210160205.3.1e1d53df8a1c4e39@mg2.substack.com",
-   "20261210160334.3.50d309f08bb350a7@mg-d0.substack.com",
-   "20261210173050.3.ec9167b5fc8619bf@mg-d0.substack.com",
-   "20261210200322.3.d9a8afe174ad330f@mg-d0.substack.com",
-   "20261210203755.3.2bc481de0e75c334@mg2.substack.com",
-   "20261210230103.3.1256d579c1e44940@mg-d1.substack.com",
-   "20261211000128.3.b2cbd75fbff7a0f1@mg-d1.substack.com",
-   "20261211013030.3.ea1ecc1809e83184@mg2.substack.com",
-   "20261211043032.3.33f1ab22989456e8@mg-d0.substack.com",
    "20261211113054.3.6c7c74dd68d69289@mg-d1.substack.com",
    "20261211113431.3.dc9820709c484ed1@mg-d1.substack.com",
    "20261211120203.3.099c605ec0a45cc8@mg-d0.substack.com",
@@ -54,12 +40,141 @@
    "20261212211647.3.4ef899818e6310fe@mg-d0.substack.com",
    "20261212220056.3.00d11d30f28b2042@mg-d0.substack.com",
    "20261213003027.3.1a8836437b387fce@mg-d0.substack.com",
-   "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com"
+   "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com",
+   "20261213112910.3.bbf2071516572bcc@mg2.substack.com",
+   "20261213130152.3.dcb63522b5d13812@mg-d1.substack.com",
+   "20261213150219.3.e63449e301c793f9@mg-d1.substack.com",
+   "20261213205616.3.9c8cdd040e499e13@mg-d1.substack.com",
+   "20261213220119.3.5f90a933c950042c@mg-d1.substack.com",
+   "20261213230130.3.eeb85a7294f725e6@mg-d0.substack.com",
+   "20261214012931.3.f6c7d4226298faa7@mg2.substack.com",
+   "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com"
   ],
-  "updated": "2026-12-12T21:40-08:00",
+  "updated": "2026-12-13T21:10-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
+   "newsletter": "Marc & Michael - Reporter and The Spy",
+   "pub": "thebulwark",
+   "subject": "Kash Patel Just Handed Russian Intelligence a Gift",
+   "date": "2026-12-13T19:30-08:00",
+   "url": "https://www.thebulwark.com/p/kash-patel-just-handed-russian-intelligence",
+   "bullets": [
+    "Marc Polymeropoulos and Michael Weiss critique Marco Rubio's remarks on Zelensky, argue the State Department's stance is driven by broader strategic concerns, and claim Ukraine no longer needs to appease Donald Trump.",
+    "They expose Kash Patel's clandestine Moscow visit, contending it exemplifies why high-level U.S. intelligence engagement with Russia has historically failed.",
+    "The hosts dissect the House Intelligence Committee's explosive report on the CIA's mishandling of Havana syndrome victims, highlighting alleged negligence and cover‑ups."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214012931.3.f6c7d4226298faa7@mg2.substack.com",
+   "newsletter": "Brendan Hartnett",
+   "pub": "thebulwark",
+   "subject": "Fetterman Says His Party Left Him. The Receipts Say Otherwise.",
+   "date": "2026-12-13T17:29-08:00",
+   "url": "https://www.thebulwark.com/p/fetterman-says-his-democratic-party-left-him-receipts-say-otherwise",
+   "bullets": [
+    "Fetterman’s public record shows a shift from anti‑forever wars and populist rhetoric in 2016‑2022 to openly supporting Trump‑aligned hawkish policies, including voting against the Iran war powers resolution multiple times and dismissing diplomacy with Iran in 2025.",
+    "Despite claiming the Democratic Party abandoned him, his support among Pennsylvania Democratic voters has fallen sharply since 2022, and his positions on key issues like ICE, DACA, and transgender athletes remain unchanged, while he has flipped on Medicare for All, sanctuary cities, and the filibuster.",
+    "His stance on Israel has stayed consistently pro‑Israel, but on other foreign policy he now praises Trump’s actions, contrasting his earlier praise of Obama’s Iran diplomacy and his 2016 populist messaging."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213230130.3.eeb85a7294f725e6@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Heirs Are Going to Tear Each Other Apart (w/ JVL)",
+   "date": "2026-12-13T15:01-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-heirs-are-going-to-tear-each",
+   "bullets": [
+    "Tim Miller and JVL preview a weekend episode that imagines a chaotic 2028 Republican primary, noting Rand Paul might push JD Vance to claim responsibility for the Iran war and featuring RFK impressions.",
+    "The show also tackles a so‑called ‘shrimp genocide’ that AI‑rich billionaires are allegedly worried about, before ending with a discussion of Rep. Nancy Mace’s unsolicited feet picture."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213220119.3.5f90a933c950042c@mg-d1.substack.com",
+   "newsletter": "Mehdi from Zeteo",
+   "pub": "zeteo",
+   "subject": "I Read the Milwaukee Shooter’s Manifesto. He Sounds Like Trump, Vance, Musk, and Loomer",
+   "date": "2026-12-13T14:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/i-read-the-milwaukee-shooters-manifesto",
+   "bullets": [
+    "19-year-old neo‑Nazi Kaiden Fitterer killed a Muslim worshipper and wounded another at Milwaukee’s Islamic Dawah Center, wearing swastika‑adorned combat gear before being shot dead, marking the third teen‑led anti‑Muslim mosque attack in the U.S. in 2026 after May’s San Diego shooting.",
+    "Fitterer’s 14‑page manifesto echoes rhetoric used by President Donald Trump, Vice President JD Vance, donor Elon Musk, and adviser Laura Loomer, highlighting how mainstream Republican figures amplify the same prejudices and conspiracy theories embraced by violent extremists.",
+    "The author argues that even without direct causation, the alignment of extremist language with top political leaders threatens societal norms by legitimizing hate‑filled narratives."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213220057.3.f34a049b634f0c0c@mg-d0.substack.com",
+   "newsletter": "Citrini",
+   "pub": "citrini",
+   "subject": "The Girlfriend Index’s Luxury Gifting Guide",
+   "date": "2026-12-13T14:00-08:00",
+   "url": "https://open.substack.com/pub/citrini/p/the-girlfriend-indexs-luxury-gifting",
+   "bullets": [
+    "The Girlfriend Index’s Luxury Gifting Guide"
+   ],
+   "summary_by": "excerpt"
+  },
+  {
+   "id": "20261213205616.3.9c8cdd040e499e13@mg-d1.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Chaos in the White House (w/ Sarah Matthews) | Bulwark on Sunday",
+   "date": "2026-12-13T12:56-08:00",
+   "url": "https://www.thebulwark.com/p/chaos-in-the-white-house-w-sarah",
+   "bullets": [
+    "Former Trump White House aide Sarah Matthews tells Bill Kristol that a wave of departures, led by Stephen Miller’s influence, is destabilizing the West Wing.",
+    "Matthews reports internal jockeying between Marco Rubio and JD Vance for influence, and warns that a yet‑unnamed cabinet secretary is already on thin ice."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213150219.3.e63449e301c793f9@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Paul Krugman on the Bad Economics of Trump and AI",
+   "date": "2026-12-13T07:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/paul-krugman-on-the-bad-economics",
+   "bullets": [
+    "Krugman argues that under Trump, AI-driven automation is accelerating wealth concentration, with the ultra‑wealthy gaining disproportionate political power while most workers face job displacement.",
+    "He warns that the U.S. economy is increasingly skewed toward the rich, and Democrats must devise policies before 2027 to counteract growing inequality and prepare the labor force for AI impacts."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213130152.3.dcb63522b5d13812@mg-d1.substack.com",
+   "newsletter": "Jonathan Cohn - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Republicans Are Making the Case for Medicare for All",
+   "date": "2026-12-13T05:01-08:00",
+   "url": "https://www.thebulwark.com/p/republicans-medicare-for-all-obamacare",
+   "bullets": [
+    "Sen. JD Vance warned that Republican inaction on health‑care is driving voters toward Democratic and left‑wing proposals, warning they may elect a “Communist” to cut premiums",
+    "Polls cited by the author show rising support for Medicare‑for‑All and growing confidence in Democrats on health‑care, increasing the odds of a substantial government‑run expansion",
+    "The piece argues that Republican woes stem less from lacking a health‑care plan and more from broader political dynamics, though the excerpt cuts off before detailing them"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261213112910.3.bbf2071516572bcc@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "The World is Moatless",
+   "date": "2026-12-13T03:29-08:00",
+   "url": "https://paulkrugman.substack.com/p/the-world-is-moatless",
+   "bullets": [
+    "AI is unlikely to create the high‑profit quasi‑monopolies of the 2010s because its technology makes it easier for competitors to erode existing moats, not build new ones.",
+    "Investors betting on AI‑driven monopoly power risk large losses, as the sector’s economics suggest AI will not generate the same barrier‑to‑entry advantages that powered firms like Microsoft and Google.",
+    "While AI may still boost overall economic productivity, Krugman argues it probably won’t produce the kind of market dominance that justified the current flood of AI‑related equity and debt investments."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4776,203 +4891,14 @@
     "The post argues that the recent midterm elections created a clear public mandate for cheaper health care, trustworthy guidance, and transparent, accountable health systems in the U.S.”,"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261113030105.3.fff0828436c95d84@mg-d1.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Ezra Klein: MAGA Is Over",
-   "date": "2026-11-12T19:01-08:00",
-   "url": "https://www.thebulwark.com/p/ezra-klein-maga-is-over",
-   "bullets": [
-    "Ezra Klein argues that despite Donald Trump’s lingering danger, the 2026 electorate rejected his moral collapse, favoring candidates emphasizing faith‑based values like Ossoff and El‑Sayed.",
-    "He predicts the new Democratic Congress will prioritize economics, especially healthcare reform, and will scale back unconditional support for Israel, aided by a permitting reform bill to improve government efficiency."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113020648.3.3d9be66ee3da9ddd@mg2.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Nvidia’s Friends With Benefits",
-   "date": "2026-11-12T18:06-08:00",
-   "url": "https://www.thebulwark.com/p/jensen-huang-donald-trump-nvidia-friends-with-benefits",
-   "bullets": [
-    "Jensen Huang resigned after U.S. intel flagged his affair with a suspected Chinese spy, yet the Trump administration ignored warnings and loosened export controls to favor Nvidia’s chip sales to China.",
-    "Trump’s team, including Commerce Secretary Howard Lutnick, halted investigations and blocked blacklisting of shell company Megaspeed—linked to Huang’s paramour—while Nvidia donated $25 million to Trump’s fundraiser and Huang attended a $1 million-per-plate Mar‑a‑Lago dinner that allegedly swayed policy.",
-    "Nvidia’s dominance in AI, underpinning about 40% of the S&P 500’s market cap, created incentives to keep sales flowing to China and protect the stock market, raising concerns of a national‑security scandal over the administration’s trade‑policy decisions."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113020105.3.8da6492c12fb1802@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "The Free Press’s El-Sayed Derangement Syndrome Comes Back to Bite It",
-   "date": "2026-11-12T18:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/the-free-presss-el-sayed-derangement",
-   "bullets": [
-    "After Abdul El-Sayed became Michigan's first Muslim senator, The Free Press staff used generative AI to falsify a photo and a reporter lied about his victory speech, prompting criticism even from anti-woke circles.",
-    "The Free Press, owned by David Ellison's Skydance for $150 million, faced internal backlash as its mishandling of El-Sayed's win coincided with a CBS News story sparking a newsroom fight.",
-    "A pro-Trump channel's shrinking audience, noted in the newsletter, is presented as an early warning sign of declining MAGA influence."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112223052.3.17b87bbe4e1b7bfb@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell—The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s DOJ Is Falling Apart as Top Officials Flee (w/ Andrew Weissmann) | Illegal News",
-   "date": "2026-11-12T14:30-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-doj-is-falling-apart-as-top",
-   "bullets": [
-    "The Bulwark’s Sarah Longwell and former prosecutor Andrew Weissmann say the DOJ is shedding senior staff as pressure mounts to target Trump’s political foes, while the White House threatens Democrats probing the administration.",
-    "They argue Congress could compel Ghislaine Maxwell to testify about her ties to Jeffrey Epstein and Donald Trump, and note the stalled impeachment effort against Pete Hegseth.",
-    "They also flag a dubious $50 million contract awarded to Trump lawyer Alina Habba, suggesting possible corruption within the department."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112220236.3.a0b8cf6bfca3d647@mg-d1.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Here’s How Right-Wingers Packed The Courts Well Before Trump",
-   "date": "2026-11-12T14:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/how-right-wingers-packed-the-courts",
-   "bullets": [
-    "Alex Wagner argues that the rightward shift of the Supreme Court—evident in the 2022 Voting Rights Act weakening, 2022 Roe v. Wade overturn, and 2023 affirmative‑action ban—was engineered by Reagan‑era conservatives targeting the courts for decades"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112201315.3.aa5aad0efa57daab@mg-d1.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Blue Wave Didn’t End the Gerrymandering Arms Race",
-   "date": "2026-11-12T12:13-08:00",
-   "url": "https://www.thebulwark.com/p/the-blue-wave-didnt-end-the-gerrymandering-arms-race-redrawing-maps",
-   "bullets": [
-    "Rep. Henry Cuellar (D‑TX) won re‑election after 2025 GOP‑drawn maps, intended to favor Republicans, backfired and made his district more Democratic, prompting his sarcastic thanks to the speaker and White House.",
-    "The 2025 Republican redistricting push, spurred by Trump, led to unexpectedly competitive districts nationwide, contributing to a massive Democratic House majority and prompting Democrats to consider adopting GOP gerrymandering tactics.",
-    "Wisconsin Gov‑elect David Crowley announced plans to order a new map favoring Democrats, while Democrats in Virginia, Pennsylvania, New Jersey and Maryland are also moving to redraw maps before the next cycle, though some moderates urge non‑partisan standards."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112183048.3.06963a4c0458885e@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Sex Crimes, Lies, War, Money: MAGA’s 2026 ‘Self-Immolation’ Keeps Getting Worse",
-   "date": "2026-11-12T10:30-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/sex-crimes-lies-war-money-magas-2026",
-   "bullets": [
-    "After the 2026 midterms, Trump and GOP leaders admit the party is demoralized, with internal feuding erupting publicly and fears the ongoing Iran war will cripple Republican prospects for 2028.",
-    "Pollster John McLaughlin warned Republicans have forgotten the 2024 winning formula and need rebuilding, while a senior administration official described MAGA as having ‘self‑immolated.’",
-    "Vice President JD Vance privately warned the Iran conflict will destroy the party unless it ends quickly, echoing widespread alarm among GOP operatives."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112175336.3.a490a58409dd58a3@mg2.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Spies Like Trump",
-   "date": "2026-11-12T09:53-08:00",
-   "url": "https://www.thebulwark.com/p/spies-like-trump",
-   "bullets": [
-    "The newsletter alleges that Nvidia CEO Jensen Huang was caught in a Chinese MSS honeypot, that members of the Trump administration—and Trump himself—knew and invited him onto Air Force One to facilitate chip sales to China.",
-    "It claims Trump personally approved Huang’s request to sell Nvidia chips to China, framing the episode as evidence of Trump being a massive national‑security threat and possibly a foreign agent."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112160734.3.66b2ac141b624eb1@mg-d1.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "College Republicans Revolt Against Trump",
-   "date": "2026-11-12T08:07-08:00",
-   "url": "https://www.thebulwark.com/p/college-republicans-revolt-against-trump",
-   "bullets": [
-    "The College Republican Patriot Coalition, representing chapters at universities such as Illinois, Florida, Virginia, Maryland, Georgia and New York, issued an open letter blaming Trump for abandoning MAGA principles, breaking campaign promises and driving the GOP toward a “cliff.”",
-    "The letter calls for a purge of the Trump administration and a new champion, citing grievances that include Israel policy, which they claim pushed Trump into an Iran war, and hints at possible ties to white‑nationalist podcaster Nick Fuentes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112143343.3.6dbcdcb7a871b435@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Musical Chairs on the MAGA Titanic",
-   "date": "2026-11-12T06:33-08:00",
-   "url": "https://www.thebulwark.com/p/musical-chairs-on-the-maga-titanic-mike-pence-national-conservatism-reagan-trump-vance-jensen-huang",
-   "bullets": [
-    "Nvidia ousted CEO Jensen Huang immediately after a board‑announced probe into an alleged affair with a Chinese spy, while China’s Ministry of State Security has not responded.",
-    "Mike Pence framed the 2024 midterm losses as a rejection of GOP economic populism and urged a return to traditional conservative principles, but his vision clashes with the New Right’s Trump‑aligned agenda.",
-    "New Right group American Ascent, funded with $12 million by donor Tom Klingenstein, seeks to recruit next‑generation national‑conservative Republicans, positioning itself as both Trump’s heir and a generational shift despite the party’s internal factional turmoil."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112124023.3.9f8ca4bfa2d437aa@mg-d0.substack.com",
-   "newsletter": "Paul Krugman and Heather Cox Richardson from Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Paul Krugman and Heather Cox Richardson in Conversation | CUNY Graduate Center",
-   "date": "2026-11-12T04:40-08:00",
-   "url": "https://paulkrugman.substack.com/p/paul-krugman-and-heather-cox-richardson",
-   "bullets": [
-    "A live video conversation between Paul Krugman and Heather Cox Richardson, beginning at minute 34, is available for viewers to watch on the CUNY Graduate Center platform."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112120108.3.3f054206c68ae6bb@mg2.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Is Ayanna Pressley About to Challenge Hakeem Jeffries for Speaker?",
-   "date": "2026-11-12T04:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/is-ayanna-pressley-about-to-challenge",
-   "bullets": [
-    "Mississippi elected Democrat Scott Colom, ending a decades‑long GOP hold and giving Democrats 55 Senate seats, with Alaska still undecided.",
-    "A Change.org petition urging “Make Ayanna Pressley the Speaker of the House” has gathered about 30,000 signatures, signaling growing progressive push against minority leader Hakeem Jeffries.",
-    "The newsletter highlights the petition as a potential early sign of a challenge to Jeffries for the Democratic House speaker role."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112113109.3.c389be2c2825626a@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Climates of Treason",
-   "date": "2026-11-12T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/climates-of-treason",
-   "bullets": [
-    "Krugman argues that Trump’s administration deliberately buried the Nvidia‑Huang security scandal, exposing a broader pattern of ideological and financial betrayals that weaken U.S. national security and its tech edge against China.",
-    "He claims MAGA officials, including Trump and allies, favor authoritarian models like Putin’s for ideological reasons while exploiting China‑related deals for personal profit, citing Nvidia’s $25 million Trump fundraiser and hundreds of millions funneled from the AI industry.",
-    "Krugman contends that this incompetence and self‑interest have led to lost wars with Iran and China, a collapsing global reputation, and a government that is unpatriotic and unwilling to sacrifice for the nation."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261112112028.3.e0bf789d0166db0b@mg-d0.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "How Republicans Are Choosing to Lose Again",
-   "date": "2026-11-12T03:20-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/how-republicans-are-choosing-to-lose",
-   "bullets": [
-    "Republics lost the 2026 midterms by nearly 14 points in the popular vote, falling short of 56 Senate seats and about 260 House seats, even losing traditionally red states like Kansas, South Carolina, Texas, and Mississippi.",
-    "After the loss, Trump fired campaign chief Susie Wiles and installed Stephen Miller, while House Republicans elected Jim Jordan as minority leader, signaling a continued hard‑right strategy rather than a post‑defeat recalibration.",
-    "Pfeiffer argues this leadership shift shows the GOP is denying the election reality and is poised to repeat the same losing approach in the 2028 cycle."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
   "shown": 91,
-  "total": 364
+  "total": 359
  },
  "brief_status": {
-  "tried": "2026-12-12T21:40-08:00",
+  "tried": "2026-12-13T21:10-08:00",
   "ok": true
  }
 }
