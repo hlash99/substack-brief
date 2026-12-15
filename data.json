@@ -1,35 +1,17 @@
 {
- "updated": "2026-12-13T21:10-08:00",
+ "updated": "2026-12-15T03:33-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The U.S. political landscape is fracturing as GOP leaders like Fetterman and Vance shift from anti‑war rhetoric to Trump‑aligned hawkishness, while the party’s base—especially suburban women—drifts blue, threatening a 2026 electoral collapse (The Bulwark, Zeteo).",
-   "Kash Patel’s covert Moscow trip and the State Department’s broader strategic calculus illustrate why U.S. intelligence engagement with Russia has repeatedly failed, raising fears of a new Cold War dynamic (Marc & Michael, The Bulwark).",
-   "Anti‑Muslim violence is surging in the U.S., with Milwaukee and other cities witnessing teen‑led mosque attacks that echo Trump‑era rhetoric, underscoring a dangerous rise in domestic extremism (Zeteo).",
-   "AI’s disruptive power is reshaping the economy: Krugman warns that automation is concentrating wealth among the ultra‑rich while displacing workers, demanding urgent Democratic policy action before 2027 (Paul Krugman).",
-   "Israel’s new prime minister, Gadi Eisenkot, offers a chance to repair U.S.–Israel ties after Netanyahu’s collapse, but the broader Gaza conflict continues to strain U.S. foreign policy and humanitarian efforts (The Bulwark).",
-   "The U.S. population is projected to shrink for the first time since the world wars, a trend driven by Trump‑era immigration cuts that could deepen economic and political divides (The Bulwark)."
+   "The GOP is unraveling as internal power struggles, scandals like the Nvidia subpoena, and extremist violence expose deep fractures, with Trump‑aligned figures facing legal and security scrutiny (The Bulwark, Zeteo).",
+   "Democrats are positioning themselves for 2028, eyeing a clear left candidate after AOC’s Senate run and pushing reforms such as filibuster changes and Medicare‑for‑All to capitalize on voter disillusionment (Zeteo, The Bulwark).",
+   "Trump’s rhetoric and policies are fueling a crisis for veterans and veterans’ healthcare, while his administration’s AI‑driven wealth concentration threatens broader economic inequality (Paul Krugman).",
+   "Internationally, the Gaza conflict’s genocide debate and calls for an international tribunal highlight growing pressure on Western governments to address war crimes (Zeteo).",
+   "Cultural flashpoints—from TPUSA’s “thot” controversy to extremist manifestos echoing Trump’s language—underscore a volatile political climate that blends media sensationalism with real‑world violence (The Bulwark, Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261211113054.3.6c7c74dd68d69289@mg-d1.substack.com",
-   "20261211113431.3.dc9820709c484ed1@mg-d1.substack.com",
-   "20261211120203.3.099c605ec0a45cc8@mg-d0.substack.com",
-   "20261211120656.3.d68d52843da49d96@mg2.substack.com",
-   "20261211143907.3.f4f980d12fbf1a5e@mg2.substack.com",
-   "20261211151655.3.8f9ccddfa9749839@mg2.substack.com",
-   "20261211154337.3.dcdb72e5ec3d413f@mg-d0.substack.com",
-   "20261211160205.3.eb7bef458caebf95@mg-d1.substack.com",
-   "20261211162737.3.e7cc5539da5cb565@mg-d0.substack.com",
-   "20261211173114.3.97b09b119d2943f8@mg2.substack.com",
-   "20261211204855.3.e66c5bc65ae04973@mg-d1.substack.com",
-   "20261211221618.3.c562e1c94cb65547@mg-d0.substack.com",
-   "20261211223042.3.d4e4e62b2e12c166@mg-d1.substack.com",
-   "20261212013037.3.e5b89c6ca5428e54@mg2.substack.com",
-   "20261212013042.3.9ce2c7d46928f753@mg2.substack.com",
-   "20261212110137.3.6c41032ecd45a4e1@mg2.substack.com",
-   "20261212113314.3.997df86477253c12@mg-d1.substack.com",
    "20261212133929.3.82dc339e96ad609c@mg-d0.substack.com",
    "20261212135808.3.10e540195faf683a@mg-d0.substack.com",
    "20261212140158.3.7a8a32f64d2da06d@mg-d0.substack.com",
@@ -48,12 +30,186 @@
    "20261213220119.3.5f90a933c950042c@mg-d1.substack.com",
    "20261213230130.3.eeb85a7294f725e6@mg-d0.substack.com",
    "20261214012931.3.f6c7d4226298faa7@mg2.substack.com",
-   "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com"
+   "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
+   "20261214113057.3.b657064f57254355@mg2.substack.com",
+   "20261214122045.3.c6dbf854a22cc88f@mg-d0.substack.com",
+   "20261214142428.3.7fe01ea2c5fdc313@mg2.substack.com",
+   "20261214160207.3.ad67ae68f38c7fad@mg-d1.substack.com",
+   "20261214173138.3.fcf766f5ac7ebed4@mg-d0.substack.com",
+   "20261214185425.3.211735de0d3731a1@mg-d1.substack.com",
+   "20261214190155.3.e13192dab1e44617@mg-d0.substack.com",
+   "20261214211126.3.c6ee792b21444e49@mg-d1.substack.com",
+   "20261215010133.3.59748da2dc34c690@mg-d0.substack.com",
+   "20261215013620.3.fa0605bf5a6b4483@mg-d1.substack.com",
+   "20261215033034.3.c525808ee2be3bfe@mg-d0.substack.com",
+   "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com"
   ],
-  "updated": "2026-12-13T21:10-08:00",
+  "updated": "2026-12-15T03:33-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Trump’s Dron(ing) Warfare",
+   "date": "2026-12-15T03:29-08:00",
+   "url": "https://paulkrugman.substack.com/p/trumps-droning-warfare",
+   "bullets": [
+    "Krugman describes Trump’s recent speech as a repetitive, false celebration of the economy that failed to engage voters, noting the audience’s boredom and lack of persuasion",
+    "He argues the speech’s purpose was likely to showcase Trump’s power by forcing listeners to endure an eight‑hour monologue rather than to convince anyone",
+    "Krugman concludes the tactic is ineffective, as the same rhetoric fell flat with voters just a month earlier"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215033034.3.c525808ee2be3bfe@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Andrew Weissmann Uncovers a Stunning New Twist in the Nvidia Scandal",
+   "date": "2026-12-14T19:30-08:00",
+   "url": "https://www.thebulwark.com/p/andrew-weissmann-uncovers-a-stunning",
+   "bullets": [
+    "Andrew Weissmann uncovered an undisclosed grand jury subpoena in Nvidia’s latest financial report, prompting fresh scrutiny of the Trump administration’s handling of the scandal.",
+    "A federal judge sharply rejected Trump’s proposed golf course development, while the DOJ allegedly redirected hundreds of millions of dollars into Trump‑related vanity projects and the administration targeted the American Bar Association."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215013620.3.fa0605bf5a6b4483@mg-d1.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "‘Thots’ and Prayers at Turning Point USA",
+   "date": "2026-12-14T17:36-08:00",
+   "url": "https://www.thebulwark.com/p/too-hot-for-tpusa-thots-prayers-americafest-phoenix",
+   "bullets": [
+    "TPUSA’s AmericaFest in Phoenix is marred by backlash over women like Emily Wilson and Nala Ray, whose past social media antics and alleged sex acts have sparked accusations of the group tolerating “thots” and foreign money.",
+    "TPUSA spokesperson Andrew Kolvet calls the criticism a bad‑faith attack, vows to vet future influencers more strictly, and notes Wilson will not speak at the conference despite her “special guest” title."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215010133.3.59748da2dc34c690@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "No AOC, No Bernie. Where Does the Left Go In 2028?",
+   "date": "2026-12-14T17:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/no-aoc-no-bernie-where-does-the-left",
+   "bullets": [
+    "AOC announced she will run for the New York Senate seat vacated by Chuck Schumer in 2028, not the presidency, leaving the left without a clear presidential figure after Bernie Sanders’ era.",
+    "The author notes the GOP suffered its worst midterm loss in 50 years and faces ongoing corruption scandals, suggesting the Democratic nominee could win the 2028 election easily.",
+    "Despite lacking a presidential tentpole, the left is now stronger than before Sanders, presenting a test of its ability to coordinate without a flagship campaign."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214211126.3.c6ee792b21444e49@mg-d1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Inexplicable Security Clearance of a Top Trump Official at State",
+   "date": "2026-12-14T13:11-08:00",
+   "url": "https://www.thebulwark.com/p/the-inexplicable-security-clearance",
+   "bullets": [
+    "Darren Beattie, a former Trump‑era speechwriter and far‑right troll who praised Putin and spread conspiracy theories, left his State Department senior adviser role on Nov. 20 after a low‑key exit that was only reported days later.",
+    "Investigative reporting reveals Beattie’s 2021 marriage linked him to a family with business ties to relatives of senior Russian intelligence officers, yet the Trump administration still cleared him for top‑secret access.",
+    "During his second Trump stint, Beattie helped dismantle the Global Engagement Center and other U.S. programs aimed at countering foreign disinformation, actions now scrutinized as undermining national security."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214190155.3.e13192dab1e44617@mg-d0.substack.com",
+   "newsletter": "Catherine Cortez Masto",
+   "pub": "cortezmasto",
+   "subject": "We need to lower costs for Americans. One way to do that - reform the filibuster.",
+   "date": "2026-12-14T11:01-08:00",
+   "url": "https://cortezmasto.substack.com/p/we-need-to-lower-costs-for-americans",
+   "bullets": [
+    "Senator Cortez Masto proposes a Tax Cut for Workers Act and expands the Child Tax Credit, while also targeting Trump-era tariffs, Iran war costs, and Big Oil profiteering to lower American expenses.",
+    "She argues the modern filibuster—requiring only an email to block bills—undermines debate, and advocates a “talking filibuster” where opposing senators must speak on the floor before a bill can pass.",
+    "Cortez Masto highlights bipartisan successes, such as a veteran‑scam crackdown with Sen. Ted Budd and the Not Invisible Act with Sen. Lisa Murkowski, to show that filibuster reform can still foster cooperation while advancing affordability legislation."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214185425.3.211735de0d3731a1@mg-d1.substack.com",
+   "newsletter": "James Horton, PhD. from Moonshots",
+   "pub": "jimhorton",
+   "subject": "A Hideous Joy",
+   "date": "2026-12-14T10:54-08:00",
+   "url": "https://jimhorton.substack.com/p/a-hideous-joy",
+   "bullets": [
+    "James Horton coined the term *zelodeima*—a blend of Greek *zelos* (zeal) and *deimos* (dread)—to describe the uneasy, unsettling feeling one experiences when witnessing another’s enthusiastic joy, citing examples like secondhand embarrassment, over‑positive praise, and uncomfortable church enthusiasm.",
+    "He explains *zelodeima* through emotion science, referencing Paul Ekman’s Facial Action Coding System (FACS) and the Action Unit AU1 (inner brow raiser) as a marker of genuine sadness that also appears in compassion, awe, and gratitude, noting that devotion is rarely studied outside religious contexts.",
+    "Horton reflects on how intense emotions, such as youthful excitement captured in photos of teenagers at concerts, tend to fade with age, echoing Darwin’s observation that awe diminishes over time and that youthful euphoria often precedes reckless behavior."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214173138.3.fcf766f5ac7ebed4@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Arrest ICE",
+   "date": "2026-12-14T09:31-08:00",
+   "url": "https://www.thebulwark.com/p/tired-abolish-ice-wired-arrest-ice",
+   "bullets": [
+    "New Jersey Rep. Herb Conaway posted a video showing ICE agents assaulting a U.S. citizen in a white SUV, pepper‑spraying him and his son, then handcuffing and detaining him.",
+    "The incident involved multiple masked ICE agents who slammed the vehicle’s window, used pepper spray on the driver and son, and physically overpowered the driver before transporting him to a detention facility."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214160207.3.ad67ae68f38c7fad@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Debunked! Mehdi on How to Debate and Defeat the Gaza Genocide Deniers",
+   "date": "2026-12-14T08:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/debunked-mehdi-on-how-to-debate-and",
+   "bullets": [
+    "Mehdi deconstructs five common genocide‑denial arguments used by Israel apologists, labeling them as gaslighting and presenting evidence that the Gaza conflict meets genocide criteria after three years of violence.",
+    "He argues that the political and media establishments continue to silence the term “genocide,” despite documented mass killings, displacement, and systematic targeting of civilians in Gaza."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214142428.3.7fe01ea2c5fdc313@mg2.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A User’s Guide to Disappointment With the Dem Congress",
+   "date": "2026-12-14T06:24-08:00",
+   "url": "https://www.thebulwark.com/p/a-users-guide-to-disappointment-democrats-congress-schumer-jeffries-hundred-days-plans-buckets-oversight-investigations-trump",
+   "bullets": [
+    "Senate Majority Leader Chuck Schumer outlines a three‑bucket strategy for the 120th Congress, targeting simple bills in the first 100 days (e.g., congressional stock‑trading ban, tariff rollbacks, federal minimum wage hike) and more complex bipartisan measures on AI guardrails and child Medicaid expansion in the next six months, with a final bucket aimed at preparing for a 2029 Democratic presidency.",
+    "House Democrats, led by Rep. Hakeem Jeffries, will focus on oversight and accountability, hiring new staff and dividing committee jurisdictions to investigate the Trump administration, while Rep. Melanie Stansbury emphasizes strengthening constitutional checks and balances amid a perceived historic crisis.",
+    "William Kristol warns that Democrats’ true priority should be dismantling Trumpism—discrediting Trump, preventing a 2028 successor, and ensuring nativist, authoritarian ideologies cannot resurge—arguing that political victories must translate into lasting democratic resilience."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214122045.3.c6dbf854a22cc88f@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Prem Responds to the GOP Rep. ‘Drop Dead’ Attack and that Viral Video",
+   "date": "2026-12-14T04:20-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/prem-responds-to-the-gop-rep-drop",
+   "bullets": [
+    "AOC announced she will run for Senate in 2028, not the presidency, but said she will still influence the 2028 Democratic presidential race ahead of the Philadelphia convention"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261214113057.3.b657064f57254355@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Trump’s Betrayal of U.S. Veterans",
+   "date": "2026-12-14T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/trumps-betrayal-of-us-veterans",
+   "bullets": [
+    "Trump called fallen U.S. service members “losers” and “suckers,” and his administration’s neglect has coincided with a VA healthcare crisis where veterans die waiting for urgent care, per ProPublica’s “institution in trauma” report.",
+    "The VA, once praised in a 2016 independent commission for clinical quality, suffered a disastrous $10 billion no‑bid Cerner contract in 2017 that stalled rollout, ballooned to $27 billion under Oracle, and contributed to staffing cuts that trimmed up to 30,000 jobs, worsening access and suicide rates among service members.",
+    "Krugman argues the VA’s failures illustrate MAGA’s broader agenda of right‑wing ideology, cronyism, and Musk‑inspired budget cuts, showing that unregulated market solutions cannot replace effective government‑run veteran healthcare."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
    "newsletter": "Marc & Michael - Reporter and The Spy",
@@ -4689,216 +4845,14 @@
     "The author argues Congress can curb this by a three‑pronged strategy to limit presidential pardon power without a constitutional amendment."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261114113046.3.f45fa533a6e49309@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "bubbel trubbel",
-   "date": "2026-11-14T03:30-08:00",
-   "url": "https://paulkrugman.substack.com/p/bubbel-trubbel",
-   "bullets": [
-    "Bernstein and Furman argue AI spending shows bubble traits: $1 trillion cap‑ex since 2024, $6 trillion planned through 2030, with revenues under $300 billion and rising leverage.",
-    "Krugman notes the AI boom mirrors past tech bubbles—massive corporate investment, limited consumer hype, and uncertain returns—while acknowledging AI’s potential productivity gains."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114110428.3.2e385654b049f9c8@mg-d0.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Why Did They Flip? Trump Voters Explain Themselves (w/ Adam Jentleson)",
-   "date": "2026-11-14T03:04-08:00",
-   "url": "https://www.thebulwark.com/p/focus-groups-find-a-remarkable-shift",
-   "bullets": [
-    "Former Trump voters in Mississippi and Texas say they backed Democrats like Scott Colom and Gina Hinojosa because they felt those candidates would actually deliver services to their communities.",
-    "Adam Jentleson argues Democrats won in traditionally red states by focusing on local issues and suggests they must keep delivering results while navigating voter unease about Trump‑related corruption and further impeachment.",
-    "The episode also notes voters are conflicted: they view the Trump administration as corrupt yet fear another impeachment, prompting a discussion on how Democrats can reconcile that tension."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114023042.3.4420dad74c690107@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "MAGA Is Starting to Collapse, and Trump Can’t Stop It",
-   "date": "2026-11-13T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/young-republicans-are-openly-revolting",
-   "bullets": [
-    "Andrew Egger and Will Sommer report that younger Republicans are increasingly rejecting Trump, signaling a generational shift away from MAGA.",
-    "They note far-right influencer Nick Fuentes is gaining traction among this cohort, while JD Vance's political alignment remains uncertain.",
-    "The authors argue that the escalating conflict between MAGA radicals and traditional GOP leaders could lead to the movement's collapse before a new leadership emerges."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114020227.3.9b92da97a1898312@mg2.substack.com",
-   "newsletter": "This Week in Democracy",
-   "pub": "zeteo",
-   "subject": "This Week in Democracy – Week 95: Trump White House Threatens to Charge Dems If They Investigate Admin",
-   "date": "2026-11-13T18:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-95-trump",
-   "bullets": [
-    "Trump used Truth Social on Nov 7 to order the Justice Department to investigate Democrats calling for probes of his administration, calling them “extortionists” and demanding their imprisonment; Attorney General Todd Blanche echoed the threat on Nov 8, saying he might lock up Democrats depending on alleged crimes.",
-    "The administration announced a rule on Nov 10 that would cut SNAP benefits for over 6 million people and strip nearly 2 million children of free school meals by tightening income eligibility, while a Dec‑mid‑December housing rule would deny federal aid to families with any undocumented member, endangering about 80,000 people, half children, with homelessness.",
-    "The White House’s top lawyer sent a threatening letter to incoming House Oversight chair Robert Garcia on Nov 11, accusing Democrats of intent to transgress constitutional limits, and the Supreme Court agreed on Nov 13 to hear a case on Trump’s executive order banning asylum, which lower courts blocked as violating the Immigration and Nationality Act."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114010043.3.88803a0b799c4196@mg-d0.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Blexas and Bliss(issippi), w/ Beto O’Rourke and Wright Thompson",
-   "date": "2026-11-13T17:00-08:00",
-   "url": "https://www.thebulwark.com/p/blexas-and-blississippi-w-beto-orourke",
-   "bullets": [
-    "Texans overcame voter suppression and election interference in 2026, delivering a result that the author says better reflects the state’s will, prompting calls for Democrats to cast Trump as a modern‑day Herbert Hoover.",
-    "Mississippi voters, frustrated with elite wealth and a “gold‑covered” White House, elected Scott Colom, a victory the author frames as a moral‑justice turning point even for non‑supporters.",
-    "The episode features Beto O’Rourke and writer‑journalist Wright Thompson discussing these outcomes on Tim Miller’s ‘soft boy’ weekend podcast."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113224533.3.5eeb3ef2a6575808@mg-d1.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "So Much Winning",
-   "date": "2026-11-13T14:45-08:00",
-   "url": "https://www.thebulwark.com/p/so-much-winning",
-   "bullets": [
-    "The hosts celebrate Scott Colom’s surprising win, arguing it signals a broader shift for Republicans in traditionally Democratic districts.",
-    "They claim recent polling errors either harmed Democrats by underestimating Republican momentum or inadvertently boosted them by prompting a backlash, and they criticize Florida’s new anti‑DEI law for targeting educators rather than corporate executives.",
-    "A debate is highlighted between Senate Majority Leader Chuck Schumer and fellow Democrat Chris Van Hollen over the party’s strategy, while JD Vance is accused of mishandling the Iran issue, and JVL teases a major upcoming announcement."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113201749.3.be5cc2ef402bb717@mg-d0.substack.com",
-   "newsletter": "Sonny Bunch - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "One of the Best-Looking Movies You’ll EVER See",
-   "date": "2026-11-13T12:17-08:00",
-   "url": "https://www.thebulwark.com/p/one-of-the-best-looking-movies-you-will-ever-see",
-   "bullets": [
-    "The stop‑motion film Wildwood impresses with its intricate blend of CGI and handcrafted puppetry, especially a massive final battle featuring thousands of crows, but its plot is derivative, echoing Narnia and The Hobbit.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113180233.3.c53ee65cae07a54c@mg2.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "The internet should be a paradise of niche interests",
-   "date": "2026-11-13T10:02-08:00",
-   "url": "https://post.substack.com/p/the-internet-should-be-a-paradise",
-   "bullets": [
-    "Mills Baker argues that the early web (1997‑2009) was a pluralistic, niche‑centric space where creators like him and his wife met through Tumblr, a contrast to today’s homogenized, ad‑driven platforms that favor mass appeal over specific communities.",
-    "He believes Substack’s model—requiring only thousands of fans rather than millions—can recreate a diverse internet biosphere, enabling small communities to set their own rules (Reply Rules), communicate privately (Chat), and customize aesthetics, thereby fostering pluralism and creative independence."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113173131.3.9580560d1ae985a2@mg2.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Threeway with the Huangs",
-   "date": "2026-11-13T09:31-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-threeway-with-the-huangs",
-   "bullets": [
-    "Trump and Nvidia executives, including CEO Jensen Huang, pushed to relax U.S. export controls so Nvidia could sell $7 billion+ of Blackwell‑class and H200 GPUs to Chinese firms, often via front companies, while Trump’s Commerce Department ignored due‑diligence requirements.",
-    "Chinese state‑run AI labs used roughly $500 million of these controlled chips, as shown by Will DePue’s surveillance, indicating a covert state‑led procurement facilitated by Alice Huang’s liaison with Nvidia and the Chinese MSS.",
-    "The Trump administration, led by Commerce Secretary Howard Lutnick, repeatedly lobbied to lift restrictions and shielded Nvidia from investigations, allowing the company to profit from sales to China despite national‑security risks."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113161404.3.0d46c472b54b50b2@mg2.substack.com",
-   "newsletter": "Adrian Carrasquillo",
-   "pub": "thebulwark",
-   "subject": "Border Dems to Fellow Democrats: Don’t F This Up",
-   "date": "2026-11-13T08:14-08:00",
-   "url": "https://www.thebulwark.com/p/border-dems-to-fellow-democrats-dont-f-this-up-immigration-reform",
-   "bullets": [
-    "Democrats in border districts, highlighted by a press conference with cowboy hats, urged Washington to act swiftly on immigration reform after winning all ten Southwest congressional seats in the 2026 midterms, citing a 42.5‑point swing in Texas’s 15th district by Bobby Pulido.",
-    "Sen. Ruben Gallego and Rep. Joaquin Castro, joined by Latino leaders like Mario Guerrero, called for a “blue wall” of secure borders and accountability for ICE, while Rep. Henry Cuellar announced plans to chair the Homeland Security Appropriations Subcommittee and push guardrails for ICE and detention centers for FY 2027."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113160452.3.a8b3f27fe32b2e71@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "There Was No ‘Liberation’ of Afghanistan",
-   "date": "2026-11-13T08:04-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/there-was-no-liberation-of-afghanistan",
-   "bullets": [
-    "On Nov. 13, 2001 Kabul’s residents briefly celebrated the Taliban’s ouster, but within days U.S. bounty leaflets spurred widespread suspicion and violence against Pashto speakers and bearded men.",
-    "A 2006 Seton Hall study of Pentagon records showed most Guantánamo detainees were captured by Pakistani forces or Northern Alliance bounty hunters, not U.S. troops, and Dostum’s forces killed thousands of surrendered Taliban in sealed containers en route to Sheberghan.",
-    "The U.S. and NATO handed post‑Taliban Afghanistan back to warlords, spending over $100 billion over two decades on a hollow ‘democratic’ state that fostered a renewed Taliban insurgency and now risks repeating the cycle of conquest."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113142222.3.79406f21bbf0c9f6@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Chips Fall on Trump",
-   "date": "2026-11-13T06:22-08:00",
-   "url": "https://www.thebulwark.com/p/the-chips-fall-on-trump-nvidia-scandal-huang-lutnick-bessent-china",
-   "bullets": [
-    "U.S. intelligence says Alice Huang of Singapore’s Megaspeed, linked to Nvidia CEO Jensen Huang, is likely a Chinese intelligence asset, and the Trump administration has ignored warnings while maintaining close ties.",
-    "Nvidia’s board forced Jensen Huang’s resignation after reports of illegal chip rerouting to China, but the Justice Department and Commerce Department have stalled investigations and refused to add Megaspeed to the trade restriction list.",
-    "Senators Ron Wyden and Rep. Richard Neal have urged Commerce Secretary Howard Lutnick for answers, and Democrats face a choice whether to prioritize this export‑control scandal, akin to the Ukraine impeachment, as a congressional investigation target."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113120127.3.a21c859bad56507c@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Here’s How the Blue Tsunami Could End the Electoral College",
-   "date": "2026-11-13T04:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/heres-how-the-blue-tsunami-could",
-   "bullets": [
-    "Senator Chris Van Hollen announced a challenge to Senate Majority Leader Chuck Schumer, framing it as a response to the Democratic “blue tsunami” in the recent midterms.",
-    "The newsletter argues the Electoral College is undemocratic, citing Bush’s 2000 and Trump’s 2016 popular‑vote losses, and claims widespread public support for a national popular vote could finally end it."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113113115.3.b16f70dcf2b7d381@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Elon Still Loves Vladimir",
-   "date": "2026-11-13T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/elon-still-loves-vladimir",
-   "bullets": [
-    "Krugman claims Elon Musk has again disrupted Ukraine’s military Starlink service, risking civilian deaths as the war shifts in Kyiv’s favor.",
-    "He suggests Musk may feel untouchable amid focus on Operation Honeypot and hints at possible contact from Putin or Trump‑aligned officials.",
-    "Krugman argues Musk belongs to a right‑wing clique that admires Putinism and calls for Starlink’s nationalization to prevent private tyranny."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261113113058.3.f2ee98afa0f62a6e@mg2.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "What’s next for health in the U.S.?",
-   "date": "2026-11-13T03:30-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/whats-next-for-health-in-the-us",
-   "bullets": [
-    "The post argues that the recent midterm elections created a clear public mandate for cheaper health care, trustworthy guidance, and transparent, accountable health systems in the U.S.”,"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 91,
-  "total": 359
+  "shown": 93,
+  "total": 356
  },
  "brief_status": {
-  "tried": "2026-12-13T21:10-08:00",
+  "tried": "2026-12-15T03:33-08:00",
   "ok": true
  }
 }
