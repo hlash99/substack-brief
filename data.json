@@ -1,28 +1,18 @@
 {
- "updated": "2026-12-15T03:33-08:00",
+ "updated": "2026-12-15T23:05-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The GOP is unraveling as internal power struggles, scandals like the Nvidia subpoena, and extremist violence expose deep fractures, with Trump‑aligned figures facing legal and security scrutiny (The Bulwark, Zeteo).",
-   "Democrats are positioning themselves for 2028, eyeing a clear left candidate after AOC’s Senate run and pushing reforms such as filibuster changes and Medicare‑for‑All to capitalize on voter disillusionment (Zeteo, The Bulwark).",
-   "Trump’s rhetoric and policies are fueling a crisis for veterans and veterans’ healthcare, while his administration’s AI‑driven wealth concentration threatens broader economic inequality (Paul Krugman).",
-   "Internationally, the Gaza conflict’s genocide debate and calls for an international tribunal highlight growing pressure on Western governments to address war crimes (Zeteo).",
-   "Cultural flashpoints—from TPUSA’s “thot” controversy to extremist manifestos echoing Trump’s language—underscore a volatile political climate that blends media sensationalism with real‑world violence (The Bulwark, Zeteo)."
+   "The Border Patrol murder of Alex Pretti and the broader ICE culture scandal dominate coverage, linking The Bulwark, Zeteo, and multiple opinion pieces on law‑enforcement accountability.",
+   "Democrats are rallying to end the Iran war and curb related funding, a theme echoed in The Bulwark, Zeteo, and the Message Box after recent war‑related controversies.",
+   "JD Vance’s 2028 GOP ambitions and his uneasy alliance with Trump are a recurring thread across The Bulwark, Zeteo, and related political analysis.",
+   "The Nvidia financial scandal and its ties to Trump‑era officials continue to attract investigative focus, especially in The Bulwark and Zeteo reports.",
+   "Midterm losses have reshaped Democratic strategy, with the Message Box and Paul Krugman highlighting a shift away from \"electability\" narratives toward policy‑driven campaigning.",
+   "Energy and cost crises in Europe and the U.S., from Germany’s nuclear shutdown to soaring U.S. electricity rates, are highlighted in Brian Gitt’s piece and echoed in broader economic commentary."
   ],
   "by": "groq",
   "ids": [
-   "20261212133929.3.82dc339e96ad609c@mg-d0.substack.com",
-   "20261212135808.3.10e540195faf683a@mg-d0.substack.com",
-   "20261212140158.3.7a8a32f64d2da06d@mg-d0.substack.com",
-   "20261212152157.3.091614f845067c95@mg2.substack.com",
-   "20261212174046.3.b87778163c3a5b1c@mg-d1.substack.com",
-   "20261212180116.3.c173d8e68f757c0b@mg2.substack.com",
-   "20261212203029.3.60a9a4f3798a22b3@mg-d0.substack.com",
-   "20261212211647.3.4ef899818e6310fe@mg-d0.substack.com",
-   "20261212220056.3.00d11d30f28b2042@mg-d0.substack.com",
-   "20261213003027.3.1a8836437b387fce@mg-d0.substack.com",
-   "20261213030033.3.8f7e466ab6bbeff7@mg-d1.substack.com",
    "20261213112910.3.bbf2071516572bcc@mg2.substack.com",
    "20261213130152.3.dcb63522b5d13812@mg-d1.substack.com",
    "20261213150219.3.e63449e301c793f9@mg-d1.substack.com",
@@ -42,12 +32,218 @@
    "20261215010133.3.59748da2dc34c690@mg-d0.substack.com",
    "20261215013620.3.fa0605bf5a6b4483@mg-d1.substack.com",
    "20261215033034.3.c525808ee2be3bfe@mg-d0.substack.com",
-   "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com"
+   "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com",
+   "20261215113328.3.f3cc2eed64493c93@mg2.substack.com",
+   "20261215120353.3.35e223cc32f80410@mg-d1.substack.com",
+   "20261215124231.3.b4e28aa6a7637dda@mg-d0.substack.com",
+   "20261215142943.3.4704321948c3bd3b@mg-d1.substack.com",
+   "20261215150933.3.5a8d19beb442732f@mg-d0.substack.com",
+   "20261215153106.3.66d9fcd98c0a8dbe@mg2.substack.com",
+   "20261215160206.3.5cbc0ff8233901a9@mg-d0.substack.com",
+   "20261215174056.3.44ea4ee1038551e4@mg2.substack.com",
+   "20261215200409.3.ad0b76ea7acfbb2c@mg2.substack.com",
+   "20261215210119.3.80d6e107a5fc4ca3@mg-d1.substack.com",
+   "20261215233242.3.712881600a7d92ba@mg2.substack.com",
+   "20261216014205.3.ccd1a3491d4f6e0b@mg-d1.substack.com",
+   "20261216020056.3.fe914ccf1f23597a@mg2.substack.com",
+   "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com"
   ],
-  "updated": "2026-12-15T03:33-08:00",
+  "updated": "2026-12-15T23:05-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Emergency Triad: Alex Pretti’s Killer Is Charged",
+   "date": "2026-12-15T20:23-08:00",
+   "url": "https://www.thebulwark.com/p/emergency-triad-alex-pretti-killer-charged",
+   "bullets": [
+    "Jesus Ochoa, a Border Patrol agent, was charged with two counts of second‑degree murder for shooting Alex Pretti in Minnesota on 12‑15‑2026 after a 12‑minute escalation involving CBP agents and pepper spray, with body‑cam footage showing Pretti’s last words and the agents’ use of a firearm and OC spray.",
+    "The criminal complaint details Ochoa’s timeline: he fired the first shot at 9:01:13 after a series of OC spray attacks by agent Raymundo Gutierrez, who also fired multiple shots at Pretti while he was lying on his back, culminating in a coordinated assault described as an execution rather than law enforcement.",
+    "Ochoa’s post‑shooting interview on 6‑29‑2026, released five months later, portrays him as a “cover officer” who justified firing by claiming he heard a warning cry about a gun, while the state of Minnesota alleges federal investigators withheld access to Ochoa, raising questions about the integrity of the investigation."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216020056.3.fe914ccf1f23597a@mg2.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "Dems ‘Sure as Hell Better’ Vote to End Iran War, Says Chris Van Hollen",
+   "date": "2026-12-15T18:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/van-hollen-iran-war-schumer",
+   "bullets": [
+    "Sen. Chris Van Hollen, who lost his bid to replace Chuck Schumer, warned that Democrats must block further funding for the Iran war once they regain House and Senate control in January, citing the recent continuing resolution that kept the war funded.",
+    "Van Hollen highlighted rising Islamophobia in the U.S., referencing a recent attack on Wisconsin’s Milwaukee Islamic Da’wa Center, and criticized some members of Congress for stoking anti‑Muslim sentiment.",
+    "The interview, available to paid subscribers, also touches on Van Hollen’s potential 2028 presidential run and his assessment of Israel’s new Eisenkot‑led government."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216014205.3.ccd1a3491d4f6e0b@mg-d1.substack.com",
+   "newsletter": "Tim, Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Insane G20 Speech Gets the Dramatic Reading It Deserves",
+   "date": "2026-12-15T17:42-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-insane-g20-speech-gets-the",
+   "bullets": [
+    "The hosts dissect the indictment of Border Patrol agent Jesus Ochoa for Alex Pretti’s killing, using it to illustrate a toxic ICE culture.",
+    "They criticize Trump’s rambling G‑20 dinner remarks—including a bizarre reference to Anthropic and a claim that Russia’s invasion wasn’t illegal—while noting JD Vance and Marco Rubio’s conciliatory stance toward Sergey Lavrov.",
+    "They warn that the Vance‑Rubio stalemate will persist until 2028, and condemn House Republicans for likening the Holy Family to ICE detainees in a recent speech."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215233242.3.712881600a7d92ba@mg2.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "World Leaders Have Figured Out How to Deal With Trump (w/ Ed Elson)",
+   "date": "2026-12-15T15:32-08:00",
+   "url": "https://www.thebulwark.com/p/receipts-dec-15-substack",
+   "bullets": [
+    "Trump’s G‑20 summit sparked controversy as JD Vance warned of rising economic inequality, while Commerce Secretary Howard Lutnick faces tough questions about his involvement in the Nvidia scandal during Thursday’s testimony.",
+    "Trump Media announced a merger with a nuclear‑fusion firm after TruthSocial lost hundreds of millions of dollars despite heavy backing, marking a bizarre pivot from failed ad, crypto, and Wall Street strategies.",
+    "Ed Elson highlighted a disturbing surge in online sports gambling and prediction markets among young men, noting serious financial and social harms emerging from the trend."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215210119.3.80d6e107a5fc4ca3@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "A Republican Told Us to ‘Drop Dead’ – and Proved Why DC Needs Zeteo",
+   "date": "2026-12-15T13:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/a-republican-told-us-to-drop-dead",
+   "bullets": [
+    "Rep. Dan Meuser told Zeteo reporter Prem to “drop dead” after Prem asked about accountability for a U.S. strike in January that killed 120 children in Iran, a clip that went viral and was covered by the New York Times, CNN, TMZ and local Pennsylvania media.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215200409.3.ad0b76ea7acfbb2c@mg2.substack.com",
+   "newsletter": "Joe Perticone - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The House GOP’s Bomb-Throwers Become the Bosses",
+   "date": "2026-12-15T12:04-08:00",
+   "url": "https://www.thebulwark.com/p/house-gop-bomb-throwers-become-bosses-house-freedom-caucus",
+   "bullets": [
+    "The House Freedom Caucus, now led by Rep. Jim Jordan and with members like Ben Cline and Brandon Gill in key committee roles, has gained unprecedented influence in the Republican minority despite its 31‑member size.",
+    "Freedom Caucus members are split between holding the line on constitutional principles and rebelling against GOP leadership, especially after rule‑change proposals from the Main Street Caucus were softened to give the Steering Committee sole disciplinary power.",
+    "Despite their new clout, the Freedom Caucus has little leverage over floor fights in the 120th Congress because Democrats hold a commanding majority, though their consolidation could shape future GOP strategy if the House flips back to Republicans."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215174056.3.44ea4ee1038551e4@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Weasel and the Wolf",
+   "date": "2026-12-15T09:40-08:00",
+   "url": "https://www.thebulwark.com/p/the-weasel-and-the-wolf-vance-rubio-2028",
+   "bullets": [
+    "JD Vance’s 2028 GOP bid hinges on keeping Trump’s endorsement by staying viable for 60 weeks, balancing loyalty to Trump’s brand with a strong polling presence while avoiding overt fundraising that could trigger Trump’s disapproval.",
+    "Marco Rubio is positioned as the party’s “wolf warrior,” able to distance himself from Trump by leaving the administration, appealing to centrist GOP voters, and leveraging his political acumen to capture the party’s core base.",
+    "Vance’s strategy involves a “Potemkin campaign”—public speeches and media appearances to project populist, anti‑globalist stances—while using insider influence to secure political favors, aiming to win over Trump’s loyalists even if he trails Rubio in early polls."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215160206.3.5cbc0ff8233901a9@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "No Answers for 120 Kids Killed at an Iranian School Nine Months Ago",
+   "date": "2026-12-15T08:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/no-answers-for-120-kids-killed-at",
+   "bullets": [
+    "The U.S. launched a war on Iran nearly 300 days ago, striking a Minab school and killing 120 children, yet the Pentagon has not released its investigation findings.",
+    "Congressional response has been mixed: GOP lawmakers like Dan Meuser and Randy Fine dismissed or blamed the attack, while Democrats (except John Fetterman) demanded accountability from Defense Secretary Pete Hegseth.",
+    "Despite public opposition and midterm losses, the entire Republican Party and most Democrats agreed to fund the Pentagon at current levels through March, with no restrictions to curb the ongoing war."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215153106.3.66d9fcd98c0a8dbe@mg2.substack.com",
+   "newsletter": "George Conway - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "George Conway & Ron Insana on Natalie Harp and Trump’s Alternate Reality",
+   "date": "2026-12-15T07:31-08:00",
+   "url": "https://www.thebulwark.com/p/george-conway-and-ron-insana-on-natalie",
+   "bullets": [
+    "George Conway and Ron Insana dissect Trump family business ties, a speculative AI bubble, and a president whose economic demands clash with reality, citing mounting Nvidia scandal and political corruption as key concerns.",
+    "They highlight Natalie Harp’s extraordinary intervention at the Federal Reserve, arguing it signals unprecedented policy shifts amid growing financial instability.",
+    "Insana expresses unprecedented worry, noting the blend of Trump’s corporate dealings and market volatility threatens long‑term economic stability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215150933.3.5a8d19beb442732f@mg-d0.substack.com",
+   "newsletter": "Brian Gitt",
+   "pub": "nuclearprosperity",
+   "subject": "Affordable. Reliable. Clean. In That Order.",
+   "date": "2026-12-15T07:09-08:00",
+   "url": "https://nuclearprosperity.substack.com/p/affordable-reliable-clean-in-that",
+   "bullets": [
+    "Germany’s 2025 nuclear shutdown replaced lost power mainly with coal and imports, driving industrial customers’ electricity costs 2.4× higher than Texas in 2026 and causing BASF to cut 4,700 jobs in its Ludwigshafen plants",
+    "California households paid ~80% more per kWh in 2026 than the national average and industrial customers paid more than twice as much, leaving over 2 million customers behind on bills with an average overdue balance of $730",
+    "The author argues that energy policy must prioritize affordability first, then reliability, and finally cleanliness, citing that clean but unreliable or unaffordable grids harm prosperity and that maintaining dependable power plants while transitioning to cleaner sources is essential"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215142943.3.4704321948c3bd3b@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Vance Has Jokes",
+   "date": "2026-12-15T06:29-08:00",
+   "url": "https://www.thebulwark.com/p/vance-has-jokes-they-suck-g20-trump-putin-miller-deportations-2028",
+   "bullets": [
+    "Michael Weiss and Nikita Khava’s report reveals Trump appointee Darren Beattie, a Putin‑adoring official with classified‑clearance access, had family business ties to relatives of former Russian intelligence officials.",
+    "Axios reports Vice President JD Vance hosted a Dec. 2 reception at the Naval Observatory attended by donors like Peter Thiel, Joe Gebbia, Ray Washburne, Tommy Hicks, Marty Davis and Ramzi Musallam, signaling a 2028 presidential bid.",
+    "Kristol condemns Vance’s jokes about Ted Cruz and Stephen Miller at the same event, calling them a grotesque distraction from Vance’s role in promoting anti‑immigrant policies and mass deportations."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215124231.3.b4e28aa6a7637dda@mg-d0.substack.com",
+   "newsletter": "Smart People Talking",
+   "pub": "smartpeopletalking",
+   "subject": "🔴 We're LIVE! Something MARVELous awaits...",
+   "date": "2026-12-15T04:42-08:00",
+   "url": "https://smartpeopletalking.substack.com/p/were-live-something-marvelous-awaits",
+   "bullets": [
+    "Rebekah is live streaming a two‑hour Barometer Report episode that mixes her usual science, news, geography and accountability segments with investigative journalism, pop‑culture discussion, and a special “MARVELous” segment."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215120353.3.35e223cc32f80410@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Wanna Hear JD Vance’s Sick Joke?",
+   "date": "2026-12-15T04:03-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/wanna-hear-jd-vances-sick-joke",
+   "bullets": [
+    "Axios reported Vice President JD Vance used a “holiday charm offensive” at the Naval Observatory, making a joke about staff fleeing when they saw Stephen Miller, highlighting his awkward courting of donors and Fox hosts.",
+    "The New York Times noted Vance’s Florida trip where he warned industry leaders that refusing to share prosperity would lead to socialism, while rival Marco Rubio released a blunt Fox‑funded video, prompting criticism from former Obama adviser David Axelrod.",
+    "At the G20 in Florida, Trump pledged to “get Iran done” and “get Russia‑Ukraine done,” as Iran reported eight vessels hitting mines in the Strait of Hormuz, injuring Indian crew and sparking concerns over maritime security."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261215113328.3.f3cc2eed64493c93@mg2.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Why the Midterms Were Bad News for the 2028 Electability Candidates",
+   "date": "2026-12-15T03:33-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/why-the-midterms-were-bad-news-for",
+   "bullets": [
+    "The midterms produced a “Blue Tsunami” that left Democrats feeling hopeful rather than fearful, undermining the appeal of “electability” candidates like Andy Beshear, Josh Shapiro, and Mark Kelly who rely on winning‑over‑fear narratives.",
+    "An NBC News Decision Desk poll released last week shows Kamala Harris leading the 2028 Democratic primary with 22% but the race remains wide open, and historically early leads rarely predict the eventual nominee.",
+    "The same poll found 72% of Democrats prioritize ideological alignment over electability, with only 28% saying they want the candidate most likely to win the general election."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com",
    "newsletter": "Paul Krugman",
@@ -4749,110 +4945,14 @@
     "A lame‑duck energy‑permitting reform bill could soon unlock new oil, gas, wind, solar and nuclear projects, reviving stalled US data‑center builds and challenging China’s AI lead."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261115013041.3.aca83e6cad949ebb@mg-d1.substack.com",
-   "newsletter": "Mona Charen - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Taught Americans a Very Expensive Lesson About Tariffs",
-   "date": "2026-11-14T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/trump-taught-americans-a-very-expensive",
-   "bullets": [
-    "Trump’s tariffs, immigration crackdown and other economic policies have raised consumer prices, creating a political opening for Democrats after their historic midterm wins.",
-    "Charen and Rampell argue Democrats must focus on affordability, avoid progressive opposition to permitting reform that could sabotage housing supply, and reject Medicare‑for‑All as fiscally untenable.",
-    "They contend Trump’s corruption and abuse of power should drive the next Congress’s agenda, positioning Democrats to capitalize on voter backlash against the economic fallout of his policies."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114193037.3.0d9044021973f48f@mg-d1.substack.com",
-   "newsletter": "This Week in Palestine | Zeteo",
-   "pub": "zeteo",
-   "subject": "This Week in Palestine: Israel Kills Surgeon in Hospital Attack and a Baby Dies of Hypothermia in Gaza",
-   "date": "2026-11-14T11:30-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-palestine-israel-kills-5a6",
-   "bullets": [
-    "On November 14, 2026, a 9‑month‑old baby named Kinan Ahmed Raqiq died of hypothermia in Gaza after inadequate shelter forced him into freezing conditions.",
-    "Four days earlier, at least three children were killed when a sand‑dune collapse destroyed their tent amid heavy rain, wind and flooding caused by Israel’s ongoing bombings and blockade of aid.",
-    "The newsletter links the deaths to Israel’s continued military actions and settlement violence, noting WHO warnings and the broader humanitarian crisis in Gaza."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114170126.3.147f53cde78f3084@mg-d1.substack.com",
-   "newsletter": "Jim Swift - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "A Bigger Blue Wave, a Weaker Trump, and a Test for Congress",
-   "date": "2026-11-14T09:01-08:00",
-   "url": "https://www.thebulwark.com/p/a-bigger-blue-wave-a-weaker-trump",
-   "bullets": [
-    "Philip Rotner argues for a No Kings Act to curb corporate influence, while Mona Charen warns Republicans overreliant on Marco Rubio’s prospects amid a projected blue wave that pollsters underestimated, and Lakshya Jain explains why the 2026 election’s Democratic surge surprised analysts.",
-    "Cathy Young reports that Russia’s and Ukraine’s election outcomes were influenced by foreign interference, and Bill Kristol and Julia Curlee will discuss Trump’s China strategy and the espionage threat highlighted by the Nvidia scandal in a Sunday podcast."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114160302.3.5ac27e02063ee064@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "‘Feeding Frenzy’: Trump’s Administration Erupts Over the Nvidia Scandal",
-   "date": "2026-11-14T08:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/feeding-frenzy-trumps-administration-nvidia",
-   "bullets": [
-    "The Nvidia scandal—alleged sex misconduct, spying, and chip smuggling involving CEO Jensen Huang—has erupted into a major infighting crisis within Trump’s administration, prompting Republican lawmakers to demand accountability.",
-    "Sources say President Trump was warned by Secretary of State Marco Rubio and intelligence officials about Huang’s ties to a suspected Chinese spy but downplayed the threat, allowing Huang to continue advising on AI‑related policy.",
-    "The controversy has sparked a power struggle among senior Trump‑Vance officials, with cabinet members reportedly plotting to oust a highly despised secretary described in internal leaks as “that fucking dumbass.”"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114140058.3.f5dbc958a812ddbe@mg-d0.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "“My dad is taking out billboards from the afterlife”",
-   "date": "2026-11-14T06:00-08:00",
-   "url": "https://post.substack.com/p/my-dad-is-taking-out-billboards-from",
-   "bullets": [
-    "Lucy Meilus recounts sorting her late father’s archives—photography awards, Memphis‑design furniture, a Brooklyn loft featured in the NYT—and describes a recent medium session she arranged after his three‑year death anniversary",
-    "Elif Shafak’s essay revisits Isaiah Berlin’s ‘fox vs. hedgehog’ metaphor, arguing readers should lean into their strongest skill set and find refuge in the gaps between specialties",
-    "A 1848 secret brotherhood of three art students, condemned as ‘perverse’ and dissolved after five years, now has paintings that are among the world’s most famous, illustrating how avant‑garde movements can later become canonical"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114134537.3.5201850c44094643@mg-d0.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Are Schumer and Jeffries the Right Leaders for This Moment?",
-   "date": "2026-11-14T05:45-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/are-schumer-and-jeffries-the-right",
-   "bullets": [
-    "Pfeiffer notes post‑election anxiety among Democrats, with many questioning Senate Majority Leader Chuck Schumer and House Majority Leader Hakeem Jeffries, even booing Schumer at Crooked Con.",
-    "He acknowledges growing calls for new Democratic leadership over the past two years but suggests the answer isn’t simple, hinting at nuanced considerations for any potential replacements."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261114131535.3.7a550459668df320@mg2.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "How to Shut Down Trump’s Pardon Abuse",
-   "date": "2026-11-14T05:15-08:00",
-   "url": "https://www.thebulwark.com/p/how-to-shut-down-trump-pardon-abuse",
-   "bullets": [
-    "Trump has announced plans to issue “tremendous numbers of pardons” to allies within a thousand miles of the Oval Office, expanding from his earlier 200‑foot limit claim.",
-    "Midterm voters delivered a strong rebuke of Trump’s administration over corruption, yet the White House is threatening to prosecute Democrats overseeing the administration while continuing pardon abuse.",
-    "The author argues Congress can curb this by a three‑pronged strategy to limit presidential pardon power without a constitutional amendment."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 93,
-  "total": 356
+  "shown": 92,
+  "total": 363
  },
  "brief_status": {
-  "tried": "2026-12-15T03:33-08:00",
+  "tried": "2026-12-15T23:05-08:00",
   "ok": true
  }
 }
