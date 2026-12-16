@@ -1,23 +1,18 @@
 {
- "updated": "2026-12-15T23:05-08:00",
+ "updated": "2026-12-16T14:16-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Border Patrol murder of Alex Pretti and the broader ICE culture scandal dominate coverage, linking The Bulwark, Zeteo, and multiple opinion pieces on law‑enforcement accountability.",
-   "Democrats are rallying to end the Iran war and curb related funding, a theme echoed in The Bulwark, Zeteo, and the Message Box after recent war‑related controversies.",
-   "JD Vance’s 2028 GOP ambitions and his uneasy alliance with Trump are a recurring thread across The Bulwark, Zeteo, and related political analysis.",
-   "The Nvidia financial scandal and its ties to Trump‑era officials continue to attract investigative focus, especially in The Bulwark and Zeteo reports.",
-   "Midterm losses have reshaped Democratic strategy, with the Message Box and Paul Krugman highlighting a shift away from \"electability\" narratives toward policy‑driven campaigning.",
-   "Energy and cost crises in Europe and the U.S., from Germany’s nuclear shutdown to soaring U.S. electricity rates, are highlighted in Brian Gitt’s piece and echoed in broader economic commentary."
+   "The Trump‑led G20 summit exposed deepening ties with authoritarian regimes and sparked a cascade of scandals—from the Nvidia clearance controversy to JD Vance’s awkward donor‑courtship—highlighted by The Bulwark and Paul Krugman.",
+   "Marco Rubio’s surprising surge in Republican primary polls signals a potential realignment of the GOP, positioning him as a centrist ‘wolf warrior’ against Trump’s lingering influence (The Bulwark, Sarah Longwell).",
+   "The U.S. war on Iran’s Minab school continues to fuel a historic rise in conscientious‑objector applications and calls for accountability, as reported by Zeteo and First Draft.",
+   "Right‑wing media’s demonization of Islam intensified after a neo‑Nazi mosque attack, with MAGA commentators blaming Muslims rather than condemning white nationalism (Zeteo).",
+   "Public‑health officials warn of a multi‑virus resurgence—measles, Covid‑19 PJ.2.1 variant, and norovirus—driving hospitalizations and underscoring gaps in pandemic preparedness (Your Local Epidemiologist).",
+   "Europe’s energy transition woes and Germany’s nuclear shutdown have pushed electricity costs sky‑high for consumers and industry, a crisis detailed by Brian Gitt."
   ],
   "by": "groq",
   "ids": [
-   "20261213112910.3.bbf2071516572bcc@mg2.substack.com",
-   "20261213130152.3.dcb63522b5d13812@mg-d1.substack.com",
-   "20261213150219.3.e63449e301c793f9@mg-d1.substack.com",
-   "20261213205616.3.9c8cdd040e499e13@mg-d1.substack.com",
-   "20261213220119.3.5f90a933c950042c@mg-d1.substack.com",
    "20261213230130.3.eeb85a7294f725e6@mg-d0.substack.com",
    "20261214012931.3.f6c7d4226298faa7@mg2.substack.com",
    "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
@@ -46,12 +41,143 @@
    "20261215233242.3.712881600a7d92ba@mg2.substack.com",
    "20261216014205.3.ccd1a3491d4f6e0b@mg-d1.substack.com",
    "20261216020056.3.fe914ccf1f23597a@mg2.substack.com",
-   "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com"
+   "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com",
+   "20261216113058.3.e86113e25bc0d168@mg-d0.substack.com",
+   "20261216113113.3.527503bf7b67f339@mg-d1.substack.com",
+   "20261216120828.3.19babac8a7ae52e9@mg-d1.substack.com",
+   "20261216142610.3.b7b80c15d25bc163@mg-d0.substack.com",
+   "20261216143104.3.0a2187f2e03aa2b5@mg2.substack.com",
+   "20261216160634.3.6739d852f2cff6e5@mg-d0.substack.com",
+   "20261216170225.3.771c851b8ca09d9c@mg-d0.substack.com",
+   "20261216172458.3.73f3180c6d6d9450@mg2.substack.com",
+   "20261216210116.3.f86007e00b24f443@mg2.substack.com"
   ],
-  "updated": "2026-12-15T23:05-08:00",
+  "updated": "2026-12-16T14:16-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261216210116.3.f86007e00b24f443@mg2.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "Ex-Israeli Prime Minister vs. Mehdi: Most HEATED Zeteo Interview of the Year",
+   "date": "2026-12-16T13:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/ex-israeli-prime-minister-vs-mehdi",
+   "bullets": [
+    "Former Israeli Prime Minister Ehud Olmert confronts Mehdi in a 40‑minute interview, accusing him of being an “indecent” journalist and claiming Mehdi failed to criticize Hamas, a claim the former PM denies.",
+    "Olmert discusses Israel’s political future, weighing Netanyahu’s chances of returning to power against potential prison sentences, and contrasts Netanyahu with new PM Gadi Eisenkot while addressing settlement expansion and far‑right protests in the West Bank.",
+    "The interview also covers the death toll of Palestinians in Gaza since Eisenkot’s election, with Mehdi probing Olmert on the implications for Israeli policy and regional stability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216172458.3.73f3180c6d6d9450@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "A Neo-Nazi Terrorized a Mosque. MAGA Media Responded By Calling Islam a ‘Cancer’",
+   "date": "2026-12-16T09:24-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/a-neo-nazi-terrorized-a-mosque-maga",
+   "bullets": [
+    "On Dec. 16, 2026, a 19‑year‑old neo‑Nazi, Kaiden Fitterer, shot an Islamic center, marking the third mosque attack by a teen that year, and Newsmax host Rob Schmitt blamed the mosque for alleged ties to the Muslim Brotherhood rather than condemning the shooter’s white nationalism.",
+    "Schmitt’s comments reflect a broader trend of right‑wing media demonizing Muslims, downplaying white nationalist motives, and fueling Islamophobia amid recent political victories for Mayor Zohran Mamdani and Senator‑elect Abdul El‑Sayed."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216170225.3.771c851b8ca09d9c@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Surprising—Well, Honestly, Shocking—Reason Rubio Is Ascendant",
+   "date": "2026-12-16T09:02-08:00",
+   "url": "https://www.thebulwark.com/p/surprising-well-honestly-shocking-reason-rubio-is-ascendant-vance-2028",
+   "bullets": [
+    "Marco Rubio has surged in Republican primary support, now leading Vice President JD Vance by 25 points in a 2028 prospective poll, a dramatic reversal from trailing by 25‑30 points in 2024 polls.",
+    "The resurgence is driven by a newfound respect among Republican voters, especially in early primary states, with Rubio’s appeal growing even as Trump’s influence wanes.",
+    "Longwell notes that Rubio’s rise was unthinkable a few years ago, highlighting a significant shift in GOP voter attitudes toward the former Florida senator."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216160634.3.6739d852f2cff6e5@mg-d0.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Reminder: A Holiday Offer from Doomberg",
+   "date": "2026-12-16T08:06-08:00",
+   "url": "https://newsletter.doomberg.com/p/reminder-a-holiday-offer-from-doomberg-079",
+   "bullets": [
+    "Doomberg’s subscription offers 520+ full-length articles, a respectful comments section, and free access to two bonus presentations—Basin Kings: How the Rice Family Conquered Appalachia and Sector Deep‑Dive: North American Midstream—if upgraded before Dec 23."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216143104.3.0a2187f2e03aa2b5@mg2.substack.com",
+   "newsletter": "Here Be Dragons from Barbara F. Walter",
+   "pub": "barbarafwalter",
+   "subject": "What Would Oprah’s Producer Tell Democrats in Congress?",
+   "date": "2026-12-16T06:31-08:00",
+   "url": "https://barbarafwalter.substack.com/p/what-would-oprahs-producer-tell-democrats",
+   "bullets": [
+    "Democrats must launch a year‑long, high‑profile social media campaign—using Oprah‑style storytelling and influencers like Ellen Rakieten, Zaria Parvez, and Jason Lee—to link every major bill (health, education, infrastructure, etc.) to real families’ savings and show senators’ votes in real time, turning policy passage into a public, emotionally resonant narrative that counters Trump’s PR advantage.",
+    "By 2028, the campaign should feature a live, interactive “scoreboard” where voters enter their ZIP code to see how their representatives voted on each bill, highlighting Republican vetoes or opposition, thereby giving Democrats clear, tangible credit for tangible benefits and making it harder for Trump to claim credit for Democratic achievements."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216142610.3.b7b80c15d25bc163@mg-d0.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Path Out of Trumpland",
+   "date": "2026-12-16T06:26-08:00",
+   "url": "https://www.thebulwark.com/p/the-path-out-of-trumpland-huang-xi-putin-g20-nvidia-affairs",
+   "bullets": [
+    "Trump’s G20 delegation, including meetings with Russia’s Lavrov and China’s Xi, signals a deepening alliance with dictators, while the administration’s foreign policy remains largely uncheckable by Congress.",
+    "Jensen Huang of Nvidia admitted to multiple foreign‑national contacts and false statements on security clearances, yet remains in charge of a key AI company amid rising concerns over AI regulation.",
+    "A federal agent is charged with the murder of Alex Pretti, but the broader network of officials and security forces implicated in the killing remains largely unaccountable, highlighting systemic injustice."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216120828.3.19babac8a7ae52e9@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "U.S. Air Force Officer Objects Over Iran School Strike: ‘Who Are We Doing This For?’",
+   "date": "2026-12-16T04:08-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/us-air-force-officer-objects-over",
+   "bullets": [
+    "U.S. Air Force 2nd Lt. Alejandro Muniz, a pilot trainee from South Texas, received final approval to be discharged as a conscientious objector after the Feb. 28 Minab school strike killed 120 children and 160 people total",
+    "The Center on Conscience and War reports a 300% surge in objection applications since February, averaging one new client per day versus one per week in normal years",
+    "Congressional response remains split: Dems like Sen. Mark Kelly and Rep. Jason Crow criticize Pentagon secrecy and funding, while Republicans such as Sen. Jon Husted and Sen. John Boozman offer vague or no comment on the strike"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216113113.3.527503bf7b67f339@mg-d1.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "Covid-19 is taking off. Same with measles, norovirus, and other viruses.",
+   "date": "2026-12-16T03:31-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/covid-19-is-taking-off-same-with",
+   "bullets": [
+    "Measles cases surged to 7,828 in 2026, with Wisconsin leading at over 2,600 total cases and 18 deaths reported after a new national death‑count standard was adopted.",
+    "Covid‑19 wastewater levels are now “high” nationwide, driven by the new PJ.2.1 (“Perijove”) variant, and hospitalizations are rising above the past two winters though still far below pandemic peaks.",
+    "Norovirus is climbing again and is expected to peak in Q1 2027; it spreads via food and surfaces, so hand‑washing with soap and avoiding kitchen duties when ill are advised."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261216113058.3.e86113e25bc0d168@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "How Europe Frustrated Trump and Putin",
+   "date": "2026-12-16T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/how-europe-frustrated-trump-and-putin",
+   "bullets": [
+    "At the 2024 G20 summit, European leaders—including Britain, France, Italy, the EU and Canada—publicly condemned Putin and pledged aid, while Trump excluded Ukraine and halted U.S. military assistance after taking office, cutting aid to zero according to the Ukraine support tracker.",
+    "Krugman reports that Russia’s steamroller strategy collapsed in 2026, with a reported 15‑to‑1 Russian‑to‑Ukrainian casualty ratio and Ukraine’s drone‑driven logistics strikes tilting the attrition war in Kyiv’s favor.",
+    "Despite U.S. aid cuts, Europe—whose combined EU‑UK GDP dwarfs Russia’s—provided most of the financing in 2025‑26, though delays persist, and Ukraine faces a $30‑$35 billion funding shortfall for 2027, with Belgium blocking loans from frozen Russian assets."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com",
    "newsletter": "JVL - The Bulwark",
@@ -4836,123 +4962,14 @@
     "The conference, meant to celebrate Democrats’ midterm gains and plan for 2028, turned into a tense family‑therapy session as the leadership battle highlighted internal discord despite the party’s recent triumph."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261115220139.3.30e2218b0ef5f4ff@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump’s Administration Is Trying to Lie Its Way Out of the FAA Mess",
-   "date": "2026-11-15T14:01-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-air-traffic-control-mess-is",
-   "bullets": [
-    "The Trump administration blamed Congress, Democrats, and previous administrations for the nationwide air traffic control collapse that canceled thousands of flights, despite promising a sweeping overhaul and claiming sufficient funding from Sean Duffy.",
-    "Their shifting explanations conflict with their own record, as the FAA mess highlights failures in the administration’s promised reforms and funding allocations."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115202721.3.02bf424bff1899a1@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "AIPAC Lost BIG In The Midterms - and Zeteo’s New Documentary Goes Inside the Lobby’s Waning Influence.",
-   "date": "2026-11-15T12:27-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/aipac-lost-big-in-the-midterms-and",
-   "bullets": [
-    "The Quincy Institute reports AIPAC spent $84 million this cycle, but more than two‑thirds went to candidates who lost, including over 30 backed candidates who accounted for three‑quarters of competitive races.",
-    "Democrats Abdul El‑Sayed and Troy Jackson defeated AIPAC‑backed opponents in Michigan and Maine Senate races, fueling debate over the lobby’s waning influence and possible foreign‑agent status.",
-    "Zeteo’s new documentary ‘Night Flower: Inside AIPAC’s Fight for Influence’ examines the lobby’s history and current power, featuring interviews with former AIPAC staff, Rep. Thomas Massie, Rep. Alexandria Ocasio‑Cortez, and activists."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115200601.3.a17d0054205a3e93@mg-d0.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "“A consequential sex scandal at last!”",
-   "date": "2026-11-15T12:06-08:00",
-   "url": "https://post.substack.com/p/a-consequential-sex-scandal-at-last",
-   "bullets": [
-    "Jensen Huang resigned as Nvidia CEO after U.S. intelligence linked his affair with Alice Huang, a Megaspeed exec suspected of diverting chips to China and being recruited by China’s Ministry of State Security.",
-    "Senators Elizabeth Warren and Adam Schiff are calling for investigations and tighter export controls, while analysts warn the scandal could tighten chip restrictions on China, hurt U.S. firms, and trigger a broader AI‑sector bubble burst as Nvidia’s stock has fallen 29% in six months.",
-    "Interim CEO Colette Kress now leads Nvidia, but observers note the company’s reliance on Huang’s personal leadership may threaten its dominance in the AI chip market, which currently holds about 85% of the market share."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115190438.3.b1080339b4c0d021@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Former CIA Officer Explains Why Trump’s Nvidia Scandal Is So Serious | Bulwark On Sunday",
-   "date": "2026-11-15T11:04-08:00",
-   "url": "https://www.thebulwark.com/p/former-cia-officer-explains-why-trumps",
-   "bullets": [
-    "Curlee stresses that the incident illustrates broader risks of inadequate oversight of tech firms and the need for stronger export controls."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115155809.3.979a02fb32cce5d5@mg-d0.substack.com",
-   "newsletter": "Smart People Talking",
-   "pub": "smartpeopletalking",
-   "subject": "Record-breaking planetary change outpacing will of nations to mitigate it",
-   "date": "2026-11-15T07:58-08:00",
-   "url": "https://smartpeopletalking.substack.com/p/record-breaking-planetary-change",
-   "bullets": [
-    "The WMO’s 2026 State of the Climate report found global average temperature was about 1.47 °C above pre‑industrial levels from January‑September 2026, making the past 12 years the warmest on record and pushing ocean heat and sea level to new highs, with a strengthening El Niño set to worsen heat and rainfall through 2027.",
-    "The UN Environment Programme’s 2026 Emissions Gap Report says current policies will likely lead to ~2.8 °C warming this century, and even full implementation of existing national pledges only reduces it to ~2.6 °C, far above the 1.5 °C target and implying severe health, food, water and migration crises.",
-    "Discussions in Geneva highlighted that climate finance is skewed: vulnerable, low‑emitting developing nations face the highest adaptation costs, often receiving loans that add debt, while wealthier countries control the funding streams, deepening inequity ahead of COP31 in Antalya, Türkiye."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115131536.3.695d682190ce3e2f@mg-d0.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Republicans Have a Muslim Problem Problem",
-   "date": "2026-11-15T05:15-08:00",
-   "url": "https://www.thebulwark.com/p/republicans-have-a-muslim-problem-bigotry-trap-focus-group",
-   "bullets": [
-    "Republicans, despite controlling the White House and Congress in 2024, failed to win voters by focusing on fear‑mongering about trans people, minorities and Muslims, leading to a blue wave loss.",
-    "Focus‑group data from Texas and other states in 2024‑2025 shows growing Islamophobia among GOP voters, with anecdotes about perceived Muslim “invasion,” sharia law, and donors like Javaid Anwar fueling the narrative.",
-    "The author warns the GOP now faces a dilemma: double‑down on anti‑Muslim rhetoric to satisfy a vocal base or abandon it to attract broader voters concerned with issues like cost of living."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115115010.3.99aa02d55d73c0bd@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Voodoo Economics, MAGA Style",
-   "date": "2026-11-15T03:50-08:00",
-   "url": "https://paulkrugman.substack.com/p/voodoo-economics-maga-style",
-   "bullets": [
-    "Exit polls show midterm Republican losses stem from voter anger over corruption, Trump’s deportation policy, racism, gerrymandering, and the war on Iran, not just economics.",
-    "Trump’s promises failed: food prices rose 4%, gas and diesel 45%, overall inflation climbed to 3.9% despite pledges to cut groceries and energy costs.",
-    "Krugman argues Republican tax‑cut “voodoo”—the claim that cuts for the wealthy boost growth—has repeatedly increased deficits without sustained growth, a pattern Trump continues."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261115100224.3.81ac1dc6737d6527@mg-d1.substack.com",
-   "newsletter": "Doomberg",
-   "pub": "doomberg",
-   "subject": "Lame Duck à L’Orange",
-   "date": "2026-11-15T02:02-08:00",
-   "url": "https://open.substack.com/pub/doomberg/p/lame-duck-a-lorange",
-   "bullets": [
-    "China now operates 24 GW of data‑center capacity—more than the rest of Asia combined—and has another 50 GW under construction, outpacing the US’s 56 GW total.",
-    "In the November 3 midterms, 40 of 41 anti‑data‑center ballot measures passed, signaling strong voter opposition that could translate into tighter congressional oversight of AI infrastructure.",
-    "A lame‑duck energy‑permitting reform bill could soon unlock new oil, gas, wind, solar and nuclear projects, reviving stalled US data‑center builds and challenging China’s AI lead."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 92,
-  "total": 363
+  "shown": 90,
+  "total": 364
  },
  "brief_status": {
-  "tried": "2026-12-15T23:05-08:00",
+  "tried": "2026-12-16T14:16-08:00",
   "ok": true
  }
 }
