@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>📬 Substack Brief</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="92">📬</text></svg>'>
 <meta name="theme-color" content="#070b18">
 <meta name="description" content="Rolling brief of the latest Substack newsletters — cross-newsletter themes plus per-email bullets, refreshed server-side twice a day.">
@@ -142,6 +143,9 @@ h1{font-size:23px}.ring{width:64px;height:64px}.ring .mid b{font-size:16px}.ring
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .js-reveal .reveal{opacity:1;transform:none}
 }
+  .promo{margin:8px 0;padding:9px 14px;border:1px dashed rgba(255,255,255,.12);border-radius:12px;font-size:12.5px;opacity:.75}
+  .promo .subj{display:inline;font-size:inherit;font-weight:500}
+  #briefUl a[data-src]{color:var(--peri);text-decoration:underline;text-decoration-color:rgba(185,194,255,.45);text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -281,6 +285,12 @@ function learnNames(items){
 }
 const pubName=p=>PUB[p]||AUTO[p]||String(p||"unknown").replace(/[-_]+/g," ").replace(/\b\w/g,c=>c.toUpperCase());
 
+// Sales pitches and event reminders: kept, but as one quiet line at the end of their day.
+const PROMO=/\b(holiday offer|gift that actually|reader survey|going live on|ask me anything|we['’]re live|last chance|% off)\b/i;
+const isPromo=it=>PROMO.test(it.subject||"");
+let ALLPUBS=false;
+const TOP_PUBS=5;
+
 function render(){
   const d=DATA;if(!d)return;
   const win=d.window_days||7;
@@ -309,8 +319,16 @@ function render(){
   const pubs=Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);
   $("#chips").innerHTML=[`<span class="chip${FILTER==="all"?" on":""}" data-p="all">All · ${items.length}</span>`]
     .concat(nNew?[`<span class="chip nw${FILTER==="new"?" on":""}" data-p="new">New · ${nNew}</span>`]:[])
-    .concat(pubs.map(p=>`<span class="chip${FILTER===p?" on":""}" data-p="${esc(p)}">${esc(pubName(p))} · ${counts[p]}</span>`)).join("");
-  document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{FILTER=c.dataset.p;render()});
+    .concat(pubs.filter((p,i)=>ALLPUBS||i<TOP_PUBS||p===FILTER).map(p=>`<span class="chip${FILTER===p?" on":""}" data-p="${esc(p)}">${esc(pubName(p))} · ${counts[p]}</span>`))
+    .concat(!ALLPUBS&&pubs.length>TOP_PUBS+1?[`<span class="chip" data-more="1">+ more sources</span>`]:[]).join("");
+  document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{if(c.dataset.more)ALLPUBS=true;else FILTER=c.dataset.p;render()});
+  // the source named at the end of each Brief bullet opens that publication's emails
+  const byName={};pubs.forEach(p=>byName[pubName(p).toLowerCase()]=p);
+  document.querySelectorAll("#briefUl li").forEach(li=>{
+    li.innerHTML=li.innerHTML.replace(/\(([^()]+)\)(\.?)$/,(m,names,dot)=>"("+names.split(/,\s*/).map(n=>{
+      const p=byName[n.trim().toLowerCase()];return p?`<a href="#feed" data-src="${esc(p)}">${n}</a>`:n;}).join(", ")+")"+dot);});
+  document.querySelectorAll("#briefUl a[data-src]").forEach(a=>a.onclick=e=>{e.preventDefault();FILTER=a.dataset.src;render();
+    $("#chips").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
 
   const show=items.filter(it=>FILTER==="all"||(FILTER==="new"?isNew(it):it.pub===FILTER));
   if(!show.length){$("#feed").innerHTML=`<div class="empty">Nothing here yet.</div>`;return}
@@ -322,10 +340,11 @@ function render(){
   const isOpen=(k,i)=>(k in OPEN)?OPEN[k]:(FILTER!=="all"||i<3||days[k].some(isNew));
   $("#feed").innerHTML=keys.map((k,i)=>
     `<div class="day${isOpen(k,i)?"":" shut"}" data-k="${k}"><span class="tw">▾</span>${dayLabel(k)}<span class="n">${days[k].length}</span></div>`
-    +`<div class="dayb">`+days[k].map(it=>{
+    +`<div class="dayb">`+days[k].slice().sort((a,b)=>isPromo(a)-isPromo(b)).map(it=>{
       const ex=it.summary_by==="excerpt",nw=isNew(it),name=pubName(it.pub);
       const subj=it.url?`<a class="subj" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.subject)}</a>`
                        :`<span class="subj">${esc(it.subject)}</span>`;
+      if(isPromo(it))return `<div class="promo">${esc(name)} · ${subj}</div>`;
       const who=it.newsletter&&it.newsletter!==name?esc(it.newsletter)+" · ":"";
       return `<div class="card${ex?" ex":""}${nw?" new":""}">
         <div class="top"><span class="badge" style="color:hsl(${hue(it.pub)} 65% 72%)">${esc(name)}</span>
