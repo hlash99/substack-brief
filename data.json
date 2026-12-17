@@ -1,25 +1,18 @@
 {
- "updated": "2026-12-16T19:21-08:00",
+ "updated": "2026-12-17T11:08-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Supreme Court’s procedural review of the E. Jean Carroll case keeps Trump’s sexual‑abuse verdict alive while his allies push foreign‑policy alliances at the G‑20, highlighting a dual legal‑political battle for the former president (The Bulwark).",
-   "Democrats are racing to dismantle the filibuster and launch an Oprah‑style storytelling campaign to translate policy wins into voter‑visible savings, a strategy aimed at cementing their 2027 Senate majority (The Bulwark, Here Be Dragons).",
-   "Republican primary dynamics are shifting dramatically as Marco Rubio surges ahead of JD Vance and Trump‑aligned candidates, while the Freedom Caucus wields outsized influence despite its small size (The Bulwark).",
-   "Right‑wing media’s demonization of Muslims intensifies after a neo‑Nazi mosque attack, and congressional accountability for the Iran school strike remains stalled, underscoring growing extremist rhetoric and war‑fatigue (Zeteo, The Bulwark).",
-   "Public health alerts warn of rising measles, a new Covid‑19 variant, and norovirus spikes, adding a domestic crisis layer to the already volatile political landscape (Your Local Epidemiologist)."
+   "Trump’s last‑minute veto of the Epstein Files Transparency Act II on Dec. 17, 2026—despite a 100‑percent Senate vote—was a strategic delay that Congress quickly overrode, exposing the administration’s willingness to sacrifice accountability for political survival (The Bulwark, The Message Box, First Draft).",
+   "The GOP’s internal power shift is evident: JD Vance’s 2028 bid hinges on maintaining Trump’s endorsement while Marco Rubio gains traction among voters tired of Trump, signaling a realignment of the party’s base (The Bulwark, Zeteo).",
+   "Nvidia’s alleged illegal chip exports to China and the Trump‑era Commerce Secretary Howard Lutnick’s opaque dealings have sparked fresh investigations, raising questions about executive influence over tech policy (Paul Krugman, The Bulwark).",
+   "The U.S. war on Iran, marked by the Minab school strike that killed 120 children, remains shrouded in secrecy as Congress struggles to demand accountability from the Pentagon (Zeteo, The Bulwark).",
+   "Covid‑19 and other respiratory viruses are resurging nationwide, with wastewater levels of the PJ.2.1 variant spiking and measles cases climbing, prompting public health officials to warn of a potential new pandemic wave (Your Local Epidemiologist).",
+   "The global LNG market faces disruption as QatarEnergy’s expansion stalls due to the US‑Israel war on Iran, forcing Gulf‑Coast exporters to accelerate their own growth plans amid shifting supply dynamics (Doomberg)."
   ],
   "by": "groq",
   "ids": [
-   "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
-   "20261214113057.3.b657064f57254355@mg2.substack.com",
-   "20261214122045.3.c6dbf854a22cc88f@mg-d0.substack.com",
-   "20261214142428.3.7fe01ea2c5fdc313@mg2.substack.com",
-   "20261214160207.3.ad67ae68f38c7fad@mg-d1.substack.com",
-   "20261214173138.3.fcf766f5ac7ebed4@mg-d0.substack.com",
-   "20261214185425.3.211735de0d3731a1@mg-d1.substack.com",
-   "20261214190155.3.e13192dab1e44617@mg-d0.substack.com",
    "20261214211126.3.c6ee792b21444e49@mg-d1.substack.com",
    "20261215010133.3.59748da2dc34c690@mg-d0.substack.com",
    "20261215013620.3.fa0605bf5a6b4483@mg-d1.substack.com",
@@ -49,12 +42,158 @@
    "20261216172458.3.73f3180c6d6d9450@mg2.substack.com",
    "20261216210116.3.f86007e00b24f443@mg2.substack.com",
    "20261217000142.3.b8ed99644d48f705@mg-d1.substack.com",
-   "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com"
+   "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com",
+   "20261217100209.3.643bebb895635a52@mg-d1.substack.com",
+   "20261217113112.3.d4e4d02c5e9a370d@mg-d1.substack.com",
+   "20261217121921.3.0d56074c8666b8bd@mg-d0.substack.com",
+   "20261217143228.3.19e1870431a0d9de@mg-d1.substack.com",
+   "20261217155735.3.1f52344b79dff4b7@mg-d1.substack.com",
+   "20261217160142.3.f79422641f91b33f@mg2.substack.com",
+   "20261217174829.3.0467cf91653d3640@mg2.substack.com",
+   "20261217175915.3.4e835df444daeeed@mg-d1.substack.com",
+   "20261217180152.3.8088b119d6a76b38@mg-d1.substack.com",
+   "20261217183639.3.40220e4617b153bb.h5w23pmv@mg1.substack.com"
   ],
-  "updated": "2026-12-16T19:21-08:00",
+  "updated": "2026-12-17T11:08-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261217183639.3.40220e4617b153bb.h5w23pmv@mg1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Live video with The Bulwark now: Bulwark Book Club: ‘T: The Story of Testosterone' ( w/ Carole Hooven) | Mona Charen Show",
+   "date": "2026-12-17T10:36-08:00",
+   "url": null,
+   "bullets": [
+    "Live video of the Bulwark Book Club episode ‘T: The Story of Testosterone’ featuring Carole Hooven is now available to paid subscribers."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217180152.3.8088b119d6a76b38@mg-d1.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Quick Thoughts on Trump's Insane Epstein Veto",
+   "date": "2026-12-17T10:01-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/quick-thoughts-on-trumps-insane-epstein",
+   "bullets": [
+    "Trump’s veto of the bipartisan Epstein Files Transparency Act—passed 100% Senate, 415‑5 House—demonstrates a self‑protective stance that alienates voters and weakens GOP prospects for 2028.",
+    "The bill, which would have granted victims unredacted records, allowed Congress to sue the DOJ, and stripped the department of privilege claims, was overridden by Congress with a 415‑5 vote.",
+    "Trump’s action signals a pattern of doubling down on divisive issues, ignoring high prices and voter concerns, and suggests his next two years will further erode Republican credibility."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217175915.3.4e835df444daeeed@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Epstein Will Haunt Trump Until the End of Time",
+   "date": "2026-12-17T09:59-08:00",
+   "url": "https://www.thebulwark.com/p/jeffrey-epstein-will-haunt-trump-until-the-end-of-time-past-present-future",
+   "bullets": [
+    "The House voted 419‑4 to compel former President Donald Trump to release the Epstein files, a bill that the Senate had already passed unanimously, prompting Trump’s last‑minute veto.",
+    "Trump’s veto was a strategic delay knowing Congress would override it quickly, suggesting he feared the political fallout and public scrutiny that would follow releasing the files.",
+    "The override vote illustrates Congress’s determination to hold Trump accountable for the Epstein scandal, signaling that his influence will be challenged regardless of his executive actions."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217174829.3.0467cf91653d3640@mg2.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "What a documentary about sex-crazed toads taught me about the end of the world",
+   "date": "2026-12-17T09:48-08:00",
+   "url": "https://post.substack.com/p/what-a-documentary-about-sex-crazed",
+   "bullets": [
+    "The 1988 documentary *Cane Toads: An Unnatural History* chronicles how Australia’s 101 imported cane toads, intended to control cane beetles, exploded into millions, poisoning quolls, crocodiles, snakes, dogs while sparing the beetles, illustrating human hubris in biological control.",
+    "Mark Lewis’s film, a 47‑minute blend of Ken Burns‑style narration and John Waters‑style absurdity, uses staged interviews and B‑movie pastiche to expose Queensland locals’ varied relationships to the invasive toads—lovers, haters, teachers, and drug users—highlighting the broader theme of humanity’s fragile control over nature."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217160142.3.f79422641f91b33f@mg2.substack.com",
+   "newsletter": "We're Not Kidding | Zeteo",
+   "pub": "zeteo",
+   "subject": "EXCLUSIVE: Pakistani Superstar Mahira Khan On Her New Netflix Drama, Which India Just Banned",
+   "date": "2026-12-17T08:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/mahira-khan-pakistan-netflix",
+   "bullets": [
+    "Pakistan’s Mahira Khan, with 20 million social media followers and a YouTube show that has over 1 billion views, discusses her new Netflix drama ‘Jo Bachay Hain Sang Samait Lo’, which India banned as a national security threat.",
+    "She highlights how South Asian film industries can counter Hollywood’s stereotypical villain depictions of Muslims and South Asians, urging creators worldwide to choose responsible subjects.",
+    "The episode also covers Mahira’s first villain role in ‘Mitti De Baway’, her ban from promoting a film with Shah Rukh Khan in India, and her potential return to Bollywood."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217155735.3.1f52344b79dff4b7@mg-d1.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A Proud Boy, a Bodybuilder, and Nine Kilos of Meth",
+   "date": "2026-12-17T07:57-08:00",
+   "url": "https://www.thebulwark.com/p/proud-boy-bodybuilder-nine-kilos-meth-enrique-tarrio-brittain",
+   "bullets": [
+    "Actor and Instagram influencer Landon Brittain, a 6′5″, 310‑lb bodybuilder known as “Landon XXL,” appears in the Netflix/Tubi action‑comedy The Fight Before Christmas, directed by Louise Linton, wife of ex‑Treasury Secretary Steve Mnuchin.",
+    "In June 2026 federal prosecutors charged Brittain with moving large quantities of methamphetamine in Los Angeles, exposing him to a possible ten‑year mandatory minimum if convicted of possession with intent to distribute.",
+    "Former Proud Boys leader and Jan. 6 conspirator Enrique Tarrio is now marketing himself as a pardon‑seeker, offering assistance to celebrities like Brittain to avoid prison."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217143228.3.19e1870431a0d9de@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Who’s Left Holding the Bag When MAGA Collapses?",
+   "date": "2026-12-17T06:32-08:00",
+   "url": "https://www.thebulwark.com/p/whos-left-holding-the-bag-when-maga-collapses-vance-plutocrat-populist-trump-epstein-veto-lutnick-chips-zhao-corruption",
+   "bullets": [
+    "Trump praised Putin at the G20, vetoed the Epstein Files Transparency Act II and faced an imminent House override, while his admin defended NVIDIA chip sales to China.",
+    "Mona Charen attacks JD Vance’s populist economics, noting real median wages rose in the 1990s and post‑2014 despite trade deficits, and blames Trump tariffs, immigration crackdowns, and cuts to health subsidies and SNAP for hurting working Americans.",
+    "The newsletter promotes a live discussion of the House vote on the Epstein veto and a Bulwark Book Club talk on the book ‘T: The Story of Testosterone.’"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217121921.3.0d56074c8666b8bd@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "BREAKING: Epstein Files Release Vetoed by Trump",
+   "date": "2026-12-17T04:19-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/breaking-epstein-files-release-vetoed",
+   "bullets": [
+    "Donald Trump vetoed the Epstein Files Transparency Act II on Dec 17, 2026, claiming the records are “yesterday’s news” and a Democratic diversion, and the House is moving to override the veto.",
+    "The newsletter documents a pattern of DOJ court filings in 2024‑2026 that echo Trump’s all‑caps, hyperbolic language, suggesting direct White House influence or dictation over legal documents.",
+    "It also notes Commerce Secretary Howard Lutnick’s upcoming testimony on the Nvidia scandal and warns that such politicized DOJ actions signal deep democratic backsliding under Trump’s second administration."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217113112.3.d4e4d02c5e9a370d@mg-d1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Democrats Need Clean-Hands Rules for Family Members",
+   "date": "2026-12-17T03:31-08:00",
+   "url": "https://paulkrugman.substack.com/p/democrats-need-clean-hands-rules",
+   "bullets": [
+    "Commerce Secretary Howard Lutnick, former Cantor Fitzgerald head, allegedly blocked investigations into NVIDIA's illegal chip exports to China and has ties to crypto firm Tether used for sanctions evasion.",
+    "Democrats face nepotism concerns: Sen. Gillibrand's 22-year-old son raised $30 million for a crypto‑linked finance firm, and Sen. Schumer's daughter lobbies for Amazon against labor regulations.",
+    "Krugman argues Democrats must adopt strict ethics rules on family members to maintain credibility while targeting Trump‑era corruption."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217100209.3.643bebb895635a52@mg-d1.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Collateral Damage",
+   "date": "2026-12-17T02:02-08:00",
+   "url": "https://open.substack.com/pub/doomberg/p/collateral-damage",
+   "bullets": [
+    "By end‑2025 QatarEnergy’s LNG export capacity topped 10 Bcf/d and aimed to boost to 19 Bcf/d by 2030, with the first new train of North Field East slated for mid‑2026.",
+    "The US‑Israel war on Iran crippled Ras Laffan, halting most LNG shipments, forcing force majeure on contracts, and delaying expansion while US Gulf‑Coast exporters surged ahead."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4905,83 +5044,14 @@
     "The New Christian Right’s inaugural “Christ Is King: America After Trump” conference in Irving, Texas featured far‑right pastor Joel Webbon calling for Christian deference, mass deportations, anti‑interracial marriage, and anti‑Zionist rhetoric, framing the midterm GOP losses as divine judgment against Trump.”,"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261116180930.3.7983f8d5b8a7a4e1@mg-d1.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The FAFO Era Begins With Jensen Huang",
-   "date": "2026-11-16T10:09-08:00",
-   "url": "https://www.thebulwark.com/p/new-fafo-era-begins-with-jensen-huang-donald-trump-deadwood",
-   "bullets": [
-    "Jensen Huang’s alleged ties to a Chinese spy, known to President Trump, have sparked a criminal investigation that could implicate Nvidia, once the world’s most valuable company, and the White House.",
-    "The fallout is framed as a catalyst for the Democrats’ midterm win, signaling the end of a two-year period when Washington and Silicon Valley felt the rule of law was eroding.",
-    "Analysts suggest the scandal will force pleas for pardons or lead to prosecutions, marking the close of Trump’s so‑called \"Deadwood\" era."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116162906.3.593dce9641abed34@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Are Tech Billionaires Finally About to Face Accountability? Kara Swisher on the Blue Tsunami and Big Tech",
-   "date": "2026-11-16T08:29-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/after-the-blue-tsunami-are-tech-billionaires",
-   "bullets": [
-    "Kara Swisher argues that the Democratic midterm sweep creates political pressure to hold tech billionaires—especially Nvidia’s Jensen Huang and Elon Musk—accountable for Trump ties and unchecked AI power.",
-    "She details Huang’s recent scandal over alleged data‑center subsidies and Musk’s alleged government interference, warning that concentrated tech influence threatens oversight and democratic norms.",
-    "The 38‑minute live interview also covers AI’s future, data‑center debates, media shifts, and predicts where the MAGA‑aligned billionaire class may retreat after the blue wave."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116142746.3.2d8436325e18282f@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Big Bird and His Merry Band of Turds Flies Off to China",
-   "date": "2026-11-16T06:27-08:00",
-   "url": "https://www.thebulwark.com/p/big-bird-and-his-merry-band-of-turds-flies-off-to-china-trump-putin-xi-ai-nvidia-jensen-huang",
-   "bullets": [
-    "President Trump departs for a four‑day Asia tour, attending the ASEAN summit in the Philippines, a Quad meeting, and a three‑way APEC summit in Shenzhen with Xi Jinping and Vladimir Putin, prompting the authors to warn Congress to assert its constitutional powers over foreign policy and national security.",
-    "The newsletter condemns Trump’s AI‑driven social‑media posts, highlighting a fabricated AI‑generated image of Trump comforting DHS Secretary Markwayne Mullin’s son and an AI clip of soldiers praying, arguing the president’s growing AI addiction signals dangerous psychosis."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116121914.3.218699a19035445a@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Chris Van Hollen Can Take Down Schumer – Who Definitely Didn’t ‘Win the World Series’",
-   "date": "2026-11-16T04:19-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/chris-van-hollen-can-take-down-schumer",
-   "bullets": [
-    "Maryland Senator Chris Van Hollen announced a challenge to Senate Majority Leader Chuck Schumer, arguing the 2026 midterms showed voters want progressive change over Schumer’s centrist leadership.",
-    "Van Hollen, a former DSCC chair, told ABC’s ‘This Week’ that the election was a grassroots backlash against a ‘lawless president,’ not a party‑engineered victory.",
-    "Republican Transportation Secretary Sean Duffy faced criticism after outdated air‑traffic control equipment caused a nationwide FAA ground stop, intensifying scrutiny of the Trump administration’s handling of travel safety."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116112943.3.235d0e011753ff9a@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Republican Ideology Ruined Your Weekend",
-   "date": "2026-11-16T03:29-08:00",
-   "url": "https://paulkrugman.substack.com/p/republican-ideology-ruined-your-weekend",
-   "bullets": [
-    "A failed router upgrade in Arkansas and a radar issue in Texas caused a nationwide air‑traffic shutdown, exposing the FAA’s underfunded, decades‑old system that the GAO warned in May 2025 was a rushed modernization effort likely to fail.",
-    "Republican opposition to federal investment, exemplified by Rep. Sean Duffy’s 2019 vote against FAA funding and his later role as Trump’s Transportation Secretary, left the FAA under‑resourced, despite a $25 billion allocation in the 2021 Bipartisan Infrastructure Law that Trump promptly paused.",
-    "Krugman argues that chronic under‑investment and staffing cuts—accelerated after the 2010 Republican House takeover and furthered by Musk‑linked “DOGE” reforms that slashed IRS auditors and cut 13% of the federal workforce—have left critical agencies like the FAA vulnerable to catastrophic failures."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 89,
-  "total": 365
+  "shown": 90,
+  "total": 370
  },
  "brief_status": {
-  "tried": "2026-12-16T19:21-08:00",
+  "tried": "2026-12-17T11:08-08:00",
   "ok": true
  }
 }
