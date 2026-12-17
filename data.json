@@ -1,20 +1,17 @@
 {
- "updated": "2026-12-16T14:16-08:00",
+ "updated": "2026-12-16T19:21-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump‑led G20 summit exposed deepening ties with authoritarian regimes and sparked a cascade of scandals—from the Nvidia clearance controversy to JD Vance’s awkward donor‑courtship—highlighted by The Bulwark and Paul Krugman.",
-   "Marco Rubio’s surprising surge in Republican primary polls signals a potential realignment of the GOP, positioning him as a centrist ‘wolf warrior’ against Trump’s lingering influence (The Bulwark, Sarah Longwell).",
-   "The U.S. war on Iran’s Minab school continues to fuel a historic rise in conscientious‑objector applications and calls for accountability, as reported by Zeteo and First Draft.",
-   "Right‑wing media’s demonization of Islam intensified after a neo‑Nazi mosque attack, with MAGA commentators blaming Muslims rather than condemning white nationalism (Zeteo).",
-   "Public‑health officials warn of a multi‑virus resurgence—measles, Covid‑19 PJ.2.1 variant, and norovirus—driving hospitalizations and underscoring gaps in pandemic preparedness (Your Local Epidemiologist).",
-   "Europe’s energy transition woes and Germany’s nuclear shutdown have pushed electricity costs sky‑high for consumers and industry, a crisis detailed by Brian Gitt."
+   "The Supreme Court’s procedural review of the E. Jean Carroll case keeps Trump’s sexual‑abuse verdict alive while his allies push foreign‑policy alliances at the G‑20, highlighting a dual legal‑political battle for the former president (The Bulwark).",
+   "Democrats are racing to dismantle the filibuster and launch an Oprah‑style storytelling campaign to translate policy wins into voter‑visible savings, a strategy aimed at cementing their 2027 Senate majority (The Bulwark, Here Be Dragons).",
+   "Republican primary dynamics are shifting dramatically as Marco Rubio surges ahead of JD Vance and Trump‑aligned candidates, while the Freedom Caucus wields outsized influence despite its small size (The Bulwark).",
+   "Right‑wing media’s demonization of Muslims intensifies after a neo‑Nazi mosque attack, and congressional accountability for the Iran school strike remains stalled, underscoring growing extremist rhetoric and war‑fatigue (Zeteo, The Bulwark).",
+   "Public health alerts warn of rising measles, a new Covid‑19 variant, and norovirus spikes, adding a domestic crisis layer to the already volatile political landscape (Your Local Epidemiologist)."
   ],
   "by": "groq",
   "ids": [
-   "20261213230130.3.eeb85a7294f725e6@mg-d0.substack.com",
-   "20261214012931.3.f6c7d4226298faa7@mg2.substack.com",
    "20261214033043.3.4690917a3d5bc14a@mg-d0.substack.com",
    "20261214113057.3.b657064f57254355@mg2.substack.com",
    "20261214122045.3.c6dbf854a22cc88f@mg-d0.substack.com",
@@ -50,12 +47,41 @@
    "20261216160634.3.6739d852f2cff6e5@mg-d0.substack.com",
    "20261216170225.3.771c851b8ca09d9c@mg-d0.substack.com",
    "20261216172458.3.73f3180c6d6d9450@mg2.substack.com",
-   "20261216210116.3.f86007e00b24f443@mg2.substack.com"
+   "20261216210116.3.f86007e00b24f443@mg2.substack.com",
+   "20261217000142.3.b8ed99644d48f705@mg-d1.substack.com",
+   "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com"
   ],
-  "updated": "2026-12-16T14:16-08:00",
+  "updated": "2026-12-16T19:21-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "SCOTUS Just Put Trump’s Sexual Abuse Scandal Back in the Spotlight",
+   "date": "2026-12-16T18:30-08:00",
+   "url": "https://www.thebulwark.com/p/george-conway-rips-the-supreme-courts",
+   "bullets": [
+    "George Conway explains the Supreme Court is reviewing a procedural issue—whether the Justice Department can replace Trump as defendant under the Westfall Act—in his $83.3 million E. Jean Carroll defamation case.",
+    "He notes the review does not overturn the jury’s finding that Trump sexually abused Carroll and is unrelated to presidential immunity, so it likely won’t help Trump avoid the verdict."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217000142.3.b8ed99644d48f705@mg-d1.substack.com",
+   "newsletter": "Lauren Egan - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Democrats Need to Flip the Filibuster Inside Out. Here’s How.",
+   "date": "2026-12-16T16:01-08:00",
+   "url": "https://www.thebulwark.com/p/democrats-senate-filibuster-reform",
+   "bullets": [
+    "Obama told Ezra Klein the filibuster isn’t constitutional and was historically rare, urging Democrats to eliminate it as they gain a 56‑seat Senate majority in 2027.",
+    "The Senate’s filibuster evolved from a costly, speech‑based tactic to a “silent” rule after 1972, dropping cloture from two‑thirds to 60 votes and contributing to a drop from 1,115 bills passed in 1973‑74 to 475 in 2023‑24.",
+    "Egan argues Democrats should either scrap the filibuster or adopt reforms like “reverse cloture,” since keeping it unchanged leaves them vulnerable to Republican blocks on popular House bills despite their majority."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261216210116.3.f86007e00b24f443@mg2.substack.com",
    "newsletter": "Mehdi Unfiltered",
@@ -4948,28 +4974,14 @@
     "Krugman argues that chronic under‑investment and staffing cuts—accelerated after the 2010 Republican House takeover and furthered by Musk‑linked “DOGE” reforms that slashed IRS auditors and cut 13% of the federal workforce—have left critical agencies like the FAA vulnerable to catastrophic failures."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261116005959.3.6ac64db731871806@mg-d0.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Schumer vs. Van Hollen—The Race Everyone Finds Awkward",
-   "date": "2026-11-15T16:59-08:00",
-   "url": "https://www.thebulwark.com/p/chuck-schumer-vs-chris-van-hollen-senate-leader-leadership-race-everyone-awkward-uncomfortable",
-   "bullets": [
-    "Maryland Sen. Chris Van Hollen announced a challenge to New York Sen. Chuck Schumer for Senate majority leader at the Democratic “What’s Next” conference in Denver, exposing a long‑standing generational and philosophical rift within the party.",
-    "Delaware Sen. Chris Coons, after tweeting that Americans want change, gave a vague response in Denver, urging a “robust and constructive conversation” on leadership without linking it to policy issues like tariffs or gas prices.",
-    "The conference, meant to celebrate Democrats’ midterm gains and plan for 2028, turned into a tense family‑therapy session as the leadership battle highlighted internal discord despite the party’s recent triumph."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 90,
-  "total": 364
+  "shown": 89,
+  "total": 365
  },
  "brief_status": {
-  "tried": "2026-12-16T14:16-08:00",
+  "tried": "2026-12-16T19:21-08:00",
   "ok": true
  }
 }
