@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:31-08:00",
+ "updated": "2026-12-18T11:04-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -59,6 +59,102 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261218171521.3.5c32ca601735ebc4@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "If 2026 Was the Year People Woke Up to AI, Will 2027 Be the Year We Rein It In?",
+   "date": "2026-12-18T09:15-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/ai-artificial-intelligence-2026-expectations-2027",
+   "bullets": [
+    "In 2026, AI was implicated in high‑profile events such as Venezuela’s presidential kidnapping, the ‘Hot Swarm Summer’ crisis, and the Jensengate scandal, while the U.S. saw its first AI election loss in November.",
+    "The 2027 outlook predicts accelerated regulation, with California likely leading a state‑level clampdown, but federal leaders—Trump and Democrats—remain reluctant to pause development, prompting calls for AI freezes from figures like Peggy Noonan, Governor Maura Healey, Senator Elissa Slotkin, and unions such as the AFT and SEIU.",
+    "European leaders, including Ursula von der Leyen, urged a “pace the frontier” approach, and G20 heads like UK’s Andy Burnham and Finland’s Alexander Stubb warned of imminent AI catastrophe, signaling a growing international push for guardrails."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218171529.3.31025c0ccb0ca0c9@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Marco: The Way of the Wolf Warrior",
+   "date": "2026-12-18T09:15-08:00",
+   "url": "https://www.thebulwark.com/p/marco-rubio-2028-way-of-the-wolf-warrior",
+   "bullets": [
+    "Marco Rubio’s political rise—from 1999 Florida House runs to 2024 Secretary of State—shows a pattern of strategic ambition, surviving setbacks and positioning himself as a viable GOP alternative to Trump.",
+    "Rubio’s 2016 presidential bid, brief withdrawal, and return to the Senate illustrate his willingness to reverse pledges for political gain, while his 2020–2021 statements on Trump’s election loss and January 6 highlight a nuanced stance on party unity and accountability."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218143507.3.ce2e83839fc913c7@mg2.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The End of Trumpism Will Be Ugly",
+   "date": "2026-12-18T06:35-08:00",
+   "url": "https://www.thebulwark.com/p/the-end-of-trumpism-will-be-ugly-lutnick-testimony-nvidia-chips-scandal-bessent",
+   "bullets": [
+    "The Senate’s rejection of Eric Ueland’s GAO nomination shows Republicans are increasingly willing to block Trump‑favored appointments, signaling a shift against Trump’s attempt to shield allies and weaken Congress.",
+    "Trump’s political power is eroding: midterm losses, the China Chips scandal, and his veto of the Epstein files bill have weakened his influence, while the GOP shows signs of distancing from Trumpism.",
+    "Despite this, Trump is doubling down on authoritarianism, appointing Stephen Miller as chief of staff and pushing a hostile agenda that threatens domestic stability and the international order, creating a bleak two‑year outlook for the administration."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218120627.3.f771bd4e9111e7e7@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "😖 Trump Smears Epstein Survivors, Blurting Out What His White House Tries to Hide",
+   "date": "2026-12-18T04:06-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-smears-epstein-survivors-blurting",
+   "bullets": [
+    "In August 2025 the author reported that Trump privately dismissed Epstein victims as “Democrats,” a claim the White House denied, but on Dec 17 2026 Trump publicly said alleged victims refused to testify, echoing the earlier smear.",
+    "Republican lawmakers Tim Burchett and Ralph Norman publicly condemned Trump’s comment, calling it beyond the pale and expressing personal outrage.",
+    "The article frames Trump’s statement as part of a broader, ongoing effort by his administration to undermine accountability for the Epstein scandal, contradicting the White House’s long‑standing denial."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218113055.3.277f3abe97fed66c@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "A Reckoning on Pennsylvania Avenue",
+   "date": "2026-12-18T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/a-reckoning-on-pennsylvania-avenue",
+   "bullets": [
+    "The House overrode Trump’s veto of the Epstein Transparency Act 2 by a 415‑5 vote and the Senate followed with a 98‑1 vote, forcing the DOJ to release hidden Epstein files.",
+    "Republican senators, exemplified by Tim Scott’s criticism of Commerce Secretary Howard Lutnick’s testimony, showed bipartisan willingness to confront Trump‑aligned officials, signaling a break from past deference.",
+    "Trump’s attempt to install Eric Ueland as GAO head was blocked when Senate Majority Leader John Thune omitted the nomination, further indicating the erosion of Trump’s influence after the November midterm losses."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218113055.3.69eb269332e73b4f@mg-d0.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "Do I need a MMR vaccine?",
+   "date": "2026-12-18T03:30-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/do-i-need-a-mmr-vaccine",
+   "bullets": [
+    "Most adults do not need another MMR dose; only a small subset—based on birth year, prior vaccination, occupation, and vaccine type—should consider it, and lacking records, getting a dose is low‑risk.",
+    "Pregnant women cannot receive MMR (live vaccine) and should verify immunity via rubella testing or measles titers; if unvaccinated, wait four weeks after MMR before conceiving.",
+    "The AAP now advises a single early MMR dose for infants 6‑11 months traveling to outbreak areas, though early vaccination may reduce long‑term antibody levels, especially if given before nine months."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218030100.3.fa4f9f2288e06e22@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Mehdi Debunks Israeli Propaganda on Stephen A. Smith’s Show",
+   "date": "2026-12-17T19:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/mehdi-debunks-israeli-propaganda",
+   "bullets": [
+    "Mehdi appeared on Stephen A. Smith’s ‘Straight Shooter’ to argue that Israel, not the Palestinians, is the occupier and that Israel’s Gaza war crimes constitute genocide, especially under the new Gadi Eisenkot government, which he calls only slightly less hawkish than Netanyahu’s.",
+    "The hour‑long interview covered the October 7 attacks’ origins, Netanyahu’s manipulation of Donald Trump against Iran, the weaponisation of antisemitism by pro‑Israel groups in the U.S., and warned that the Democratic Party’s stance on the conflict will hurt them in the 2028 primaries while dangerous Republican presidential candidates loom."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261218000120.3.b266623940b34286@mg-d1.substack.com",
    "newsletter": "Catherine Rampell - The Bulwark",
@@ -4953,108 +5049,15 @@
     "Sen. Chuck Grassley (R‑Iowa) will not resign his seat during the lame‑duck period and has not yet decided whether to run for re‑election in 2028, keeping his 45‑year Senate tenure potentially ongoing."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261117180833.3.73cbb56b5e9a7c00@mg-d1.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Axis of Evil Got an Upgrade",
-   "date": "2026-11-17T10:08-08:00",
-   "url": "https://www.thebulwark.com/p/the-axis-of-evil-got-an-upgrade",
-   "bullets": [
-    "George W. Bush coined the 2002 “Axis of Evil” to label Iran, Iraq, and North Korea, arguing illiberal regimes unite against liberalism, though the trio never truly collaborated; by 2012 a new axis emerged with Russia, China, and Iran.",
-    "In 2026, the author claims Putin and Xi have effectively incorporated Trump’s America into this axis—asserting Russia and China managed to co-opt the U.S. while retaining ties to Iran, framing it as a geopolitical coup.",
-    "The piece critiques this narrative, suggesting the U.S. is at war with Iran yet allegedly supports it, and questions the plausibility of such a coalition forming under current U.S. leadership."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117160351.3.c94b5357e8141369@mg2.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "This Ex-Republican Professor Flipped a Trump Seat Blue – and He Wants to End Aid to Israel",
-   "date": "2026-11-17T08:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/don-leonard-israel-jeffries",
-   "bullets": [
-    "Incoming Democrat Don Leonard, a former Ohio Republican activist, flipped a red House seat blue in the 2026 midterms and now calls the U.S. in crisis, demanding Jeffries end Citizens United, dark money, and all aid to Israel by 2028.",
-    "Leonard, who cites his childhood Holocaust education, opposes Israel’s “Gaza genocide” and wants to replace ICE, but he does not self‑identify as a progressive and faces backlash from senior Democrats for refusing to support Jeffries as Speaker."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117151951.3.66ba46ae22faeff2@mg-d1.substack.com",
-   "newsletter": "Brian Gitt",
-   "pub": "nuclearprosperity",
-   "subject": "The Serpent and the Atom",
-   "date": "2026-11-17T07:19-08:00",
-   "url": "https://nuclearprosperity.substack.com/p/the-serpent-and-the-atom",
-   "bullets": [
-    "The article argues that fear of nuclear power mirrors ancient myths where the feared object (snakes, atoms) becomes a source of healing when understood and harnessed, citing bronze serpent, Asclepius, antivenom, and controlled fission as examples.",
-    "It claims nuclear energy is as safe as wind and solar, with waste that can be recycled to recover ~95% of its original energy, and that abandoning nuclear after Fukushima led Germany to replace output with coal and imports, increasing risk.",
-    "The author urges policy reforms that balance safety with cost, investor confidence, and community trust to enable nuclear plants to meet rising energy demands for prosperity without retreating into fear."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117142758.3.e6756496ad789cab@mg2.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Can’t Even Make the Planes Run On Time",
-   "date": "2026-11-17T06:27-08:00",
-   "url": "https://www.thebulwark.com/p/trump-cant-even-make-the-planes-run-on-time-faa-atc-duffy-ai-congress-ukraine-russia-china",
-   "bullets": [
-    "Trump landed in the Philippines for a four‑day Asia trip that will include summits with Putin and Xi, yet he dismisses Ukraine as a non‑issue for the meetings.",
-    "Air traffic control outages stem from decades‑old, obsolete infrastructure; Transportation Secretary Sean Duffy has sought $12.5 billion in 2025’s One Big Beautiful Bill and now demands an additional $50 billion, blaming Democrats for delays.",
-    "Trump’s administration has prioritized high‑profile culture‑war projects over routine maintenance, leaving ATC modernization stalled despite bipartisan potential, while his rhetoric downplays Russia’s ongoing war in Ukraine."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117123140.3.af19587c82f4f92b@mg-d0.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Tell us how to make YLE better!",
-   "date": "2026-11-17T04:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/tell-us-how-to-make-yle-better",
-   "bullets": [
-    "The newsletter asks readers to complete a 2026 end‑of‑year survey (under 10 minutes) that will shape YLE’s 2027 content, topics, and formats.",
-    "YL​E reaches over 475,000 people in 132+ countries and relies on community feedback to guide its public‑health reporting."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117120446.3.b882a87973275d4b@mg2.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "No One Likes Chuck Schumer Outside DC. Does That Matter?",
-   "date": "2026-11-17T04:04-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/no-one-likes-chuck-schumer-outside",
-   "bullets": [
-    "Data for Progress poll shows 56% of Democrats and leaning independents want Senate Democrats to pick a new leader, with a plurality favoring Chris Van Hollen over Chuck Schumer.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117113132.3.f7afa66de138436a@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Trump Administration Has DOGEd the IRS, Too",
-   "date": "2026-11-17T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-trump-administration-has-doged",
-   "bullets": [
-    "The Trump administration cut IRS IT staff by 40% and removed 80% of senior tech leadership, halting Biden-era modernization and relying on AI and firms like Palantir.",
-    "The IRS still runs on 1960s COBOL and assembly code, and the last official tax‑gap estimate was $606 billion in 2022—over 2% of GDP and roughly a third of the deficit.",
-    "Krugman argues Democrats must restore IRS funding and genuine modernization after a 2028 win to close the tax gap, reduce the deficit, and fund their affordability agenda."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 89,
+  "shown": 85,
   "total": 370
  },
  "brief_status": {
-  "tried": "2026-12-17T18:31-08:00",
-  "ok": true
+  "tried": "2026-12-18T11:04-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
