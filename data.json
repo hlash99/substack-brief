@@ -1,21 +1,18 @@
 {
- "updated": "2026-12-17T11:08-08:00",
+ "updated": "2026-12-17T18:31-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s last‑minute veto of the Epstein Files Transparency Act II on Dec. 17, 2026—despite a 100‑percent Senate vote—was a strategic delay that Congress quickly overrode, exposing the administration’s willingness to sacrifice accountability for political survival (The Bulwark, The Message Box, First Draft).",
-   "The GOP’s internal power shift is evident: JD Vance’s 2028 bid hinges on maintaining Trump’s endorsement while Marco Rubio gains traction among voters tired of Trump, signaling a realignment of the party’s base (The Bulwark, Zeteo).",
-   "Nvidia’s alleged illegal chip exports to China and the Trump‑era Commerce Secretary Howard Lutnick’s opaque dealings have sparked fresh investigations, raising questions about executive influence over tech policy (Paul Krugman, The Bulwark).",
-   "The U.S. war on Iran, marked by the Minab school strike that killed 120 children, remains shrouded in secrecy as Congress struggles to demand accountability from the Pentagon (Zeteo, The Bulwark).",
-   "Covid‑19 and other respiratory viruses are resurging nationwide, with wastewater levels of the PJ.2.1 variant spiking and measles cases climbing, prompting public health officials to warn of a potential new pandemic wave (Your Local Epidemiologist).",
-   "The global LNG market faces disruption as QatarEnergy’s expansion stalls due to the US‑Israel war on Iran, forcing Gulf‑Coast exporters to accelerate their own growth plans amid shifting supply dynamics (Doomberg)."
+   "The House and Senate just overrode Donald Trump’s veto of the Epstein Files Transparency Act, marking a rare defeat for the president and a bipartisan win for accountability (The Bulwark, Zeteo).",
+   "Commerce Secretary Howard Lutnick’s testimony revealed a tangled web of Trump‑era officials blocking investigations into Nvidia’s illegal chip exports to China, raising fresh concerns about U.S. tech policy (The Bulwark, Paul Krugman).",
+   "The U.S. war on Iran has left 120 children dead in a school strike, yet the Pentagon has not released an investigation, prompting bipartisan calls for accountability (Zeteo).",
+   "Covid‑19 is resurging with a new PJ.2.1 variant, while measles and norovirus cases spike, signaling a return to pre‑pandemic disease pressures (Your Local Epidemiologist).",
+   "The G20 summit saw Trump’s controversial remarks and a deepening alliance with Russia, while Republicans like JD Vance and Marco Rubio navigate the fallout and seek to distance themselves from Trump’s brand (Bill Kristol & Andrew Egger).",
+   "A surge in conscientious‑objector applications to the U.S. Air Force follows the Minab school strike, reflecting growing dissent over the war in Iran and a broader shift in public sentiment toward military engagement (First Draft | Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261214211126.3.c6ee792b21444e49@mg-d1.substack.com",
-   "20261215010133.3.59748da2dc34c690@mg-d0.substack.com",
-   "20261215013620.3.fa0605bf5a6b4483@mg-d1.substack.com",
    "20261215033034.3.c525808ee2be3bfe@mg-d0.substack.com",
    "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com",
    "20261215113328.3.f3cc2eed64493c93@mg2.substack.com",
@@ -52,12 +49,70 @@
    "20261217174829.3.0467cf91653d3640@mg2.substack.com",
    "20261217175915.3.4e835df444daeeed@mg-d1.substack.com",
    "20261217180152.3.8088b119d6a76b38@mg-d1.substack.com",
-   "20261217183639.3.40220e4617b153bb.h5w23pmv@mg1.substack.com"
+   "20261217183639.3.40220e4617b153bb.h5w23pmv@mg1.substack.com",
+   "20261217203143.3.538e42f2105cfb2e@mg2.substack.com",
+   "20261217203508.3.55f8da66c8773a0f@mg2.substack.com",
+   "20261217233038.3.8beabaffedf25945@mg-d0.substack.com",
+   "20261218000120.3.b266623940b34286@mg-d1.substack.com"
   ],
-  "updated": "2026-12-17T11:08-08:00",
+  "updated": "2026-12-17T18:31-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261218000120.3.b266623940b34286@mg-d1.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Howard Lutnick Throws the Entire Trump Cabinet Under the Bus (w/ Sam Stein)",
+   "date": "2026-12-17T16:01-08:00",
+   "url": "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire",
+   "bullets": [
+    "In a combative Senate hearing, Commerce Secretary Howard Lutnick blamed Treasury, State, Justice, and the Biden administration for the Nvidia chip export scandal, while implicating Trump’s personal intervention in chip sales to the UAE, linked to the Trump family’s crypto venture.",
+    "Lutnick’s testimony introduced fresh concerns about U.S. policy on advanced chip exports to China and revealed his financial ties to Nvidia, prompting Elizabeth Warren to demand accountability for the scandal."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217233038.3.8beabaffedf25945@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "My Father, Alex Odeh, Was Murdered 41 Years Ago. We’re Still Waiting for Justice",
+   "date": "2026-12-17T15:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/my-father-alex-odeh-was-murdered",
+   "bullets": [
+    "On Oct. 11, 1985, ADC West Coast director Alex Odeh was killed by a pipe bomb; the FBI later linked the murder to the Jewish Defense League and identified four suspects, one now living near his family in Southern California.",
+    "A new documentary, “Who Killed Alex Odeh,” aims to revive the case and pressure the FBI to reopen the investigation, after decades of limited information and no charges.",
+    "The author argues the lack of political will to prosecute the killers reflects broader failures in U.S. rule of law when foreign‑linked extremist groups are involved."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217203508.3.55f8da66c8773a0f@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Trump’s Epstein and Nvidia Cover-Ups Just Imploded Simultaneously",
+   "date": "2026-12-17T12:35-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-epstein-nvidia-cover-ups-implode",
+   "bullets": [
+    "Trump vetoed the Epstein Files Transparency Act II, but the House overrode it 415‑5 and the Senate 98‑1, ending his attempt to block the bill before Democrats take Congress in January",
+    "The simultaneous override exposed Trump’s effort to conceal the Epstein investigation and a separate Nvidia scandal, prompting Republican lawmakers to publicly rebuke him on live TV"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261217203143.3.538e42f2105cfb2e@mg2.substack.com",
+   "newsletter": "Joe Perticone - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The 119th Congress: Born in Chaos, Dying in Confusion",
+   "date": "2026-12-17T12:31-08:00",
+   "url": "https://www.thebulwark.com/p/119th-congress-born-in-chaos-dying-in-confusion-epstein-transparency-trump-veto-override",
+   "bullets": [
+    "Trump’s veto of the bipartisan Epstein Files Transparency Act II was overridden 415‑5 in the House and 98‑1 in the Senate, marking a rare defeat for the president amid his historically low popularity.",
+    "The vote showed near‑universal legislative support for the bill, with Republicans voting for the override at almost the same rate as Democrats, though they appeared stunned and silent afterward.",
+    "Rep. James Comer (R‑Ky.) admitted the veto was a mistake, reflecting internal GOP unease as the party’s House majority faces the chaotic end of its reign."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261217183639.3.40220e4617b153bb.h5w23pmv@mg1.substack.com",
    "newsletter": "The Bulwark",
@@ -4992,66 +5047,14 @@
     "Krugman argues Democrats must restore IRS funding and genuine modernization after a 2028 win to close the tax gap, reduce the deficit, and fund their affordability agenda."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261117023047.3.e658f6857b02af25@mg2.substack.com",
-   "newsletter": "George Conway - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Grotesque Ballroom Is Already Underway. Can Anyone Still Stop It?",
-   "date": "2026-11-16T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-grotesque-ballroom-is-already",
-   "bullets": [
-    "George Conway and Democracy Defenders Fund co‑founder Norm Eisen say recent court victories have blocked Trump’s attempts to overturn the 2024 election, but his expansive “White House ballroom” scheme remains unchecked.",
-    "They warn a growing Nvidia corruption scandal could further entrench Trump allies, complicating efforts to halt his power consolidation.",
-    "The conversation shifts to the next phase: moving from preventing Trump’s abuses to legally holding his administration accountable."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117011051.3.75c998eabf40ba2c@mg2.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Ex-PragerU Host Sues Over Alleged Racism, Assassination Video",
-   "date": "2026-11-16T17:10-08:00",
-   "url": "https://www.thebulwark.com/p/ex-prageru-host-xaviaer-durousseau-sues-over-alleged-racism-assassination-video-complaint",
-   "bullets": [
-    "Former PragerU influencer Xaviaer DuRousseau, who claimed to generate 80% of the outlet’s social media views, alleges he was subjected to racial slurs by coworkers and fired in July as retaliation for reporting racism and unlawful workplace conditions.",
-    "On November 3, DuRousseau filed a lawsuit against PragerU alleging harassment, a hostile work environment, and retaliation for his complaints, as detailed in an exclusive interview with False Flag."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116230611.3.08e452830a56203a@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "I Am a Palestinian-American. Israeli Soldiers Occupied My Home for Weeks and Trashed It",
-   "date": "2026-11-16T15:06-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/i-am-a-palestinian-american-israeli",
-   "bullets": [
-    "On Oct. 25‑26 2026, Israeli soldiers forcibly entered the author’s Turmus Ayya home, destroyed property, removed security cameras, raised Israeli flags, and used the house as a military barracks for almost three weeks.",
-    "The U.S. Embassy repeatedly told the author to confront the soldiers herself, refusing diplomatic or protective assistance, while the author’s husband was threatened with arrest and tear‑gased when he tried to negotiate on Oct. 31 2026."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261116204317.3.f215349635e2ab22@mg-d1.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "My Weekend With the White Nationalists",
-   "date": "2026-11-16T12:43-08:00",
-   "url": "https://www.thebulwark.com/p/my-weekend-with-the-white-nationalists-nxr-texas-conference",
-   "bullets": [
-    "The New Christian Right’s inaugural “Christ Is King: America After Trump” conference in Irving, Texas featured far‑right pastor Joel Webbon calling for Christian deference, mass deportations, anti‑interracial marriage, and anti‑Zionist rhetoric, framing the midterm GOP losses as divine judgment against Trump.”,"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 90,
+  "shown": 89,
   "total": 370
  },
  "brief_status": {
-  "tried": "2026-12-17T11:08-08:00",
+  "tried": "2026-12-17T18:31-08:00",
   "ok": true
  }
 }
