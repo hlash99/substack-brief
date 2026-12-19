@@ -1,33 +1,18 @@
 {
- "updated": "2026-12-18T11:04-08:00",
+ "updated": "2026-12-18T18:22-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The House and Senate just overrode Donald Trump’s veto of the Epstein Files Transparency Act, marking a rare defeat for the president and a bipartisan win for accountability (The Bulwark, Zeteo).",
-   "Commerce Secretary Howard Lutnick’s testimony revealed a tangled web of Trump‑era officials blocking investigations into Nvidia’s illegal chip exports to China, raising fresh concerns about U.S. tech policy (The Bulwark, Paul Krugman).",
-   "The U.S. war on Iran has left 120 children dead in a school strike, yet the Pentagon has not released an investigation, prompting bipartisan calls for accountability (Zeteo).",
-   "Covid‑19 is resurging with a new PJ.2.1 variant, while measles and norovirus cases spike, signaling a return to pre‑pandemic disease pressures (Your Local Epidemiologist).",
-   "The G20 summit saw Trump’s controversial remarks and a deepening alliance with Russia, while Republicans like JD Vance and Marco Rubio navigate the fallout and seek to distance themselves from Trump’s brand (Bill Kristol & Andrew Egger).",
-   "A surge in conscientious‑objector applications to the U.S. Air Force follows the Minab school strike, reflecting growing dissent over the war in Iran and a broader shift in public sentiment toward military engagement (First Draft | Zeteo)."
+   "Congress overrode President Trump’s veto of the Epstein Files Transparency Act II, forcing the DOJ to release hidden records and signaling a rare bipartisan defeat for the former president (Paul Krugman, The Bulwark, Zeteo).",
+   "Trump’s continued attempts to shield allies—vetoing the transparency bill, defending Nvidia chip sales to China, and praising Putin at the G20—have eroded his political capital and exposed GOP divisions (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
+   "AI is reshaping culture and policy: from Claude‑assisted screenwriting backlash to high‑profile AI‑linked scandals in Venezuela and the U.S., lawmakers are poised to tighten regulation, especially in California (Zeteo, The Bulwark).",
+   "Medicare for All is gaining traction as Rep. Pramila Jayapal proposes a phased rollout that could win bipartisan support, even as she defends a Pentagon defense spend tied to the Iran conflict (Mehdi Unfiltered).",
+   "The LNG sector faces a crisis as U.S.–Israel war halts Ras Laffan exports, forcing Gulf‑Coast shippers to accelerate capacity while QatarEnergy pushes toward 19 Bcf/d by 2030 (Doomberg).",
+   "Public health remains a concern with rising measles and COVID‑19 cases, prompting renewed focus on vaccination strategies and surveillance, especially for vulnerable populations (Your Local Epidemiologist)."
   ],
   "by": "groq",
   "ids": [
-   "20261215033034.3.c525808ee2be3bfe@mg-d0.substack.com",
-   "20261215112937.3.14f5b6588e3cbbfc@mg-d0.substack.com",
-   "20261215113328.3.f3cc2eed64493c93@mg2.substack.com",
-   "20261215120353.3.35e223cc32f80410@mg-d1.substack.com",
-   "20261215124231.3.b4e28aa6a7637dda@mg-d0.substack.com",
-   "20261215142943.3.4704321948c3bd3b@mg-d1.substack.com",
-   "20261215150933.3.5a8d19beb442732f@mg-d0.substack.com",
-   "20261215153106.3.66d9fcd98c0a8dbe@mg2.substack.com",
-   "20261215160206.3.5cbc0ff8233901a9@mg-d0.substack.com",
-   "20261215174056.3.44ea4ee1038551e4@mg2.substack.com",
-   "20261215200409.3.ad0b76ea7acfbb2c@mg2.substack.com",
-   "20261215210119.3.80d6e107a5fc4ca3@mg-d1.substack.com",
-   "20261215233242.3.712881600a7d92ba@mg2.substack.com",
-   "20261216014205.3.ccd1a3491d4f6e0b@mg-d1.substack.com",
-   "20261216020056.3.fe914ccf1f23597a@mg2.substack.com",
    "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com",
    "20261216113058.3.e86113e25bc0d168@mg-d0.substack.com",
    "20261216113113.3.527503bf7b67f339@mg-d1.substack.com",
@@ -53,12 +38,92 @@
    "20261217203143.3.538e42f2105cfb2e@mg2.substack.com",
    "20261217203508.3.55f8da66c8773a0f@mg2.substack.com",
    "20261217233038.3.8beabaffedf25945@mg-d0.substack.com",
-   "20261218000120.3.b266623940b34286@mg-d1.substack.com"
+   "20261218000120.3.b266623940b34286@mg-d1.substack.com",
+   "20261218030100.3.fa4f9f2288e06e22@mg-d1.substack.com",
+   "20261218113055.3.277f3abe97fed66c@mg-d0.substack.com",
+   "20261218113055.3.69eb269332e73b4f@mg-d0.substack.com",
+   "20261218120627.3.f771bd4e9111e7e7@mg-d0.substack.com",
+   "20261218143507.3.ce2e83839fc913c7@mg2.substack.com",
+   "20261218171521.3.5c32ca601735ebc4@mg2.substack.com",
+   "20261218171529.3.31025c0ccb0ca0c9@mg-d1.substack.com",
+   "20261218202300.3.a78c92b8be76b60b@mg2.substack.com",
+   "20261218210712.3.155039c8c2e7781e@mg-d0.substack.com",
+   "20261218223823.3.53d058be62221101@mg2.substack.com",
+   "20261219010122.3.5f6a8289b7dabcb9@mg-d1.substack.com",
+   "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com"
   ],
-  "updated": "2026-12-17T18:31-08:00",
+  "updated": "2026-12-18T18:22-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Jon Favreau: Are They the Epstein Files or the Trump Files?",
+   "date": "2026-12-18T17:27-08:00",
+   "url": "https://open.substack.com/pub/lettersfromleo/p/the-global-capital-of-protestantism",
+   "bullets": [
+    "Justice Department ordered staff to flag all Trump mentions in the Epstein files, yet most of those records remain unseen, prompting Todd Blanche to challenge the new transparency law in court.",
+    "Billionaire Lutnick criticizes Congress for not recognizing his “service” to the country, while Jon Favreau reviews Obama’s 2008 campaign launch and offers advice for 2028 hopefuls.",
+    "Peter Thiel is portrayed as confused about Jesus’ teachings, and a new AI quiz tests how quickly the U.S. should adopt AI technology."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219010122.3.5f6a8289b7dabcb9@mg-d1.substack.com",
+   "newsletter": "This Week in Democracy",
+   "pub": "zeteo",
+   "subject": "This Week in Democracy – Week 100: Trump’s Epstein Veto Epically Fails, and ICE Gears Up for Christmas Surge",
+   "date": "2026-12-18T17:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-100-trumps",
+   "bullets": [
+    "ICE claimed authority to investigate its own agents’ shootings, limiting FBI involvement unless ICE grants permission, per a memo from Homeland Security Secretary Markwayne Mullin.",
+    "President Trump announced he might nominate his wife Melania or daughter Ivanka as UN ambassador, but Ivanka publicly declined, citing family and philanthropic focus.",
+    "ICE is planning a Christmas‑time enforcement surge in Texas, targeting Houston, Austin and San Antonio, while Stephen Miller directed creation of European “Visa Integrity Units” to shift visa decision power from consular officers to DHS agents."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218223823.3.53d058be62221101@mg2.substack.com",
+   "newsletter": "Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Most Wonderful Time of the Year",
+   "date": "2026-12-18T14:38-08:00",
+   "url": "https://www.thebulwark.com/p/the-most-wonderful-time-of-the-year",
+   "bullets": [
+    "JVL claims that “bad things happening to bad people” defines his Christmas, while the newsletter teases a longer discussion behind the Bulwark+ paywall, offering a free first month.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218210712.3.155039c8c2e7781e@mg-d0.substack.com",
+   "newsletter": "Mehdi Unfiltered",
+   "pub": "zeteo",
+   "subject": "Medicare for All: Pramila Jayapal Has a Plan",
+   "date": "2026-12-18T13:07-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/medicare-for-all-pramila-jayapal",
+   "bullets": [
+    "Rep. Pramila Jayapal, lead sponsor of the House Medicare for All Act, proposes a first‑year transition covering ages 55+, all children under 19, and adding dental, vision and hearing benefits, a compromise she says even Speaker‑designate Hakeem Jeffries can support.",
+    "Jayapal defends her vote to fund the Pentagon despite its role in the Iran conflict and outlines plans to investigate ICE, including potential subpoenas, during the 2027 Democratic agenda discussion.",
+    "The 35‑minute interview also touches on whether AOC should run for president, the stance of Democrats on Israel’s Eisenkot government, and Jayapal’s historic role as the first immigrant chair of the House Judiciary Immigration Subcommittee."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261218202300.3.a78c92b8be76b60b@mg2.substack.com",
+   "newsletter": "Sonny Bunch - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Normie Revolt Against AI in Movies",
+   "date": "2026-12-18T12:23-08:00",
+   "url": "https://www.thebulwark.com/p/normie-revolt-against-ai-in-movies-dunesday-doomsday-dune",
+   "bullets": [
+    "Joe Carnahan revealed he used the Claude AI as a research assistant to draft Bad Boys 5 in three‑and‑a‑half weeks, sparking widespread backlash with headlines demanding zero AI in scriptwriting.",
+    "Gallup polling in 2026 shows 38% of Gen Z say AI hurts their ability to generate ideas and 42% say it harms careful thinking, while Pew found 55% of adults under 30 are more concerned than excited about AI.",
+    "The author notes AI‑generated films like Gods Don’t Give Gifts face little outrage, but AI’s role in mainstream projects such as Bad Boys 5 triggers stronger fear, reflecting a growing cultural anti‑AI sentiment."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261218171521.3.5c32ca601735ebc4@mg2.substack.com",
    "newsletter": "Zeteo",
@@ -4981,74 +5046,6 @@
     "Sen. Chris Van Hollen says Democrats will target what he calls the most corrupt U.S. administration, push for ICE funding and an Iran war, while challenging Schumer’s leadership in the Senate caucus.”,"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261118012034.3.23d03596744e8387@mg-d0.substack.com",
-   "newsletter": "Tim, Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Everything Is Breaking, and Trump Has No Idea What to Do",
-   "date": "2026-11-17T17:20-08:00",
-   "url": "https://www.thebulwark.com/p/pete-hegseth-fired-the-people-who",
-   "bullets": [
-    "Tim, JVL, and Sarah argue the Trump administration has jeopardized national security by courting foreign dictators aiding Iran’s attacks on U.S. troops and firing Pentagon officers who warned about Iranian drone threats, calling for Benghazi‑style hearings.",
-    "They claim the administration blames “trans‑sports‑obsessed Democrats” for airline outages while offering no explanation for broader failures at Microsoft, banks, the NSA, and Apple, and note Tim’s interview with Sen. Chris Van Hollen on the Senate leadership race."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118005545.3.3b84af858f19c514@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "The 2028 Dem Primary Is Waiting on AOC: ‘We’re Just All on Pause’",
-   "date": "2026-11-17T16:55-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/aoc-2028-dem-primary-is-waiting-on",
-   "bullets": [
-    "Democratic strategists are holding off on 2028 presidential plans, waiting to see if Alexandria Ocasio‑Cortez will run, after her role in the 2026 midterm surge for Democrats.",
-    "Thousands of activists nationwide have mobilized to push AOC’s candidacy, despite some left‑wing concerns about her electability and strategic fit.",
-    "Republicans are reportedly uneasy, noting that the 2026 midterm results, which Ocasio‑Cortez helped shape, make a presidential run by her seem plausible rather than a moonshot."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117224333.3.2bc4a9fc4a7f320e@mg2.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Scaramucci Warns Republicans That Trump Is Coming for Them Next",
-   "date": "2026-11-17T14:43-08:00",
-   "url": "https://www.thebulwark.com/p/scaramucci-warns-republicans-that",
-   "bullets": [
-    "Trump defended Nvidia’s ousted CEO because he has personal financial stakes in the company, a link the newsletter traces through stock holdings and past donations.",
-    "The piece details a growing feud between hedge‑fund manager Scott Bessent and penny‑stock mogul Howard Lutnick, highlighting how their rivalry could affect market stability and national security.",
-    "Former Trump aide Anthony Scaramucci warns that Trump’s recent actions—targeting JD Vance and threatening party leaders—signal a plan to dismantle the Republican Party from within."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117210144.3.8f9535b1201ba26b@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "What Compromised Trump on Nvidia?",
-   "date": "2026-11-17T13:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/what-compromised-trump-on-nvidia",
-   "bullets": [
-    "Donald Trump’s early demand for “Roy Cohn” reflects his adoption of Cohn’s ruthless, self‑interested political style, which Trump has carried into his decade‑long presidency.",
-    "Cohn’s legacy of prioritizing power over morality underpins Trump’s approach to governance and explains the administration’s involvement in the scandal linking Nvidia CEO Jensen Huang to a suspected Chinese spy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261117202218.3.1bfb47547c7ccd3b@mg-d0.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The First Fight of the New Senate Is Already Here",
-   "date": "2026-11-17T12:22-08:00",
-   "url": "https://www.thebulwark.com/p/the-first-fight-of-the-new-senate-already-here-democrats-shutdown-iran",
-   "bullets": [
-    "Senate Democrats are using the December 11 funding deadline to pressure Republicans into stripping Iran‑war money from a spending bill, leveraging their 53‑vote majority to force concessions before the 120th Congress convenes in January.",
-    "Senators Ron Wyden, Andy Kim, Peter Welch, and Jack Reed all say they want the war over and would oppose funding it, but none have committed to a shutdown; the debate over leadership—Van Hollen challenging Schumer—adds another layer to the funding fight.",
-    "Sen. Chuck Grassley (R‑Iowa) will not resign his seat during the lame‑duck period and has not yet decided whether to run for re‑election in 2028, keeping his 45‑year Senate tenure potentially ongoing."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -5056,8 +5053,8 @@
   "total": 370
  },
  "brief_status": {
-  "tried": "2026-12-18T11:04-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-18T18:22-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
