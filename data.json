@@ -1,27 +1,18 @@
 {
- "updated": "2026-12-18T18:22-08:00",
+ "updated": "2026-12-19T10:37-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Congress overrode President Trump’s veto of the Epstein Files Transparency Act II, forcing the DOJ to release hidden records and signaling a rare bipartisan defeat for the former president (Paul Krugman, The Bulwark, Zeteo).",
-   "Trump’s continued attempts to shield allies—vetoing the transparency bill, defending Nvidia chip sales to China, and praising Putin at the G20—have eroded his political capital and exposed GOP divisions (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
-   "AI is reshaping culture and policy: from Claude‑assisted screenwriting backlash to high‑profile AI‑linked scandals in Venezuela and the U.S., lawmakers are poised to tighten regulation, especially in California (Zeteo, The Bulwark).",
-   "Medicare for All is gaining traction as Rep. Pramila Jayapal proposes a phased rollout that could win bipartisan support, even as she defends a Pentagon defense spend tied to the Iran conflict (Mehdi Unfiltered).",
-   "The LNG sector faces a crisis as U.S.–Israel war halts Ras Laffan exports, forcing Gulf‑Coast shippers to accelerate capacity while QatarEnergy pushes toward 19 Bcf/d by 2030 (Doomberg).",
-   "Public health remains a concern with rising measles and COVID‑19 cases, prompting renewed focus on vaccination strategies and surveillance, especially for vulnerable populations (Your Local Epidemiologist)."
+   "Trump’s veto of the Epstein Files Transparency Act II was overridden by a 415‑5 House vote and a 98‑1 Senate vote, exposing his attempt to hide scandal and signaling a rare bipartisan defeat for him (The Bulwark, Paul Krugman).",
+   "Israel’s new Gadi Eisenkot administration has intensified Gaza strikes, killing dozens of civilians—including children—and the blockade has trapped medical evacuations, sparking international outrage (Zeteo).",
+   "The GOP is split over Trump’s influence: while MAGA voters still view him as a liability, potential challengers like Marco Rubio gain traction, yet anti‑Trump candidates remain unlikely to secure the 2028 nomination (The Bulwark, The Message Box).",
+   "AI’s boom is peaking, with regulators warning a $3 trillion‑a‑year sector will contract by late 2027, as public concern over AI in media and policy grows (Paul Krugman, Zeteo).",
+   "Democrats are pushing Medicare‑for‑All reforms that would cover ages 55+, children, and add dental, vision, and hearing benefits, aiming to broaden the party’s appeal amid a shifting electorate (Mehdi Unfiltered).",
+   "The U.S. LNG supply chain faces disruption as the US‑Israel war on Iran halts Ras Laffan exports, forcing Gulf‑Coast producers to accelerate expansion to meet demand (Doomberg)."
   ],
   "by": "groq",
   "ids": [
-   "20261216042348.3.fa2d1a053fb25f24@mg-d0.substack.com",
-   "20261216113058.3.e86113e25bc0d168@mg-d0.substack.com",
-   "20261216113113.3.527503bf7b67f339@mg-d1.substack.com",
-   "20261216120828.3.19babac8a7ae52e9@mg-d1.substack.com",
-   "20261216142610.3.b7b80c15d25bc163@mg-d0.substack.com",
-   "20261216143104.3.0a2187f2e03aa2b5@mg2.substack.com",
-   "20261216160634.3.6739d852f2cff6e5@mg-d0.substack.com",
-   "20261216170225.3.771c851b8ca09d9c@mg-d0.substack.com",
-   "20261216172458.3.73f3180c6d6d9450@mg2.substack.com",
    "20261216210116.3.f86007e00b24f443@mg2.substack.com",
    "20261217000142.3.b8ed99644d48f705@mg-d1.substack.com",
    "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com",
@@ -50,12 +41,112 @@
    "20261218210712.3.155039c8c2e7781e@mg-d0.substack.com",
    "20261218223823.3.53d058be62221101@mg2.substack.com",
    "20261219010122.3.5f6a8289b7dabcb9@mg-d1.substack.com",
-   "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com"
+   "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com",
+   "20261219113050.3.316345bb5bef6933@mg2.substack.com",
+   "20261219130229.3.1dcd6ae4a916b19b@mg-d1.substack.com",
+   "20261219140215.3.6ae40ae87377a306@mg2.substack.com",
+   "20261219140216.3.d5726d659b3d5eee@mg2.substack.com",
+   "20261219140232.3.ffe079510fde0dbf@mg2.substack.com",
+   "20261219174757.3.0d5c2fe76a274466@mg-d1.substack.com",
+   "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com"
   ],
-  "updated": "2026-12-18T18:22-08:00",
+  "updated": "2026-12-19T10:37-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com",
+   "newsletter": "This Week in Palestine | Zeteo",
+   "pub": "zeteo",
+   "subject": "Israel Kills More Children, as Far-Right Protesters Chant ‘Death to Arabs’",
+   "date": "2026-12-19T10:05-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/israel-kills-more-children-as-far",
+   "bullets": [
+    "In the first week of Gadi Eisenkot’s government, Israeli strikes in Gaza killed dozens, including children, and the blockade prevented medical evacuation of conjoined twins Ayser and Ayham Dabban, who died days old.",
+    "Israeli forces arrested over 115 Palestinians on Dec. 14 and detained more than 1,000 across the West Bank, with reports of beatings and harsh conditions in extreme cold.",
+    "Far‑right Israeli protesters chanted “May your villages burn” and “death to Arabs” while the new government pledged to act against a “violent hunting campaign” against Arab citizens, but concrete measures remain unclear."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219174757.3.0d5c2fe76a274466@mg-d1.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Even MAGA Voters Think Trump Is Dead Weight (w/ Alex Isenstadt)",
+   "date": "2026-12-19T09:47-08:00",
+   "url": "https://www.thebulwark.com/p/even-maga-voters-think-trump-is-dead",
+   "bullets": [
+    "Trump dominates the 2028 Republican primary, with JD Vance and Marco Rubio appearing as potential challengers but ultimately still under Trump’s influence.",
+    "Focus groups reveal that voters view Trump as a liability, boosting Marco Rubio’s appeal while harming JD Vance’s standing.",
+    "The episode discusses how the GOP must adapt after midterm losses, featuring insights from Axios reporter Alex Isenstadt."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219140232.3.ffe079510fde0dbf@mg2.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Can an Anti-Trump Republican Win the GOP Nomination?",
+   "date": "2026-12-19T06:02-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/can-an-anti-trump-republican-win",
+   "bullets": [
+    "Pfeiffer argues that despite speculation, an anti‑Trump Republican like Thomas Massie, Chris Christie, Glenn Youngkin, Nikki Haley, or Tucker Carlson has virtually no realistic chance to win the 2028 GOP nomination, citing historical trends and poll data.",
+    "He attributes the persistent anti‑Trump narrative to Democratic wish‑fulfillment and misreading of midterm results, Trump’s approval ratings, and JD Vance’s perceived political ineptitude."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219140216.3.d5726d659b3d5eee@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Can Dems Deliver? Mark Kelly on 2028 and the New Congress",
+   "date": "2026-12-19T06:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/can-dems-deliver-mark-kelly-on-2028",
+   "bullets": [
+    "Arizona Senator Mark Kelly argues the central political divide is between the 90% of Americans and the 1% elite, framing Democrats’ 2027 agenda around accountability and affordability,”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219140215.3.6ae40ae87377a306@mg2.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "\"When I was seventeen, I promised myself I wouldn’t die with the music still in me\"",
+   "date": "2026-12-19T06:02-08:00",
+   "url": "https://post.substack.com/p/when-i-was-seventeen-i-promised-myself",
+   "bullets": [
+    "The author describes a 2025‑2026 spiral of phone addiction that eroded self‑respect, prompting a self‑imposed cleanse: halve screen time, read two books monthly, watch one quality film weekly, and walk 30 minutes daily without a phone",
+    "Betsy Cornwell, a NYT‑bestselling author, argues that fear of writing shouldn’t stop aspiring writers, urging them to treat a book as just a book and prove to themselves they can finish it",
+    "In a ten‑year novel‑writing course at the University of Galway, students must draft a 50,000‑word novel by exam week; only one has failed, and drafts are graded on effort rather than quality"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219130229.3.1dcd6ae4a916b19b@mg-d1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The HR-ification of Evil at America’s Child Prison Camps",
+   "date": "2026-12-19T05:02-08:00",
+   "url": "https://www.thebulwark.com/p/the-hr-ification-of-evil-at-americas",
+   "bullets": [
+    "Reporter visited the CoreCivic‑run Dilley, Texas family detention center, where 252‑day detainee Maryam Tahmasebi was denied a visitor badge despite written rules allowing friend visits, and staff cited ICE without providing a contact.",
+    "The facility’s interior resembled a corporate HR office with motivational posters, an “Ethics Liaison,” and employee awards, contrasting sharply with reports of arbitrary denial, false statements to detainees, and harsh treatment of families, including a Venezuelan father’s forced removal and poor conditions.",
+    "The author argues the camp’s existence is an unjust abomination, noting no public safety justification for imprisoning children and criticizing political figures who enable such detention."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261219113050.3.316345bb5bef6933@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Talking With Gary Gensler",
+   "date": "2026-12-19T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/talking-with-gary-gensler",
+   "bullets": [
+    "Gary Gensler warns that the AI sector is in a clear bubble, expecting the current $3 trillion‑a‑year AI “factory” investment boom to peak by late 2027 and begin retrenching within 14‑26 months.”,"
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4938,123 +5029,14 @@
     "Anthropic plans to list 825 million shares on Nasdaq at $70‑$78 each, targeting a valuation up to $1.4 trillion, which would be the world’s largest IPO and the first standalone AI lab to go public in the U.S.”,"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261118174924.3.63e5362f0265c27a@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "WTF Is Happening? No, Seriously, WTF!",
-   "date": "2026-11-18T09:49-08:00",
-   "url": "https://www.thebulwark.com/p/wtf-is-happening-no-seriously-wtf-cyber-ai",
-   "bullets": [
-    "The Trump administration, via Marco Rubio, claims no evidence links recent outages—Microsoft, FAA, banks, Apple, United Airlines, NSA—to a coordinated cyber attack, labeling them isolated incidents.",
-    "The author notes a pattern of simultaneous disruptions (Nov 12‑17) and cites AI experts warning of AI-driven exploits, suggesting a potential systemic vulnerability rather than a single attacker."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118164955.3.338586c9a9b6e6ba@mg-d1.substack.com",
-   "newsletter": "Here Be Dragons from Barbara F. Walter",
-   "pub": "barbarafwalter",
-   "subject": "Would You Let Trump Walk Away?",
-   "date": "2026-11-18T08:49-08:00",
-   "url": "https://barbarafwalter.substack.com/p/would-you-let-trump-walk-away",
-   "bullets": [
-    "Trump’s 2028 exit could be a ‘golden exit ramp’ that lets him avoid prison and keep his wealth, but it risks encouraging future kleptocrats by rewarding bad behavior and undermining democratic accountability.",
-    "A safer bargain would grant Trump existing Supreme Court immunity and wealth protection while enacting a constitutional amendment to end future presidential criminal immunity, require business divestiture, and mandate tax‑return disclosure to curb profiteering.",
-    "If implemented, the amendment would shift 2028 Democrats’ focus from battling Trump to addressing economic issues like gas prices and housing affordability, potentially boosting their electoral prospects."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118162857.3.225f7ef2b7cdc154@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "BREAKING: 11 Dems Vote Against Hakeem Jeffries for Speaker",
-   "date": "2026-11-18T08:28-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/breaking-11-dems-vote-against-hakeem-jeffries",
-   "bullets": [
-    "On 2026‑11‑18, 11 House Democrats voted no and two abstained on a secret ballot for Hakeem Jeffries as Speaker, despite his broad support and the party’s recent majority win.",
-    "Seven incoming progressive freshmen—Darializa Avila Chevalier, Adam Hamawy, Frederick Haynes, Melat Kiros, Donavan McKinney, Chris Rabb, and Claire Valdez—publicly declared their no votes, citing unmet demands on Medicare for All, anti‑ICE, anti‑political money, and Gaza policy.",
-    "Jeffries, a long‑time Medicare for All supporter who opposed the policy this summer and a staunch Israel backer, has tried to shift left by endorsing lower Medicare eligibility age and calling for “dramatic change” in Israel, Gaza, and the West Bank, but progressives say he failed to secure commitments on ending U.S. military aid to Israel."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118143939.3.8563a1ba76a0eef4@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Beating Trump’s Marxism Will Take FDR-Style Populism",
-   "date": "2026-11-18T06:39-08:00",
-   "url": "https://www.thebulwark.com/p/beating-trumps-marxism-will-take-fdr-style-populism",
-   "bullets": [
-    "Mary Peltola’s 4‑point win over Dan Sullivan in Alaska flips a Trump‑strong seat and signals a wave of moderate Democrats poised to pursue economic populism in Washington.",
-    "The newsletter argues that Trump’s expanded government role and ties to authoritarian leaders mirror Marxist‑style corporatism, while Democrats should emulate FDR’s New Deal to curb “economic royalists.”",
-    "It warns that AI‑driven software updates are causing widespread outages, suggesting companies’ defensive patches are often unpredictable and disruptive."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118121325.3.6fe7d8fb3d3fa6c3@mg2.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "🐴 💩 Iran DC Dirty Bomb Plot Is ‘Total Horseshit,’ Sources Say",
-   "date": "2026-11-18T04:13-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/iran-dc-dirty-bomb-plot-is-total",
-   "bullets": [
-    "Multiple sources say the alleged Iranian ‘dirty bomb’ plot in Washington, DC – cited by CNN and Trump – is baseless, describing the intelligence as ‘total horseshit’.",
-    "The story claimed seven U.S. officials saw specific targeting plans, but Zeteo’s contacts note the intel exists only as low‑credibility raw reports routinely reviewed by agencies like the National Counterterrorism Center.",
-    "Trump publicly warned Iran would ‘pay a price’ if the plot were real, while the newsletter warns the narrative fuels a dangerous, unfounded escalation in his illegal war with Iran."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118113120.3.7053d29006b11b15@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Don’t ICEwash or Griftwash the Midterms",
-   "date": "2026-11-18T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/dont-icewash-or-griftwash-the-midterms",
-   "bullets": [
-    "Krugman argues the Democrats’ 2026 midterm sweep, winning the popular vote by about 14 points versus Trump’s 1.5‑point win in 2024, shows voters cared about more than affordability, citing a leftward Latino swing and polls linking ICE‑related backlash and corruption concerns to Republican losses.",
-    "He critiques pundits who label the victory as an ‘affordability’ win, warning that downplaying MAGA’s broader authoritarian and corrupt image risks alienating voters who see a constellation of failures, and urges Democrats to combine honest affordability policies with swift anti‑corruption actions."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118113110.3.c80ced0cd7d951e8@mg-d0.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "The U.S. lost measles elimination after 26 years. Now what?",
-   "date": "2026-11-18T03:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/the-us-lost-measles-elimination-after",
-   "bullets": [
-    "The U.S. lost its measles elimination status after 26 years as vaccination rates fell, with over 28% of counties below the 90% MMR threshold, leading to 5,412 cases, 10 deaths, $477 million in costs, and thousands of school days missed this year.",
-    "Outbreaks are concentrated in under‑vaccinated pockets; unvaccinated or under‑vaccinated people account for 90‑95% of cases, so staying up‑to‑date or getting a post‑exposure MMR dose within 72 hours is crucial.",
-    "Restoring elimination will require strong federal leadership, transparent communication, increased funding for public‑health infrastructure, and community‑level advocacy to raise vaccination rates above the 95% herd‑immunity target."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118033047.3.f37601ad84c1cefc@mg-d0.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Ukraine Dealt a Huge Blow Before Trump’s Summit (Sen. Van Hollen & Michael Weiss)",
-   "date": "2026-11-17T19:30-08:00",
-   "url": "https://www.thebulwark.com/p/michael-weiss-and-chris-van-hollen",
-   "bullets": [
-    "Sen. Chris Van Hollen says Democrats will target what he calls the most corrupt U.S. administration, push for ICE funding and an Iran war, while challenging Schumer’s leadership in the Senate caucus.”,"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 85,
-  "total": 370
+  "shown": 84,
+  "total": 369
  },
  "brief_status": {
-  "tried": "2026-12-18T18:22-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-12-19T10:37-08:00",
+  "ok": true
  }
 }
