@@ -1,20 +1,18 @@
 {
- "updated": "2026-12-19T10:37-08:00",
+ "updated": "2026-12-19T18:01-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s veto of the Epstein Files Transparency Act II was overridden by a 415‑5 House vote and a 98‑1 Senate vote, exposing his attempt to hide scandal and signaling a rare bipartisan defeat for him (The Bulwark, Paul Krugman).",
-   "Israel’s new Gadi Eisenkot administration has intensified Gaza strikes, killing dozens of civilians—including children—and the blockade has trapped medical evacuations, sparking international outrage (Zeteo).",
-   "The GOP is split over Trump’s influence: while MAGA voters still view him as a liability, potential challengers like Marco Rubio gain traction, yet anti‑Trump candidates remain unlikely to secure the 2028 nomination (The Bulwark, The Message Box).",
-   "AI’s boom is peaking, with regulators warning a $3 trillion‑a‑year sector will contract by late 2027, as public concern over AI in media and policy grows (Paul Krugman, Zeteo).",
-   "Democrats are pushing Medicare‑for‑All reforms that would cover ages 55+, children, and add dental, vision, and hearing benefits, aiming to broaden the party’s appeal amid a shifting electorate (Mehdi Unfiltered).",
-   "The U.S. LNG supply chain faces disruption as the US‑Israel war on Iran halts Ras Laffan exports, forcing Gulf‑Coast producers to accelerate expansion to meet demand (Doomberg)."
+   "Trump’s grip on the GOP is crumbling as Congress overwhelmingly overrode his Epstein‑files veto, exposing his self‑protective tactics and weakening his 2028 prospects (The Bulwark, The Message Box, Zeteo).",
+   "Israel’s new hard‑line government under Gadi Eisenkot has intensified civilian casualties and repression in Gaza and the West Bank, sparking international alarm (Zeteo, The Bulwark).",
+   "AI investment is entering a bubble, with Gary Gensler warning of a near‑term bust and regulators poised to clamp down amid growing public backlash (Paul Krugman, Zeteo).",
+   "Medicare‑for‑All gains legislative traction as Rep. Pramila Jayapal unveils a phased rollout that could win bipartisan support despite Pentagon funding concerns (Mehdi Unfiltered).",
+   "Republican anti‑Trump hopefuls like Rubio and Massie face steep odds, as party insiders argue the base remains loyal to Trump despite poll fatigue (The Bulwark, The Message Box).",
+   "Detention centers are being run like corporate HR offices, blurring lines between private profit and human rights abuses in U.S. immigration enforcement (The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261216210116.3.f86007e00b24f443@mg2.substack.com",
-   "20261217000142.3.b8ed99644d48f705@mg-d1.substack.com",
    "20261217023036.3.48a44ae27a63ef63@mg-d0.substack.com",
    "20261217100209.3.643bebb895635a52@mg-d1.substack.com",
    "20261217113112.3.d4e4d02c5e9a370d@mg-d1.substack.com",
@@ -48,12 +46,25 @@
    "20261219140216.3.d5726d659b3d5eee@mg2.substack.com",
    "20261219140232.3.ffe079510fde0dbf@mg2.substack.com",
    "20261219174757.3.0d5c2fe76a274466@mg-d1.substack.com",
-   "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com"
+   "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com",
+   "20261219202029.3.514dbb09684a2f38@mg2.substack.com"
   ],
-  "updated": "2026-12-19T10:37-08:00",
+  "updated": "2026-12-19T18:01-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261219202029.3.514dbb09684a2f38@mg2.substack.com",
+   "newsletter": "Jim Swift - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Fetterman’s Receipts, Beattie’s Clearance, and a Plan to Flip the Filibuster",
+   "date": "2026-12-19T12:20-08:00",
+   "url": "https://www.thebulwark.com/p/fettermans-receipts-beatties-clearance",
+   "bullets": [
+    "Mark Hertling argues Israel’s new prime minister’s four‑decades of military experience will shape his policy choices, warning of a more assertive security stance.”,"
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com",
    "newsletter": "This Week in Palestine | Zeteo",
@@ -4975,68 +4986,14 @@
     "S&P Global Platts tracks 46.5 Bcf/d of pipeline projects announced in 2026, driven by expected demand from LNG terminals, power generators and data centers, signaling continued midstream expansion."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261119020055.3.d3a016d3ecb18306@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Bari Weiss Has a ‘Confession’ for Ben Shapiro",
-   "date": "2026-11-18T18:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/bari-weiss-has-a-confession-for-ben",
-   "bullets": [
-    "Bari Weiss promoted Ben Shapiro’s new right‑wing propaganda film on The Free Press, charging subscribers $250 each for a screened viewing and live commentary with the screenwriter.",
-    "The CBS News head screened the anti‑communist film, while the Tiffany Network’s editor‑in‑chief gave a strong endorsement despite the film receiving poor reviews so far.",
-    "The piece also notes ongoing ‘Mamdani Derangement Syndrome’ on the right and declining MAGA enthusiasm."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261119013047.3.cce8fb5dd3a30e3e@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Fox News Host Unloads on JD Vance in Stunning On-Air Attack",
-   "date": "2026-11-18T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/fox-news-host-unloads-on-jd-vance",
-   "bullets": [
-    "Brian Kilmeade on Fox News said JD Vance should never have been vice president, marking a rare on‑air attack from the network’s own hosts.",
-    "Tim Miller argues that Fox & Friends is already promoting 2028 GOP contenders like Ron DeSantis and Marco Rubio following the party’s midterm losses.",
-    "The piece questions whether former President Trump’s presumed successor, Vance, is losing backing from conservative media outlets."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261119001006.3.27f127dc693de2bc@mg-d1.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Don’t Just Assume Dems Will Lose Their 2026 Gains Next Time",
-   "date": "2026-11-18T16:10-08:00",
-   "url": "https://www.thebulwark.com/p/dont-just-assume-democrats-dems-will-lose-their-2026-gains-next-time",
-   "bullets": [
-    "Democrats’ 2026 midterm gains, though large, echo the 2010 Republican surge, prompting operatives to doubt long‑term durability in Trump‑leaning districts and question the elected members’ skill to survive a less favorable cycle.",
-    "Historical precedent shows such optimism can be misplaced: after Republicans added 63 seats in 2010, they retained the House until 2019, and Democrats reclaimed only eight seats in 2012 despite Obama’s re‑election.",
-    "Both parties are already planning 2028 battleground maps, assessing which new Democratic members need heavy funding to hold their seats and which districts to target next."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261118220118.3.65b774a85c74e43c@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Anthropic’s IPO and the Danger to All of Us",
-   "date": "2026-11-18T14:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/anthropics-ipo-and-the-danger-to",
-   "bullets": [
-    "Anthropic plans to list 825 million shares on Nasdaq at $70‑$78 each, targeting a valuation up to $1.4 trillion, which would be the world’s largest IPO and the first standalone AI lab to go public in the U.S.”,"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 84,
-  "total": 369
+  "shown": 81,
+  "total": 366
  },
  "brief_status": {
-  "tried": "2026-12-19T10:37-08:00",
+  "tried": "2026-12-19T18:01-08:00",
   "ok": true
  }
 }
