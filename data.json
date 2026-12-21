@@ -1,22 +1,18 @@
 {
- "updated": "2026-12-20T10:39-08:00",
+ "updated": "2026-12-20T18:22-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "AI experts and critics clash over a 10% existential risk claim, with Anthropic’s Amodei dismissing it as exaggerated while lawsuits and calls for nationalization grow (Zeteo, Doomberg).",
-   "The U.S. has lost measles elimination status, with Indiana reporting 492 cases and three deaths, highlighting vaccine hesitancy in communities like the Amish (The Bulwark).",
-   "U.S. healthcare spending remains twice that of other wealthy nations yet yields the lowest life expectancy, a gap narrowing only after ACA cost‑control measures (Krugman).",
-   "Anthropic’s Claude AI processed 601 billion DNA bases and 2.6 trillion protein pairs, producing 2.3 million leads and a $100 million grant pool for follow‑up research (Doomberg).",
-   "Israeli strikes under Gadi Eisenkot’s government killed dozens of children in Gaza, sparking international condemnation and raising questions about the war’s humanitarian impact (Zeteo).",
-   "Congress has overridden President Trump’s veto of the Epstein Transparency Act II, signaling a rare bipartisan defeat of Trump‑aligned legislation and a shift in GOP dynamics (The Bulwark)."
+   "The U.S. is confronting a dual crisis: a measles outbreak that has toppled its elimination status and a healthcare system that spends twice as much per capita yet has the lowest life expectancy among peers (Krugman, Cohn).",
+   "Congressional action finally forced the DOJ to release the full Epstein files after a bipartisan vote, exposing a long‑hidden network of protection for the disgraced financier (Krugman, Miller).",
+   "The Biden‑era Democrats, now holding both chambers, are drafting a Medicare‑for‑All bill that would cover millions in the first year while still funding the Pentagon, signaling a pragmatic shift toward universal care (Mehdi Unfiltered).",
+   "AI’s rapid ascent is met with growing alarm: from a $100 million grant for protein‑folding research to fears that the sector is in a bubble that could burst by 2027, prompting calls for federal regulation (Krugman, Doomberg).",
+   "In the Middle East, Israel’s new government has intensified Gaza strikes, killing dozens of children and sparking international outrage over the blockade’s impact on medical evacuations (Zeteo, This Week in Palestine).",
+   "The GOP’s internal battle over Trump’s legacy shows a split: while Trump remains the 2028 primary kingmaker, many voters view him as a liability, boosting rivals like Marco Rubio and forcing the party to rethink its strategy (Sarah Longwell, Dan Pfeiffer)."
   ],
   "by": "groq",
   "ids": [
-   "20261217203143.3.538e42f2105cfb2e@mg2.substack.com",
-   "20261217203508.3.55f8da66c8773a0f@mg2.substack.com",
-   "20261217233038.3.8beabaffedf25945@mg-d0.substack.com",
-   "20261218000120.3.b266623940b34286@mg-d1.substack.com",
    "20261218030100.3.fa4f9f2288e06e22@mg-d1.substack.com",
    "20261218113055.3.277f3abe97fed66c@mg-d0.substack.com",
    "20261218113055.3.69eb269332e73b4f@mg-d0.substack.com",
@@ -41,12 +37,84 @@
    "20261220113034.3.be39d60a7714be94@mg-d0.substack.com",
    "20261220120127.3.75f477be4ad06d8f@mg2.substack.com",
    "20261220130208.3.53fec0f7403922cf@mg2.substack.com",
-   "20261220150215.3.9eeec0416e3daac6@mg2.substack.com"
+   "20261220150215.3.9eeec0416e3daac6@mg2.substack.com",
+   "20261220190152.3.51015c0ad882e8b9@mg-d1.substack.com",
+   "20261220191015.3.3762c9f5331badde@mg-d0.substack.com",
+   "20261220192233.3.1dfa4fef12c10801@mg-d0.substack.com",
+   "20261220214241.3.1b029a10e8dfc8ae@mg-d1.substack.com",
+   "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com"
   ],
-  "updated": "2026-12-20T10:39-08:00",
+  "updated": "2026-12-20T18:22-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com",
+   "newsletter": "Lauren Egan - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "We Found an X Account Linked to the Fake Michigan Pollster. And Boy…",
+   "date": "2026-12-20T17:27-08:00",
+   "url": "https://www.thebulwark.com/p/bulwark-found-x-account-linked-to-fake-michigan-pollster-wedgewood",
+   "bullets": [
+    "Andrew Prater, 22, admitted he ran the X account @wedgewoodpol that posted a fabricated June 28 poll showing Mallory McMorrow at 9% and Abdul El‑Sayed at 46%, influencing the Michigan Democratic Senate primary and prompting McMorrow’s withdrawal on July 5"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261220214241.3.1b029a10e8dfc8ae@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Tim Miller Threatened With Arrest at Texas Detention Center",
+   "date": "2026-12-20T13:42-08:00",
+   "url": "https://www.thebulwark.com/p/tim-miller-threatened-with-arrest",
+   "bullets": [
+    "Tim Miller and producer Ansley Skipper were threatened with arrest and escorted off Texas' Dilley detention center after trying to visit a detained mother and her son before Christmas.",
+    "They describe the staff's unsettling cheerfulness, the cruelty inflicted on families, and a poignant meeting with a father and his 10‑year‑old son who had been held for four months.",
+    "Nonprofit Each Step Home is raising funds for detainees' commissary accounts at Dilley, and Miller’s show links to related coverage of the facility and CoreCivic issues."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261220192233.3.1dfa4fef12c10801@mg-d0.substack.com",
+   "newsletter": "Citrini",
+   "pub": "citrini",
+   "subject": "27 Trades for 2027",
+   "date": "2026-12-20T11:22-08:00",
+   "url": "https://open.substack.com/pub/citrini/p/27-trades-for-2027",
+   "bullets": [
+    "Citrini shifted from memory and semiconductors to infrastructure software and Agentic Utilities in March, cutting AI exposure after underperforming the index from June‑September and shorting AI beta while rotating into low‑vol, lower‑valuation names and PQC hardware refreshes.",
+    "Their 2026 ‘26 Trades’ (actually 33) showed median outperformance versus the index, with AI build‑out winners flipping to losers in June, and event‑driven baskets (World Cup, GOP losing House) peaking around those events.",
+    "The upcoming ‘27 Trades for 2027’ will explore AI diffusion, cyclical inflection points, and unconventional ideas like Stockholm real‑estate, aiming to suppress short‑term noise and expand creative investment themes."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261220191015.3.3762c9f5331badde@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Epstein Cover-Up Runs Deeper Than We Imagined (w/ Lauren Hersh) | Bulwark on Sunday",
+   "date": "2026-12-20T11:10-08:00",
+   "url": "https://www.thebulwark.com/p/the-epstein-cover-up-runs-deeper",
+   "bullets": [
+    "Lauren Hersh explains that survivors organized a congressional push that led to the Epstein Files Transparency Act, but the Trump administration repeatedly blocked full disclosure.",
+    "She alleges the Justice Department’s botched redactions of released files have further harmed survivors and reveals a network of powerful individuals and institutions that shielded Epstein for years."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261220190152.3.51015c0ad882e8b9@mg-d1.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "How Democrats Can Make Life More Affordable",
+   "date": "2026-12-20T11:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/how-democrats-can-make-life-more",
+   "bullets": [
+    "Democrats, now holding strong House and Senate majorities while Trump remains president, plan short‑term actions like ending the Iran war, cutting tariffs, reversing healthcare cuts, and possibly raising the minimum wage to curb rising gas prices and consumer costs.",
+    "Gene Sperling warns that current public frustration over gas prices masks deeper concerns about widening inequality in opportunity, income and wealth that have grown for decades, threatening the American dream.",
+    "Potential 2028 candidate and former Commerce Secretary Gina Raimondo argues that capitalism is fundamentally broken for many Americans, prompting the author to seek input from Democratic economic policy veterans on systemic fixes."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261220150215.3.9eeec0416e3daac6@mg2.substack.com",
    "newsletter": "Zeteo",
@@ -4895,75 +4963,6 @@
     "A YouGov poll shows three‑quarters of Americans think Huang’s conduct endangers U.S. security, yet Silicon Valley’s elite and Trump praise him, reflecting a broader “founder‑mode” arrogance that threatens democratic norms."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261120013233.3.c1f432052a2771b9@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Hegseth’s Venezuela Visit Was Hidden From American Media",
-   "date": "2026-11-19T17:32-08:00",
-   "url": "https://www.thebulwark.com/p/hegseths-venezuela-visit-was-hidden",
-   "bullets": [
-    "Andrew Egger and Ben Parker argue that Defense Secretary Pete Hegseth’s covert Venezuela trip resulted in a security pact with Delcy Rodríguez’s regime, yet it yields no democratic progress and ignores alleged drug‑trafficking links.",
-    "They criticize the Trump administration’s portrayal of the deal as a foreign‑policy win, describing it as a transactional, oil‑driven arrangement that resembles a master‑vassal relationship rather than a genuine partnership."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120003152.3.09336d7af54958a2@mg-d0.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "A reporter and a spy walk into a podcast…",
-   "date": "2026-11-19T16:31-08:00",
-   "url": "https://www.thebulwark.com/p/a-reporter-and-a-spy-walk-into-a",
-   "bullets": [
-    "Michael Weiss, investigative journalist, and Marc Polymeropoulos, a 26-year CIA veteran who suffered Havana syndrome, are launching a new podcast called Reporter and the Spy, debuting Sunday.",
-    "Each weekly episode will dive into tradecraft, intelligence, geopolitics, and covert operations, featuring stories from Russia, Ukraine, the Middle East, and their own careers.",
-    "The show is available on Apple Podcasts, Spotify, YouTube, and other platforms; Bulwark+ subscribers can listen ad‑free."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261119230126.3.a7dcdd0c06552777@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Heated Iran Debate: Mehdi vs. Ex-Trump Deputy Press Secretary",
-   "date": "2026-11-19T15:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/heated-iran-debate-mehdi-vs-ex-trump",
-   "bullets": [
-    "Mehdi appeared on ‘Piers Morgan Uncensored’ to rebut Bernard‑Henri Lévy’s uncritical praise of Israel and to argue with former Trump deputy press secretary Hogan Gidley that only Trump’s former boss was reckless enough to bomb Iran, unlike past presidents Clinton, Bush, Obama and Biden.",
-    "The heated interview also touched on Russia’s war in Ukraine, Trump’s alleged war‑on‑Iran stance, and compared President Biden’s sexual‑abuse allegations to those faced by comedian Russell Brand.",
-    "The newsletter links to the full video of the debate and encourages subscriptions or donations to support Zeteo’s coverage."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261119202800.3.444bc377e864a3d4@mg-d1.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "John Fetterman’s Days Seem Numbered—and He Knows It",
-   "date": "2026-11-19T12:28-08:00",
-   "url": "https://www.thebulwark.com/p/john-fetterman-days-seem-numbered-and-he-knows-it",
-   "bullets": [
-    "Sen. John Fetterman’s recent actions—recorded video at the Republican midterm convention, fundraising via Republican lists, and self‑describing as a “lifelong Republican”—appear aimed at baiting a 2028 primary challenge.",
-    "Fetterman’s frequent Fox News appearances, where he attacks Democratic colleagues and threatens to leave the party, have angered his own party and may accelerate his potential ouster.",
-    "Several Pennsylvania House Democrats are already eyeing a 2028 primary against Fetterman, suggesting the strategy could backfire and force his exit before the next election."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261119194738.3.e261982a8a8d37be@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "The Genocide Ruling Against Myanmar Is a Remarkable Moment for the Rohingya – and Global Justice",
-   "date": "2026-11-19T11:47-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/the-genocide-ruling-against-myanmar",
-   "bullets": [
-    "In a 9‑6 ICJ vote on 2026‑11‑19, Myanmar was found to have committed genocide against the Rohingya in Rakhine, marking the first state‑level genocide ruling in ICJ history.",
-    "The ruling cites Myanmar’s 2017 crackdown—burning villages, killing at least 10,000 Rohingya, forcibly displacing hundreds of thousands, and raping women and children—as evidence of genocidal intent, despite Myanmar’s counter‑terrorism justification.",
-    "This decision is hailed as a rare triumph for international justice, challenging a legal system traditionally resistant to state‑level genocide findings."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -4971,7 +4970,8 @@
   "total": 365
  },
  "brief_status": {
-  "tried": "2026-12-20T10:39-08:00",
-  "ok": true
+  "tried": "2026-12-20T18:22-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
