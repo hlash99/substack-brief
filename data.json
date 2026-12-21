@@ -1,27 +1,18 @@
 {
- "updated": "2026-12-20T18:22-08:00",
+ "updated": "2026-12-21T14:09-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The U.S. is confronting a dual crisis: a measles outbreak that has toppled its elimination status and a healthcare system that spends twice as much per capita yet has the lowest life expectancy among peers (Krugman, Cohn).",
-   "Congressional action finally forced the DOJ to release the full Epstein files after a bipartisan vote, exposing a long‑hidden network of protection for the disgraced financier (Krugman, Miller).",
-   "The Biden‑era Democrats, now holding both chambers, are drafting a Medicare‑for‑All bill that would cover millions in the first year while still funding the Pentagon, signaling a pragmatic shift toward universal care (Mehdi Unfiltered).",
-   "AI’s rapid ascent is met with growing alarm: from a $100 million grant for protein‑folding research to fears that the sector is in a bubble that could burst by 2027, prompting calls for federal regulation (Krugman, Doomberg).",
-   "In the Middle East, Israel’s new government has intensified Gaza strikes, killing dozens of children and sparking international outrage over the blockade’s impact on medical evacuations (Zeteo, This Week in Palestine).",
-   "The GOP’s internal battle over Trump’s legacy shows a split: while Trump remains the 2028 primary kingmaker, many voters view him as a liability, boosting rivals like Marco Rubio and forcing the party to rethink its strategy (Sarah Longwell, Dan Pfeiffer)."
+   "The GOP’s 2028 primary is collapsing under Trump’s shadow, with voters labeling him a liability and boosting Marco Rubio while JD Vance’s bid falters amid heckles from white‑nationalist factions (The Bulwark, Zeteo).",
+   "Israel’s new government is intensifying a brutal campaign against Christians and Palestinians, driving thousands to flee and killing children in Gaza while arresting over a thousand Palestinians in the West Bank (Zeteo, The Bulwark).",
+   "The Trump administration’s refusal to release full Epstein files and its continued obstruction of justice has deepened a national scandal that now threatens to expose a network of powerful allies shielding the former president (The Bulwark).",
+   "AI hype is cooling as experts warn of a bubble, with Anthropic’s Claude Conjectures program and Gensler’s forecast of a 2027 peak prompting investors to shift away from high‑growth tech toward lower‑valuation, infrastructure‑focused stocks (Citrini, Doomberg, Krugman).",
+   "The U.S. healthcare system remains the most expensive and least effective among wealthy nations, with cost‑control measures slowing growth but still leaving life expectancy four years below peers (Krugman).",
+   "A bipartisan push for affordable housing and economic relief is gaining traction as Democrats, now holding both chambers, propose ending the Iran war, cutting tariffs, and raising the minimum wage to curb rising consumer costs (Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261218030100.3.fa4f9f2288e06e22@mg-d1.substack.com",
-   "20261218113055.3.277f3abe97fed66c@mg-d0.substack.com",
-   "20261218113055.3.69eb269332e73b4f@mg-d0.substack.com",
-   "20261218120627.3.f771bd4e9111e7e7@mg-d0.substack.com",
-   "20261218143507.3.ce2e83839fc913c7@mg2.substack.com",
-   "20261218171521.3.5c32ca601735ebc4@mg2.substack.com",
-   "20261218171529.3.31025c0ccb0ca0c9@mg-d1.substack.com",
-   "20261218202300.3.a78c92b8be76b60b@mg2.substack.com",
-   "20261218210712.3.155039c8c2e7781e@mg-d0.substack.com",
    "20261218223823.3.53d058be62221101@mg2.substack.com",
    "20261219010122.3.5f6a8289b7dabcb9@mg-d1.substack.com",
    "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com",
@@ -42,12 +33,114 @@
    "20261220191015.3.3762c9f5331badde@mg-d0.substack.com",
    "20261220192233.3.1dfa4fef12c10801@mg-d0.substack.com",
    "20261220214241.3.1b029a10e8dfc8ae@mg-d1.substack.com",
-   "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com"
+   "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com",
+   "20261221030129.3.96610d91beacedf4@mg-d1.substack.com",
+   "20261221113121.3.59f6efe22f8e9662@mg2.substack.com",
+   "20261221121451.3.fb09a40eb888f5bf@mg-d0.substack.com",
+   "20261221142243.3.fe907a029b01ba73@mg-d1.substack.com",
+   "20261221160101.3.51c5358a4fb9ac96@mg2.substack.com",
+   "20261221174435.3.b2ca2cb315210227@mg2.substack.com",
+   "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com"
   ],
-  "updated": "2026-12-20T18:22-08:00",
+  "updated": "2026-12-21T14:09-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Israel Is Driving Christians From the Holy Land. Its Biggest Cheerleaders Are Christians",
+   "date": "2026-12-21T13:06-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/israel-is-driving-christians-from",
+   "bullets": [
+    "Israeli settlers burned churches in Taybeh and Aboud, spraying “religious war” and a Star of David, and a Catholic priest reports 1 in 10 Taybeh Christians have fled since 2023 due to settler violence.",
+    "In 2025 there were 181 anti-Christian incidents in Israel and 203 in the first nine months of 2026, while Gaza’s Christian population fell from just over 1,000 in 2023 to 539 in 2026, with 60 Christians killed and three churches repeatedly bombed by Israeli forces.",
+    "U.S. Christian Zionists—over 10 million members in Christians United for Israel—have been the backbone of U.S. pro‑Israel support, mobilizing 65,000 supporters for emergency aid to Israel in 2024 and labeling opponents of aid as “actively aiding terrorism.”"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221174435.3.b2ca2cb315210227@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "JD Vance Gets Brutally Mogged",
+   "date": "2026-12-21T09:44-08:00",
+   "url": "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee",
+   "bullets": [
+    "JD Vance’s AmericaFest launch was sabotaged by Nick Fuentes and former Trump body‑man John McEntee, who heckled him and exposed his shaky rhetoric, turning the event into a public failure for Vance’s nascent presidential bid.",
+    "McEntee, a TikTok‑popular former Trump aide, used the stage to denounce the Iran war and criticize the current GOP’s failure to embrace Trump, framing himself as the true MAGA voice and positioning himself against Vance’s establishment‑style campaign."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221160101.3.51c5358a4fb9ac96@mg2.substack.com",
+   "newsletter": "We're Not Kidding | Zeteo",
+   "pub": "zeteo",
+   "subject": "‘Follow the Money’: Pablo Torre On Sports, Israel, and... Going to College with Vivek Ramaswamy and Mark Zuckerberg",
+   "date": "2026-12-21T08:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/pablo-torre",
+   "bullets": [
+    "Pablo Torre, host of the Pulitzer‑winning podcast, argues that sports figures like Mavericks owner Miriam Adelson wield political influence, using sports to advance pro‑Israel policy and rhetoric.",
+    "Torre, a Harvard classmate of Mark Zuckerberg and Priscilla Chan, critiques the conflation of politics and sports, noting athletes such as LeBron James and Steph Curry deliberately avoid political engagement."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221142243.3.fe907a029b01ba73@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Built a Graveyard, Then Buried Himself In It",
+   "date": "2026-12-21T06:22-08:00",
+   "url": "https://www.thebulwark.com/p/trump-built-a-graveyard-then-buried-himself-in-it-senate-republicans-nominations",
+   "bullets": [
+    "Trump boasted on Truth Social that he’d ousted 17 Republicans who impeached him, then posted an image of 17 headstones dubbed “The Trump Graveyard,” while Republican senators blocked his nominees to the FTC, EEOC, GAO, Army chief of staff, and ambassadorship, killing them by votes such as 51‑47 on Christopher Mufarrige and seven‑senator opposition to Nate Morris",
+    "The defeats of Trump‑loyalist nominees—by senators Bill Cassidy, Susan Collins, Thom Tillis and others—revived anti‑authoritarian norms, bipartisanship in agency confirmations, congressional oversight of OMB impoundments, and military promotion integrity, and set up Democrats to restore traditional pairing of nominations in the next Senate"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221121451.3.fb09a40eb888f5bf@mg-d0.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "JD Vance Booed by the Right, as Hapless Veep Heads for Disaster",
+   "date": "2026-12-21T04:14-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/jd-vance-booed-by-the-right-as-hapless",
+   "bullets": [
+    "At Turning Point USA’s AmericaFest 2027 in Phoenix, Vice President JD Vance was loudly booed and heckled by a vocal “groypers” faction led by white nationalist Nick Fuentes, undermining his bid to succeed Donald Trump as president.",
+    "Vance’s response—challenging hecklers to speak themselves and delivering awkward, racially charged remarks about Stephen Miller’s staff—was criticized as ham‑fisted and damaging to his image, with Reuters noting his populist economic pitch may clash with traditional GOP free‑market values.",
+    "Secretary of State Marco Rubio announced plans to arrest and deport thousands of Somali migrants who entered legally, highlighting a stark contrast between his hard‑line immigration stance and the controversy surrounding Vance’s vice‑presidential conduct."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221113121.3.59f6efe22f8e9662@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Trump’s Ceaușescu Moment",
+   "date": "2026-12-21T03:31-08:00",
+   "url": "https://paulkrugman.substack.com/p/trumps-ceausescu-moment",
+   "bullets": [
+    "Krugman argues the 2022 midterm losses represent a “Ceaușescu moment” for Trump, with post‑midterm polls showing only about 15% of voters strongly approve of him versus roughly 50% who strongly disapprove, eroding the fear base that sustained his power.",
+    "He notes bipartisan successes such as a veto‑proof farm bill protecting food stamps and likely veto‑proof aid to Ukraine, suggesting Congress can pass legislation despite Trump’s vetoes and that many Republicans are distancing from him.",
+    "Krugman suggests the weakened Republican loyalty makes impeachment plausible, citing incoming House Judiciary Chair Jamie Raskin’s claim Republicans may soon ask to impeach Trump, signaling a collapse of Trump’s political structure."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261221030129.3.96610d91beacedf4@mg-d1.substack.com",
+   "newsletter": "Marc & Michael - Reporter and The Spy",
+   "pub": "thebulwark",
+   "subject": "How the Hell Did Darren Beattie Get Top Secret Clearance?",
+   "date": "2026-12-20T19:01-08:00",
+   "url": "https://www.thebulwark.com/p/how-the-hell-did-darren-beattie-get",
+   "bullets": [
+    "Darren Beattie obtained top‑secret clearance despite documented family links to Russian intelligence, raising questions about vetting failures within the CIA.",
+    "Pete Hegseth’s chief of staff is implicated in the Signalgate controversy, allegedly facilitating unauthorized data exchanges with foreign actors.",
+    "The episode also reveals a covert European intelligence alliance targeting Russia, and discusses the roles of Steve Witkoff, Jared Kushner, and the Trump administration’s Cuba ambitions."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com",
    "newsletter": "Lauren Egan - The Bulwark",
@@ -4829,148 +4922,14 @@
     "The Secret Podcast episode covers topics ranging from pinball and income inequality to Trump’s three‑way relationship with Putin and Xi, House Democrats’ stance on Iran war funding, Elon Musk’s dismissal of MAGA, Thanksgiving traditions, and why The Bulwark remains unsold."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261120213805.3.e925441acd0defd3@mg-d0.substack.com",
-   "newsletter": "Sonny Bunch - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "In New ‘Hunger Games,’ Truth Is Fascism’s First Victim",
-   "date": "2026-11-20T13:38-08:00",
-   "url": "https://www.thebulwark.com/p/in-new-hunger-games-truth-is-fascisms",
-   "bullets": [
-    "The new prequel *Hunger Games: Sunrise on the Reaping* retells Haymitch Abernathy’s origin and emphasizes how fascist regimes weaponize narrative, with Ralph Fiennes as President Snow and Jesse Plemons as a young Plutarch Heavensbee.",
-    "The newsletter promotes the launch of the Bulwark podcast *Reporter and the Spy*—hosted by journalist Michael Weiss and ex‑CIA officer Marc Polymeropoulos—covering covert ops and global conflicts.",
-    "Grand Theft Auto VI is projected to generate about $3 billion in its opening days, a cultural juggernaut the author discusses with Washington Post’s Gene Park."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120200824.3.79648ac4a3f64668@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "BREAKING: JD Vance Just Gave Trump the Answer He Didn’t Want to Hear on the Iran War",
-   "date": "2026-11-20T12:08-08:00",
-   "url": "https://www.thebulwark.com/p/breaking-trump-holds-news-conference",
-   "bullets": [
-    "President Trump praised Putin and Xi at a press conference, then JD Vance declined to answer whether the Iran war was worth losing Senate control, sparking speculation about 2028 prospects."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120191109.3.8ee81b44c5488b00@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Will Democrats Exempt Trump From a Stock-Trading Ban – and Make It ‘Worthless’?",
-   "date": "2026-11-20T11:11-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/will-democrats-exempt-trump-from-stock-trading-ban",
-   "bullets": [
-    "Democratic lawmakers are debating whether to include the president in a new federal stock‑trading ban that would prohibit Congress, Supreme Court justices, senior administration officials, spouses, and others from trading securities, citing concerns about elite corruption and insider trading.",
-    "The debate is intensified by the fact that former President Trump has traded more securities than all current members of Congress combined, and his family business empire is reportedly generating a gargantuan fortune, leading many Democrats to question whether a ban could realistically apply to him."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120183600.3.2aa4b34a40b19352@mg-d0.substack.com",
-   "newsletter": "Adrian Carrasquillo",
-   "pub": "thebulwark",
-   "subject": "Meet the Influencer Who Pissed Off Everyone in the Immigration Movement",
-   "date": "2026-11-20T10:36-08:00",
-   "url": "https://www.thebulwark.com/p/meet-the-influencer-carlos-eduardo-espina-who-pissed-off-everyone-immigration-movement-proposal",
-   "bullets": [
-    "Carlos Eduardo Espina, a 27‑year‑old influencer with 24 million followers, proposed a “denizenship” plan that would grant legal status to undocumented immigrants but permanently bar them from voting, sparking backlash from Democratic immigration leaders and activists who view it as creating second‑class citizens and undermining the movement’s focus on full citizenship rights.",
-    "The proposal ignited a firestorm: the Congressional Black Caucus, Ade Ferro, Erika Andiola, and others condemned the idea, citing historical precedents of disenfranchised immigrants and the importance of voting rights, while Espina defended the plan as urgent relief and claimed it reflected the views of millions of supporters who posted 2.3 million views and 36 k likes on his Facebook post."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120163156.3.4812f3762387fff4@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "America Is Part of the Axis of Evil",
-   "date": "2026-11-20T08:31-08:00",
-   "url": "https://www.thebulwark.com/p/america-is-part-of-the-axis-of-evil",
-   "bullets": [
-    "President Trump, after meeting Putin and Xi in Shenzhen, called a surprise Berlin meeting of the Coalition of the Willing, criticizing Europe’s aid to Ukraine and claiming Putin is ready to negotiate a peace deal, while also hinting at U.S. willingness to invade Europe if necessary.",
-    "Defense Under Secretary Elbridge Colby warned European allies that they must continue buying U.S. weapons and that Ukraine should stop striking Russian targets, then walked out of a classified briefing, underscoring a shift toward U.S. disengagement from European defense.",
-    "Anne Applebaum argues that the Trump‑Putin‑Xi summit was a “Yalta 2.0” devoid of substantive agreements, serving mainly as propaganda for China and Trump, and that it failed to address Russia’s invasion of Ukraine."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120160254.3.b0a15fe3d91d7a01@mg-d1.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Did the Blue Tsunami Drown AIPAC? This Former Congressman Says No",
-   "date": "2026-11-20T08:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/did-the-blue-tsunami-drown-aipac",
-   "bullets": [
-    "Former NY Congressman Jamaal Bowman, who lost a costly primary to AIPAC, claims the lobby will not disappear but will continue funding Israel’s policies, calling them apartheid, genocide and occupation.",
-    "Bowman’s memoir UNpolishED details his fight against AIPAC and his plan to help elect progressive Democrats, including 2028 presidential hopeful Ro Khanna, while questioning AOC’s future bid.",
-    "The interview, recorded before Hakeem Jeffries was nominated Speaker, is available in full to paid subscribers and a four‑minute preview to free users."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120143218.3.a98e7a374cc64e86@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The MAGA Crackup Around the Corner",
-   "date": "2026-11-20T06:32-08:00",
-   "url": "https://www.thebulwark.com/p/the-maga-crackup-around-the-corner-abortion-mifepristone-maha-trump-senate-republicans",
-   "bullets": [
-    "The Senate passed the bipartisan American Affordability and Jobs Act, a key energy‑infrastructure permitting reform, but its fate in the House remains uncertain.",
-    "Trump’s dwindling GOP coalition is fracturing as recent nominee defeats—T. Elliott Gaiser, Eric Ueland, and FDA commissioner Heidi Overton—highlight tensions between MAGA loyalists, pro‑life factions, and the centrist wing, especially over the FDA’s pending decision on mifepristone access.",
-    "These internal splits risk handing future confirmation power to Democrats and could spark a 2027 showdown over abortion‑drug regulation, threatening the remaining single‑issue Trump voter base."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120140122.3.fca2d26c56c9217a@mg2.substack.com",
-   "newsletter": "Citrini",
-   "pub": "citrini",
-   "subject": "Grand Expectations",
-   "date": "2026-11-20T06:01-08:00",
-   "url": "https://open.substack.com/pub/citrini/p/grand-expectations",
-   "bullets": [
-    "Rockstar Games released Grand Theft Auto VI, earning a 99 Metacritic score that ties the platform’s all‑time high and has been praised as the most anticipated game ever.",
-    "Development costs exceeded $1 billion—far above GTA V’s $140 million—and total investment including marketing may reach $1.5‑2 billion, though the retail price remains undisclosed."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120121807.3.4972c985c3de707f@mg2.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Donald Trump’s New and Corrupt Gift to Elon Musk",
-   "date": "2026-11-20T04:18-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/donald-trumps-new-and-corrupt-gift",
-   "bullets": [
-    "James Sullivan, a Trump‑nominated Texas Supreme Court justice, failed to identify the 22nd Amendment during his confirmation hearing and disclosed his wife Alithea works at Musk’s preferred firm Stone Hilton, representing Tesla and Twitter in the Western District of Texas.",
-    "If confirmed, Sullivan would become a lifetime federal judge covering Austin, giving Elon Musk a potential ally in a district where his major businesses operate, raising conflict‑of‑interest concerns."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261120115908.3.6f3db4de7ed4788a@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Why Are Tech Lords Rallying Around a Man Who Sold Out America?",
-   "date": "2026-11-20T03:59-08:00",
-   "url": "https://paulkrugman.substack.com/p/why-are-tech-lords-rallying-around",
-   "bullets": [
-    "Elon Musk, Sam Altman, Bill Ackman and others are publicly defending former Nvidia CEO Jensen Huang, who allegedly had a Chinese‑linked affair and oversaw chip sales that bypassed Biden’s export bans to China’s military.",
-    "Justice and Commerce departments opened a criminal investigation into Singapore‑based Megaspeed after evidence that Nvidia sold hundreds of thousands of advanced AI chips to it, which were then smuggled to China, while Treasury Secretary Scott Bessent says Commerce failed to blacklist the firm.",
-    "A YouGov poll shows three‑quarters of Americans think Huang’s conduct endangers U.S. security, yet Silicon Valley’s elite and Trump praise him, reflecting a broader “founder‑mode” arrogance that threatens democratic norms."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 82,
-  "total": 365
+  "shown": 80,
+  "total": 362
  },
  "brief_status": {
-  "tried": "2026-12-20T18:22-08:00",
+  "tried": "2026-12-21T14:09-08:00",
   "ok": true,
   "note": "plain-text list"
  }
