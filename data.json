@@ -1,25 +1,18 @@
 {
- "updated": "2026-12-21T20:00-08:00",
+ "updated": "2026-12-22T12:29-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The GOP’s internal fractures are on full display as JD Vance faces hostile groypers and Trump’s lingering dominance threatens any anti‑Trump candidacy (The Bulwark, Zeteo).",
-   "Democratic leaders are warned they are underestimating rising voter anger, prompting calls for a more aggressive agenda on affordability and accountability before 2027 (Zeteo).",
-   "The fallout from the Epstein files continues to expose deep‑rooted financial corruption tied to the Trump era, with new museum projects and congressional pushes for transparency (The Bulwark).",
-   "Israel’s escalating settler violence is driving Christians from holy sites and intensifying civilian casualties in Gaza, highlighting a worsening humanitarian crisis (Zeteo).",
-   "AI hype is meeting stark skepticism as experts warn of a looming bubble and existential risks, while Anthropic’s massive data‑processing achievements spark both awe and caution (Doomberg, Zeteo)."
+   "A state‑wide AI‑driven cyber attack in Kansas has crippled the unemployment system, prompting a disaster declaration and sparking calls for strict liability on AI executives to prevent future critical‑infrastructure failures (The Bulwark).",
+   "Trump’s ongoing corruption is accelerating, with the GSA selling a historic Red Cross headquarters for a fraction of its value and the White House intervening in a Venezuelan gold‑mine dispute, fueling bipartisan calls for impeachment (The Bulwark, First Draft).",
+   "The Epstein Files Transparency Act II passed Congress despite Trump’s veto, exposing a deepening cover‑up that has angered both Trump supporters and critics, while a traveling exhibit of the documents is expanding into a museum (The Bulwark).",
+   "Vice President JD Vance’s AmericaFest was derailed by a vocal “groypers” faction, revealing fractures within the GOP and weakening his bid to succeed Trump amid a broader decline in Trump‑era enthusiasm (The Bulwark).",
+   "Israeli settler violence has driven Christians from the Holy Land, with reports of churches burned and a sharp decline in the Christian population, highlighting escalating religious tensions in the region (Zeteo).",
+   "A measles outbreak has pushed the U.S. out of elimination status, with over 9,000 cases and 22 deaths, underscoring the public health crisis caused by low vaccination rates in certain communities (The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261219113050.3.316345bb5bef6933@mg2.substack.com",
-   "20261219130229.3.1dcd6ae4a916b19b@mg-d1.substack.com",
-   "20261219140215.3.6ae40ae87377a306@mg2.substack.com",
-   "20261219140216.3.d5726d659b3d5eee@mg2.substack.com",
-   "20261219140232.3.ffe079510fde0dbf@mg2.substack.com",
-   "20261219174757.3.0d5c2fe76a274466@mg-d1.substack.com",
-   "20261219180533.3.b4cf0a069c3b42f5@mg2.substack.com",
-   "20261219202029.3.514dbb09684a2f38@mg2.substack.com",
    "20261220100103.3.e8238f9626ac0372@mg-d0.substack.com",
    "20261220113034.3.be39d60a7714be94@mg-d0.substack.com",
    "20261220120127.3.75f477be4ad06d8f@mg2.substack.com",
@@ -39,12 +32,101 @@
    "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
    "20261222010104.3.66245b3fcb8377ba@mg2.substack.com",
    "20261222010923.3.f463a8a850ba11f2@mg2.substack.com",
-   "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com"
+   "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com",
+   "20261222113057.3.db0e0e591159c6bb@mg2.substack.com",
+   "20261222122557.3.f4d25e3855b15fc6@mg-d1.substack.com",
+   "20261222144718.3.7dbf21b606918db3@mg-d0.substack.com",
+   "20261222160621.3.8d358d119ea187a6@mg-d1.substack.com",
+   "20261222170114.3.aeb649940c9d92b1@mg-d1.substack.com",
+   "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com"
   ],
-  "updated": "2026-12-21T20:00-08:00",
+  "updated": "2026-12-22T12:29-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Nuclear Death Horse",
+   "date": "2026-12-22T09:33-08:00",
+   "url": "https://www.thebulwark.com/p/the-nuclear-death-horse",
+   "bullets": [
+    "Kansas governor declared a state of disaster after an AI‑driven cyber attack crippled the state’s unemployment system, highlighting growing fears that AI’s limits and controllability are unknown.",
+    "Deep Claude proposes strict liability for AI executives and boards for six harm categories—chemical/biological weapons, hacking, critical infrastructure, nuclear weapons, nonconsensual deepfakes, and encryption breaking—so companies face criminal and financial penalties if their AI causes harm.",
+    "The author argues AI should be treated as a “nuclear death horse,” requiring both alignment of the technology and alignment of the humans who build and deploy it, and calls for Congress to enact strict liability laws immediately."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222170114.3.aeb649940c9d92b1@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Dr. Hussam Abu Safiya’s Son Tells Zeteo His Dad Needs Saving Before It’s Too Late",
+   "date": "2026-12-22T09:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/dr-hussam-abu-safiya-needs-saving",
+   "bullets": [
+    "Dr. Hussam Abu Safiya, director of Kamal Adwan Hospital, has been held in an Israeli underground detention cell since Dec. 27, 2024, without charge, and his detention order was extended by six months in November alongside 14 other detained doctors.",
+    "His son Elyas says his father was brutally assaulted with an iron hammer, sustaining fractures, and fears his health will not survive the ongoing torture.",
+    "The newsletter includes a free video of Elyas pleading for his father's release and highlights the broader plight of Palestinian doctors in Israeli detention."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222160621.3.8d358d119ea187a6@mg-d1.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Voters Explain Why He Can’t Get Past Epstein",
+   "date": "2026-12-22T08:06-08:00",
+   "url": "https://www.thebulwark.com/p/trump-voters-explain-why-he-cant-get-past-epstein",
+   "bullets": [
+    "Congress overrode Donald Trump’s veto of the Epstein Files Transparency Act II, enacting the law despite his claim it raised constitutional issues and his prior 2025 signing of a similar act",
+    "Trump’s veto deepened base suspicions of a cover‑up, with even staunch MAGA figures like Rep. Tim Burchett calling it “sickening” and Sen. Tommy Tuberville’s “benefit of the doubt” argument failing in focus groups of the 77 million voters he claims support",
+    "The administration appears stuck, as Trump’s constitutional objections are seen as disingenuous and the new law empowers state and local officials to sue the attorney general over Epstein file disclosures"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222144718.3.7dbf21b606918db3@mg-d0.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "An Even Clearer Case for Impeachment",
+   "date": "2026-12-22T06:47-08:00",
+   "url": "https://www.thebulwark.com/p/an-even-clearer-case-for-impeachment",
+   "bullets": [
+    "The GSA is selling the historic Red Cross headquarters—valued at over $111 million—for $25 million to Trump’s presidential library foundation, a fire‑sale near the White House.",
+    "Kristol argues that Trump’s ongoing corruption, foreign‑policy betrayals, mass deportations, and AI neglect make impeachment and removal essential to prevent two more years of dangerous governance.",
+    "He rebuts typical anti‑impeachment arguments by noting the first impeachment didn’t boost Trump’s poll numbers, recent GOP defections could affect Senate votes, and a Vance presidency would be far less harmful than a continued Trump term."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222122557.3.f4d25e3855b15fc6@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Trump’s Brazen Corruption Won’t Take a Holiday",
+   "date": "2026-12-22T04:25-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trumps-brazen-corruption-wont-take",
+   "bullets": [
+    "Reuters reported the White House intervened in a dispute between UAE‑linked International Resources Holding and Gold Reserve, which hired Trump son‑in‑law Michael Boulos, over rights to a Venezuelan gold mine after Trump declared the country “open for business.”",
+    "The Washington Post revealed the GSA sold a historic Red Cross block near the White House to Trump’s presidential library foundation for less than a quarter of its assessed value, without bids, using an obscure statute.",
+    "Rahm Emanuel, in a Washington Post interview, dismissed Medicare‑for‑All as “crazy,” while threatening political opponents with “a broken nose and a dislocated shoulder.”"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222113057.3.db0e0e591159c6bb@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Holiday Hiatus",
+   "date": "2026-12-22T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/holiday-hiatus",
+   "bullets": [
+    "Krugman announces a brief hiatus from his daily Substack, pausing regular posts until likely New Year’s Day, though occasional irregular updates may occur.",
+    "He notes the newsletter now has 677,998 subscribers and reflects on past coverage of Elon Musk’s DOGE and its disastrous impacts."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com",
    "newsletter": "George Conway - The Bulwark",
@@ -4817,121 +4899,15 @@
     "The newsletter promotes a December Bulwark Book Club live discussion with author Carole Hooven on her book about testosterone, scheduled for Dec. 17."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261121193110.3.61d88cf436fbe2de@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Todd Blanche’s Wife Got a Very Suspicious Government Appointment (Andrew Weissmann)",
-   "date": "2026-11-21T11:31-08:00",
-   "url": "https://www.thebulwark.com/p/todd-blanches-wife-got-a-very-suspicious",
-   "bullets": [
-    "Trump’s mob‑style shakedown of major law firms is ongoing, with a revenge investigation that repeatedly loses prosecutors, according to Sarah Longwell and Andrew Weissmann.",
-    "Todd Blanche’s wife received a suspicious NIH appointment, raising questions about political influence and potential conflicts of interest.",
-    "Trump’s pet projects face courtroom setbacks, highlighted by a judge’s extraordinary response to government officials accused of lying in court."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121180122.3.113a312370bf8904@mg-d1.substack.com",
-   "newsletter": "This Week in Palestine | Zeteo",
-   "pub": "zeteo",
-   "subject": "This Week in Palestine: Israeli Settlers Kill Palestinian Grandmother and Israeli Forces Carry Out New Ground Offe…",
-   "date": "2026-11-21T10:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-palestine-israeli-settlers-661",
-   "bullets": [
-    "Israeli settlers shot and killed 72‑year‑old Palestinian woman Fadda Mohammed Fheidat for standing outside her home, and a settler previously charged in a similar killing was seen building a new illegal outpost in the West Bank.",
-    "Israel launched a broad ground offensive in central Gaza, displacing residents again and killing at least seven Palestinians the following day, though Palestinians managed a brief moment of joy at a swimming competition."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121170159.3.8f822f68d98a7891@mg-d0.substack.com",
-   "newsletter": "Jim Swift - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Putin’s Bridge, Hegseth’s Deal, and the New Hunger Games",
-   "date": "2026-11-21T09:01-08:00",
-   "url": "https://www.thebulwark.com/p/putins-bridge-hegseths-deal-and-the",
-   "bullets": [
-    "Mark Hertling explains that Hegseth’s surprise deal in Venezuela involves a covert arms swap that could shift regional power balances, citing unnamed sources and recent troop movements.",
-    "Adrian Carrasquillo outlines the controversial immigration proposal that sparked a firestorm, noting it would cap legal entries at 150,000 annually and impose new biometric checks on asylum seekers.",
-    "Tim Miller reports that Ukraine launched a precision strike on the Crimean bridge—dubbed Putin’s prized bridge—damaging a key rail link and signaling a new escalation in the conflict."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121154009.3.f021e631f12a5833@mg2.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump Scrambles to Put Arsonist in Charge of Fire Investigations",
-   "date": "2026-11-21T07:40-08:00",
-   "url": "https://www.thebulwark.com/p/trump-scrambles-to-put-arsonist-in-charge-of-fire-investigations-gao-eric-ueland",
-   "bullets": [
-    "Trump is pushing Senate Republicans to confirm Eric Ueland, a close ally, as head of the Government Accountability Office, which audits federal spending and can sue the president on Congress’s behalf.",
-    "If confirmed, Ueland would oversee the GAO’s 3,200 staff, potentially shielding Trump from investigations into alleged budget law violations and undermining congressional oversight.",
-    "The author warns this move threatens separation of powers and could enable broader corruption across the executive branch and private sector."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121150212.3.0fde6fda2cdf9f10@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "What Steps Must the U.S. Take to Repair Democracy?",
-   "date": "2026-11-21T07:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/what-steps-must-the-us-take-to-repair",
-   "bullets": [
-    "The November 7, 2026 Zeteo live conversation features Pulitzer‑winner Anne Applebaum and John Harwood outlining how to rebuild U.S. institutions, curb corruption, codify post‑Trump norms, and ensure future presidents prioritize allies."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121140415.3.0beb4abb5ef224bd@mg-d1.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "“But in the more tender moments, I still sometimes wonder whether I’ve failed them”",
-   "date": "2026-11-21T06:04-08:00",
-   "url": "https://post.substack.com/p/but-in-the-more-tender-moments-i",
-   "bullets": [
-    "Salon announced it will shut down after a 31‑year run, ending its evolution from a 1990s cultural site to a political commentary outlet led by editor Joan Walsh.",
-    "Grand Theft Auto VI launched 1 day, 11 hours ago, prompting marathon play sessions, food‑filled gaming marathons and observers noting a dip in GDP as workers skip work for the game.",
-    "Ali Kriegsman’s essay reflects on abandoning her lifelong drive for achievement, describing a sudden personal shift that left her questioning identity without the ego‑fuelled ambition."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121120727.3.78784f8629cadf26@mg-d1.substack.com",
-   "newsletter": "Sarah Longwell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Jessica Tarlov Explains Why Your Arguments With MAGA Never Go Anywhere",
-   "date": "2026-11-21T04:07-08:00",
-   "url": "https://www.thebulwark.com/p/jessica-tarlov-explains-why-your",
-   "bullets": [
-    "Jessica Tarlov advises on how to engage (or not) with MAGA relatives at Thanksgiving, offering practical tactics to keep political debates from derailing family gatherings.",
-    "She promotes her new book, I Disagree: Winning Arguments Without Losing Friends, which outlines strategies for persuasive yet respectful discourse.",
-    "The Bulwark announces a new investigative podcast, Reporter and the Spy, debuting Sunday with journalist Michael Weiss and former CIA officer Marc Polymeropoulos."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121113047.3.beed69372819150f@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Powerful and the Pitiful",
-   "date": "2026-11-21T03:30-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-powerful-and-the-pitiful",
-   "bullets": [
-    "Krugman argues that the Shenzhen summit was a hollow “Yalta”‑style show, with Xi as the only true great‑power leader while Putin and Trump appeared diminished on the world stage.”,"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 80,
-  "total": 362
+  "shown": 76,
+  "total": 360
  },
  "brief_status": {
-  "tried": "2026-12-21T20:00-08:00",
-  "ok": true
+  "tried": "2026-12-22T12:29-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
