@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-21T14:09-08:00",
+ "updated": "2026-12-21T20:00-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The GOP’s 2028 primary is collapsing under Trump’s shadow, with voters labeling him a liability and boosting Marco Rubio while JD Vance’s bid falters amid heckles from white‑nationalist factions (The Bulwark, Zeteo).",
-   "Israel’s new government is intensifying a brutal campaign against Christians and Palestinians, driving thousands to flee and killing children in Gaza while arresting over a thousand Palestinians in the West Bank (Zeteo, The Bulwark).",
-   "The Trump administration’s refusal to release full Epstein files and its continued obstruction of justice has deepened a national scandal that now threatens to expose a network of powerful allies shielding the former president (The Bulwark).",
-   "AI hype is cooling as experts warn of a bubble, with Anthropic’s Claude Conjectures program and Gensler’s forecast of a 2027 peak prompting investors to shift away from high‑growth tech toward lower‑valuation, infrastructure‑focused stocks (Citrini, Doomberg, Krugman).",
-   "The U.S. healthcare system remains the most expensive and least effective among wealthy nations, with cost‑control measures slowing growth but still leaving life expectancy four years below peers (Krugman).",
-   "A bipartisan push for affordable housing and economic relief is gaining traction as Democrats, now holding both chambers, propose ending the Iran war, cutting tariffs, and raising the minimum wage to curb rising consumer costs (Zeteo)."
+   "The GOP’s internal fractures are on full display as JD Vance faces hostile groypers and Trump’s lingering dominance threatens any anti‑Trump candidacy (The Bulwark, Zeteo).",
+   "Democratic leaders are warned they are underestimating rising voter anger, prompting calls for a more aggressive agenda on affordability and accountability before 2027 (Zeteo).",
+   "The fallout from the Epstein files continues to expose deep‑rooted financial corruption tied to the Trump era, with new museum projects and congressional pushes for transparency (The Bulwark).",
+   "Israel’s escalating settler violence is driving Christians from holy sites and intensifying civilian casualties in Gaza, highlighting a worsening humanitarian crisis (Zeteo).",
+   "AI hype is meeting stark skepticism as experts warn of a looming bubble and existential risks, while Anthropic’s massive data‑processing achievements spark both awe and caution (Doomberg, Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261218223823.3.53d058be62221101@mg2.substack.com",
-   "20261219010122.3.5f6a8289b7dabcb9@mg-d1.substack.com",
-   "20261219012748.3.2edcf13aac5b32d2@mg-d0.substack.com",
    "20261219113050.3.316345bb5bef6933@mg2.substack.com",
    "20261219130229.3.1dcd6ae4a916b19b@mg-d1.substack.com",
    "20261219140215.3.6ae40ae87377a306@mg2.substack.com",
@@ -40,12 +36,57 @@
    "20261221142243.3.fe907a029b01ba73@mg-d1.substack.com",
    "20261221160101.3.51c5358a4fb9ac96@mg2.substack.com",
    "20261221174435.3.b2ca2cb315210227@mg2.substack.com",
-   "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com"
+   "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
+   "20261222010104.3.66245b3fcb8377ba@mg2.substack.com",
+   "20261222010923.3.f463a8a850ba11f2@mg2.substack.com",
+   "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com"
   ],
-  "updated": "2026-12-21T14:09-08:00",
+  "updated": "2026-12-21T20:00-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com",
+   "newsletter": "George Conway - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Incredible Story Behind the Epstein Files Museum (w/ David Garrett)",
+   "date": "2026-12-21T18:50-08:00",
+   "url": "https://www.thebulwark.com/p/the-incredible-story-behind-the-epstein",
+   "bullets": [
+    "David Garrett printed 3.5 million pages of Epstein documents and created a traveling exhibit that became a reading room where survivors gather.",
+    "Garrett says many businesses refused to work with him due to the controversy, but he plans to expand the project into a museum documenting financial corruption linked to the Trump presidency.",
+    "George Conway promotes the interview as a paid‑member perk, offering a free first month for new subscribers."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222010923.3.f463a8a850ba11f2@mg2.substack.com",
+   "newsletter": "Will Sommer - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "JD Vance’s Groyper Problem Is Very Real",
+   "date": "2026-12-21T17:09-08:00",
+   "url": "https://www.thebulwark.com/p/jd-vance-groyper-problem-is-very-real",
+   "bullets": [
+    "At Turning Point USA’s AmericaFest in Phoenix, Vice President JD Vance’s speech was repeatedly disrupted by “groypers” chanting “Never Vance,” and he fell from 84% to 44% in the TPUSA straw poll for preferred 2028 candidates, trailing Marco Rubio’s 30%.",
+    "Vance’s ties to tech billionaire Peter Thiel, his mixed‑race family, and support for Trump‑era policies like the Iran war have angered young far‑right activists, who now rally around fringe figure Johnny McEntee, even receiving a “friendly call” from Donald Trump.",
+    "Ben Shapiro warned Vance is caught in a “catch‑22,” having aligned with the terminally online right that alienates mainstream Republican voters and threatens his 2028 ambitions."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222010104.3.66245b3fcb8377ba@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Dems Warn Their Leaders Are Badly ‘Underestimating the Rage From Our Voters’",
+   "date": "2026-12-21T17:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/dems-leaders-rage-voters",
+   "bullets": [
+    "Democratic activists warn party leaders that voter fury, noted as rising in 2025, will produce primary challenges by 2028 unless the party shows “spine and backbone” within the first six months of 2027.",
+    "They contrast Democrats’ failure to channel anger with Republicans’ historic success, citing the GOP’s harnessing of Tea Party rage in 2015 and continued exploitation of voter wrath through Trump’s second term.",
+    "If Democrats do not adapt, activists predict a larger base revolt that could undermine the party’s electoral prospects in upcoming cycles."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
    "newsletter": "Zeteo",
@@ -4883,45 +4924,6 @@
     "Krugman argues that the Shenzhen summit was a hollow “Yalta”‑style show, with Xi as the only true great‑power leader while Putin and Trump appeared diminished on the world stage.”,"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261121023129.3.aa694192efe43794@mg-d0.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Anne Applebaum: All the Corruption, All the Time",
-   "date": "2026-11-20T18:31-08:00",
-   "url": "https://www.thebulwark.com/p/anne-applebaum-all-the-corruption",
-   "bullets": [
-    "The Bulwark launches a new Sunday podcast, “Reporter and the Spy,” featuring investigative journalist Michael Weiss and former CIA officer Marc Polymeropoulus to dissect covert ops, Russia, Ukraine, the Middle East and other global conflicts.",
-    "Anne Applebaum joins Tim Miller to discuss her critique of Trump’s recent summit, Kushner’s war‑profiteering, ongoing U.S. corruption scandals, Europe’s shift away from Starlink, and U.S. actions in Venezuela."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121020149.3.08ba8023acb35317@mg-d0.substack.com",
-   "newsletter": "This Week in Democracy",
-   "pub": "zeteo",
-   "subject": "This Week in Democracy – Week 96: Trump Lays Groundwork to Fight Oversight Investigations",
-   "date": "2026-11-20T18:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-96-trump",
-   "bullets": [
-    "Trump held a trilateral summit with Xi Jinping and Vladimir Putin, offering glowing praise but no policy breakthroughs, while his administration struggled with cyber‑infrastructure outages, including at the NSA.",
-    "The DOJ sent threatening letters to Democratic lawmakers—including Senators Elizabeth Warren and Adam Schiff—warning of legal consequences for pursuing investigations, and the White House counsel claimed it need not preserve documents for oversight.",
-    "ICE detained green‑card holders for minor, decades‑old violations and paid AT&T millions for raw call‑record data, sparking civil‑liberty concerns, while a CFTC fraud probe into Trump’s 2025 memecoin was abandoned despite $636 million earnings and $4 billion losses to investors."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261121000120.3.ca2d43237cd586b1@mg2.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Fight the Future",
-   "date": "2026-11-20T16:01-08:00",
-   "url": "https://www.thebulwark.com/p/fight-the-future-530",
-   "bullets": [
-    "The Secret Podcast episode covers topics ranging from pinball and income inequality to Trump’s three‑way relationship with Putin and Xi, House Democrats’ stance on Iran war funding, Elon Musk’s dismissal of MAGA, Thanksgiving traditions, and why The Bulwark remains unsold."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -4929,8 +4931,7 @@
   "total": 362
  },
  "brief_status": {
-  "tried": "2026-12-21T14:09-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-12-21T20:00-08:00",
+  "ok": true
  }
 }
