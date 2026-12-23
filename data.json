@@ -1,26 +1,18 @@
 {
- "updated": "2026-12-22T19:25-08:00",
+ "updated": "2026-12-23T12:01-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s entrenched corruption resurfaces as the DOJ hides the Comey indictment, the Epstein Files Transparency Act passes over his veto, and his presidential library buys a historic Red Cross building at a fire‑sale price (The Bulwark, Zeteo).",
-   "AI‑driven threats dominate the agenda, from a Kansas cyber‑attack crippling unemployment services to warnings that AI could pose existential risks and calls for strict liability for AI executives (The Bulwark, Zeteo, Doomberg).",
-   "Turning Point USA’s AmericaFest collapses under internal gender‑gap criticism and violent groypers, sinking JD Vance’s poll numbers and exposing the GOP’s fracturing right‑wing alliances (The Bulwark).",
-   "Israel’s escalating settler violence drives a sharp exodus of Christians from the Holy Land, highlighting a broader pattern of religious persecution and geopolitical tension (Zeteo).",
-   "Democratic leaders are warned they are underestimating voter rage, prompting calls for swift policy action on the Iran war, tariffs, and cost‑of‑living pressures as they brace for 2028 primaries (Zeteo).",
-   "Paul Krugman announces a holiday hiatus, pausing his daily Substack after reflecting on the fallout from Elon Musk’s DOGE fiasco and ongoing healthcare cost debates (Paul Krugman)."
+   "The Trump administration’s latest corruption scandals—from a $25 million fire‑sale of the historic Red Cross headquarters to secret deals on Venezuelan gold and a planned Cuban invasion—are prompting bipartisan calls for impeachment and legal blockades (The Bulwark, Zeteo).",
+   "Congressional and executive leaders are racing to tighten U.S. semiconductor and AI export controls, with the bipartisan MATCH Act and Export Controls Modernization Act passing unanimously, signaling a new tech‑warfront against China (Paul Krugman, The Bulwark).",
+   "Turning Point USA’s AmericaFest revealed deep fractures on the GOP right, as JD Vance was booed by “groypers” and women were largely absent from the speaker lineup, highlighting a gender and ideological split within the party (The Bulwark).",
+   "The American Dream mall’s transformation into a Gen Z‑driven cultural hub underscores a broader shift from status‑based consumption to digital‑life‑centered retail, reshaping how young Americans experience public spaces (The Substack Post).",
+   "Human rights concerns are intensifying, with Israeli settlers driving Christians from the Holy Land and a detained Palestinian doctor reportedly tortured, while U.S. officials debate the moral costs of foreign policy moves (Zeteo).",
+   "Doomberg warns that the rapid, unanimous passage of AI chip export bans may be part of a covert U.S. strategy to monopolize advanced AI, raising the risk of even harsher future actions against China (Doomberg)."
   ],
   "by": "groq",
   "ids": [
-   "20261220100103.3.e8238f9626ac0372@mg-d0.substack.com",
-   "20261220113034.3.be39d60a7714be94@mg-d0.substack.com",
-   "20261220120127.3.75f477be4ad06d8f@mg2.substack.com",
-   "20261220130208.3.53fec0f7403922cf@mg2.substack.com",
-   "20261220150215.3.9eeec0416e3daac6@mg2.substack.com",
-   "20261220190152.3.51015c0ad882e8b9@mg-d1.substack.com",
-   "20261220191015.3.3762c9f5331badde@mg-d0.substack.com",
-   "20261220192233.3.1dfa4fef12c10801@mg-d0.substack.com",
    "20261220214241.3.1b029a10e8dfc8ae@mg-d1.substack.com",
    "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com",
    "20261221030129.3.96610d91beacedf4@mg-d1.substack.com",
@@ -41,12 +33,160 @@
    "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com",
    "20261222204054.3.9902b14f432fb265@mg-d0.substack.com",
    "20261222220127.3.ba0b9d6c415ebe0c@mg-d1.substack.com",
-   "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com"
+   "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com",
+   "20261223100148.3.887930bddfba1f92@mg-d1.substack.com",
+   "20261223120207.3.bdad4fd5988cb42d@mg-d0.substack.com",
+   "20261223121153.3.9bb393c47b583620@mg-d1.substack.com",
+   "20261223140832.3.e5229c13a45d64d1@mg2.substack.com",
+   "20261223142915.3.80fca437d944cc5e@mg-d1.substack.com",
+   "20261223153632.3.8f1bf6ed01768f5a@mg2.substack.com",
+   "20261223170046.3.a4e61b7535a67763@mg2.substack.com",
+   "20261223172704.3.3e8a5ae423eb2384@mg-d0.substack.com",
+   "20261223173033.3.c1b10319a486c5b0@mg-d0.substack.com",
+   "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com"
   ],
-  "updated": "2026-12-22T19:25-08:00",
+  "updated": "2026-12-23T12:01-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Happy XMas (War Is Coming?)",
+   "date": "2026-12-23T09:37-08:00",
+   "url": "https://www.thebulwark.com/p/happy-xmas-war-is-coming-cuba",
+   "bullets": [
+    "The author argues Trump may be planning a Cuban invasion, citing his legacy ambitions, Rubio’s pressure, a recent tweet from Sen. Jerry Moran, and Cuba’s weak regime, economy, and diaspora potential.",
+    "He warns that even a bloodless regime change would require U.S. troops for relief, risk creating a kleptocratic puppet state, and could backfire disastrously like Haiti.",
+    "A separate parody piece claims a fentanyl dealer calculates a net positive lives‑saved ratio by donating a fraction of sales to malaria nets, illustrating absurd effective‑altruism logic."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223173033.3.c1b10319a486c5b0@mg-d0.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "Is the mall still where Americans go to dream?",
+   "date": "2026-12-23T09:30-08:00",
+   "url": "https://post.substack.com/p/is-the-mall-still-where-americans",
+   "bullets": [
+    "The American Dream mall in East Rutherford, a 1,500‑sq‑ft indoor theme park with a ski slope, water park, aquarium, and ice rink, remains a cultural hub where Gen Z shoppers—often queer, athleisure‑wearing, and working retail—buy K‑pop merch, Lolita fashion, and Korean beauty products, reflecting a shift from status to digital‑life‑based consumption.",
+    "The author notes that traditional mall brands like Victoria’s Secret and Abercrombie & Fitch have rebounded, while shoppers like Aspen, Venus, and Jason prioritize gifts for parents over luxury items, citing personal wish lists and concerns about online ordering and package theft.",
+    "Despite the mall’s symbolic decline, its oversized, immersive environment continues to attract visitors for experiential shopping, with features such as Tom Brady’s trading card depot and Hermès, illustrating the mall’s resilience and evolving consumer demographics."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223172704.3.3e8a5ae423eb2384@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "The Chips Have Hit the Fan",
+   "date": "2026-12-23T09:27-08:00",
+   "url": "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan",
+   "bullets": [
+    "The Export Controls Modernization Act passed both houses 331‑0, imposing strict limits on U.S. semiconductor exports to China and threatening sanctions on allies who do not comply, with a 150‑day implementation window.",
+    "Krugman argues the bill is necessary because the Trump administration’s lax controls let Iranian drones acquire Nvidia chips via Southeast Asian and Chinese middlemen, exposing national‑security risks.",
+    "He warns that Trump may veto but Congress should override; European objections focus on extraterritoriality, yet the bill aligns U.S. and European security interests and could provoke Chinese retaliation over rare‑earth supplies."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223170046.3.a4e61b7535a67763@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "7 Jesus Quotes That Republicans Should Try and Remember This Christmas",
+   "date": "2026-12-23T09:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/7-jesus-quotes-that-republicans-should",
+   "bullets": [
+    "Jesus’s teachings in the New Testament urge rich Christians to sell possessions, give to the poor, and warn that wealth hinders entry into heaven, echoing progressive values of equality and charity.",
+    "He repeatedly commands love for neighbors, enemies, and the marginalized, advocating generosity toward the poor, disabled, and those who cannot repay, framing service as the path to greatness."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223153632.3.8f1bf6ed01768f5a@mg2.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Former Commerce Secretary Tears Into Howard Lutnick’s Incompetence (w/ Gina Raimondo)",
+   "date": "2026-12-23T07:36-08:00",
+   "url": "https://www.thebulwark.com/p/former-commerce-secretary-tears-into",
+   "bullets": [
+    "Former Commerce Secretary Gina Raimondo accuses her successor Howard Lutnick of “an unforgivable amount of incompetence” over the U.S. AI race with China and chip export policy.",
+    "Raimondo warns that unchecked AI and Nvidia’s dominance could threaten American workers while urging Democrats to reconsider excluding women from the 2028 presidential race.",
+    "She highlights recent U.S. clearance of Nvidia chips to Chinese firms with empty offices and ties that raise national security concerns."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223142915.3.80fca437d944cc5e@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Listening In On Trump",
+   "date": "2026-12-23T06:29-08:00",
+   "url": "https://www.thebulwark.com/p/listening-in-on-trump",
+   "bullets": [
+    "UAE-backed entity sold its 49% stake in Trump’s World Liberty Financial to a trust led by former Senator Tom Harkin after a $500 million purchase, just before Democratic oversight and UAE acquisition of U.S. AI chips.",
+    "Trump’s private conversation reveals his plan to secure a third term by manipulating GOP primaries, exploiting constitutional loopholes, and leveraging alliances with Putin, Xi, and tech elites while warning that impeachment could derail his comeback."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223140832.3.e5229c13a45d64d1@mg2.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Expiring at Midnight: Holiday Bonus Offer",
+   "date": "2026-12-23T06:08-08:00",
+   "url": "https://newsletter.doomberg.com/p/expiring-at-midnight-holiday-bonus-a52",
+   "bullets": [
+    "The holiday bonus offer expires at midnight, granting an upgraded subscription that adds two presentations—'Basin Kings: How the Rice Family Conquered Appalachia' and 'Sector Deep‑Dive: North American Midstream'—plus inbox delivery of every new Doomberg article and archive access to 520+ pieces.",
+    "'Basin Kings' examines EQT, the U.S.'s leading natural‑gas producer, tracing the Rice family’s $30 million startup to a multi‑billion‑dollar enterprise and analyzing the Range Resources merger and future strategy.",
+    "The 'North American Midstream' deep dive covers revenue and pricing models, MLP structures, asset quality, strategic positioning, and reviews ten publicly traded midstream companies."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223121153.3.9bb393c47b583620@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "Dems Plan ‘Legal Blockade’ to Stop Trump’s Red Cross Theft",
+   "date": "2026-12-23T04:11-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/dems-plan-legal-blockade-to-stop",
+   "bullets": [
+    "Trump is pushing a deal to transfer the historic American Red Cross headquarters in DC to his private presidential library foundation for far below market value, using a GSA sale that bypassed competitive bidding and cites an obscure statute.",
+    "Democratic leaders including Rep. Jamie Raskin and Senator Maggie Hassan are organizing a \"legal blockade\"—filing FOIA requests, pursuing lawsuits, and leveraging congressional oversight—to block the sale they deem illegal and akin to selling national monuments.",
+    "The Washington Post reports the property, granted to the Red Cross by Congress over a century ago and a Civil War women’s memorial, is being sold for less than a quarter of its assessed value, prompting liberal legal groups to prepare aggressive challenges."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223120207.3.bdad4fd5988cb42d@mg-d0.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "Public health (ish) on the bookshelf",
+   "date": "2026-12-23T04:02-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/public-health-ish-on-the-bookshelf",
+   "bullets": [
+    "Mónica Guzmán’s *I Never Thought of It That Way* argues that bridging vaccine‑debate divides requires curiosity and respectful conversation, offering practical tools for public‑health workers to engage opponents rather than win arguments.",
+    "Robert D. Putnam’s *The Upswing* traces America’s early‑20th‑century surge in cooperation, its 1970s peak, and subsequent decline, contending that a new upswing is possible but may need a collective crisis to trigger it.",
+    "Steven Johnson’s *The Ghost Map* recounts John Snow’s 1854 cholera investigation, showing how shoe‑leather epidemiology and mapping disproved miasma theory and reshaped modern public‑health practice."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223100148.3.887930bddfba1f92@mg-d1.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Splitting Aces",
+   "date": "2026-12-23T02:01-08:00",
+   "url": "https://open.substack.com/pub/doomberg/p/splitting-aces",
+   "bullets": [
+    "Doomberg argues that the rapid bipartisan passage of the MATCH Act—export controls on advanced AI chips, approved 331‑0 in the House and unanimously in the Senate—supports his model that the US is secretly trying to monopolize recursive self‑improvement AI and block China’s access.",
+    "He warns that if this model holds, the US may soon take far more aggressive actions, potentially including attacks on Taiwan’s TSMC foundries, as the Pentagon seeks to secure ‘God Mode’ AI capabilities.",
+    "The newsletter also promotes a limited‑time holiday bonus offering two free bonus presentations with an annual subscription purchase."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com",
    "newsletter": "Tim, Sarah and JVL - The Bulwark",
@@ -4862,82 +5002,14 @@
     "The hosts claim an isolationist U.S. is ill‑prepared for a surge of international crises."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261122200107.3.ccc656e0c32817ae@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "These 7 Progressives Flipped Red Seats – and Deserve Your Attention",
-   "date": "2026-11-22T12:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/these-7-progressives-flipped-red",
-   "bullets": [
-    "Democrats flipped nine Republican Senate seats in the 2026 midterms and are projected to hold 259 House seats, the largest Democratic majority in decades.",
-    "The article highlights seven progressive and populist candidates—including Abdul El‑Sayed, Troy Jackson, and Peggy Flanagan—who won formerly Republican seats and merit closer attention."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261122160252.3.8e6ffa5f736124f2@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Meet Chuck Schumer’s (Fake) Senate Campaign Consultant 😉",
-   "date": "2026-11-22T08:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/why-chuck-schumer-should-be-senate",
-   "bullets": [
-    "Democrats won the November 2026 midterms, but many voters fear establishment figure Chuck Schumer, 75, becoming Senate majority leader, preferring change over his Wall Street‑friendly reputation.",
-    "Zeteo’s mock Democratic consultant Frank Cappello touts Schumer’s half‑century congressional experience as a selling point, blaming Kamala Harris for the party’s 2024 losses and pitching taglines like “Schumer can’t come sooner.”",
-    "The accompanying video, freely available, presents Cappello’s satirical case for Schumer’s leadership and invites viewers to share their favorite tagline."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261122130354.3.d03bb77465e1d6fe@mg-d0.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Rising MAGA Star Has Secret Ties to a Russian Intel Op",
-   "date": "2026-11-22T05:03-08:00",
-   "url": "https://www.thebulwark.com/p/rising-maga-star-elizabeth-lane-has-secret-ties-russian-intelligence",
-   "bullets": [
-    "Elizabeth Lane, a Georgian‑born right‑wing commentator who exploded from under 1,000 followers to ~70,000 YouTube subs after a Tucker Carlson interview, has been linked via hacked laptop messages to Russian defector John Mark Dougan and former British soldier Michael Lee Gareth Jones, suggesting possible coordination with Russian intelligence.",
-    "The leaked communications, posted online after Dougan’s laptop was “poisoned,” include Lane’s praise for Putin using tactical nukes on the UK and her advocacy for the U.S. leaving NATO, while Dougan admits about 10% of the material may be fabricated but provides no detail on what is false."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261122120139.3.c5961e65a315ccc1@mg2.substack.com",
-   "newsletter": "James Horton, PhD. from Moonshots",
-   "pub": "jimhorton",
-   "subject": "Put Some Blood In It",
-   "date": "2026-11-22T04:01-08:00",
-   "url": "https://jimhorton.substack.com/p/put-some-blood-in-it",
-   "bullets": [
-    "Horton argues Nietzsche’s “bloodwriting” is elitist, claiming only great souls can write from lived, embodied experience, while ordinary “plebs” should mimic greatness by physically confronting life’s challenges.",
-    "He uses this framework to critique AI‑generated prose, saying AI strips writing of personal “terroir” and “grassiness,” producing bland, mass‑produced text that feels inauthentic to readers.",
-    "Horton proposes principles—Terroir (personal flavor) and Grassiness (real‑world contact)—to evaluate AI writing, urging writers to preserve these qualities rather than rely on “one‑prompt chump” outputs."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261122114437.3.03f4009817e50d75@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "A New Agenda for Healthcare Reform, Part I",
-   "date": "2026-11-22T03:44-08:00",
-   "url": "https://paulkrugman.substack.com/p/a-new-agenda-for-healthcare-reform",
-   "bullets": [
-    "The 2024 midterms gave Democrats a 14‑point popular‑vote lead in the House—the biggest margin since 1974—but without veto‑proof majorities they must plan a 2028 platform now.",
-    "Krugman argues Democrats should use a 2027 congressional takeover to restore Obamacare subsidies, reverse restrictive Medicaid rules, and address the 12 million Americans who have already lost coverage.",
-    "He warns that, given Trump’s unpopularity, a 2028 Democratic trifecta is likely, so the party should craft a broader reform agenda moving toward near‑universal coverage beyond merely undoing Trump‑era cuts."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 75,
-  "total": 362
+  "shown": 76,
+  "total": 367
  },
  "brief_status": {
-  "tried": "2026-12-22T19:25-08:00",
+  "tried": "2026-12-23T12:01-08:00",
   "ok": true
  }
 }
