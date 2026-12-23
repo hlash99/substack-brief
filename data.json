@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T12:29-08:00",
+ "updated": "2026-12-22T19:25-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "A state‑wide AI‑driven cyber attack in Kansas has crippled the unemployment system, prompting a disaster declaration and sparking calls for strict liability on AI executives to prevent future critical‑infrastructure failures (The Bulwark).",
-   "Trump’s ongoing corruption is accelerating, with the GSA selling a historic Red Cross headquarters for a fraction of its value and the White House intervening in a Venezuelan gold‑mine dispute, fueling bipartisan calls for impeachment (The Bulwark, First Draft).",
-   "The Epstein Files Transparency Act II passed Congress despite Trump’s veto, exposing a deepening cover‑up that has angered both Trump supporters and critics, while a traveling exhibit of the documents is expanding into a museum (The Bulwark).",
-   "Vice President JD Vance’s AmericaFest was derailed by a vocal “groypers” faction, revealing fractures within the GOP and weakening his bid to succeed Trump amid a broader decline in Trump‑era enthusiasm (The Bulwark).",
-   "Israeli settler violence has driven Christians from the Holy Land, with reports of churches burned and a sharp decline in the Christian population, highlighting escalating religious tensions in the region (Zeteo).",
-   "A measles outbreak has pushed the U.S. out of elimination status, with over 9,000 cases and 22 deaths, underscoring the public health crisis caused by low vaccination rates in certain communities (The Bulwark)."
+   "Trump’s entrenched corruption resurfaces as the DOJ hides the Comey indictment, the Epstein Files Transparency Act passes over his veto, and his presidential library buys a historic Red Cross building at a fire‑sale price (The Bulwark, Zeteo).",
+   "AI‑driven threats dominate the agenda, from a Kansas cyber‑attack crippling unemployment services to warnings that AI could pose existential risks and calls for strict liability for AI executives (The Bulwark, Zeteo, Doomberg).",
+   "Turning Point USA’s AmericaFest collapses under internal gender‑gap criticism and violent groypers, sinking JD Vance’s poll numbers and exposing the GOP’s fracturing right‑wing alliances (The Bulwark).",
+   "Israel’s escalating settler violence drives a sharp exodus of Christians from the Holy Land, highlighting a broader pattern of religious persecution and geopolitical tension (Zeteo).",
+   "Democratic leaders are warned they are underestimating voter rage, prompting calls for swift policy action on the Iran war, tariffs, and cost‑of‑living pressures as they brace for 2028 primaries (Zeteo).",
+   "Paul Krugman announces a holiday hiatus, pausing his daily Substack after reflecting on the fallout from Elon Musk’s DOGE fiasco and ongoing healthcare cost debates (Paul Krugman)."
   ],
   "by": "groq",
   "ids": [
@@ -38,12 +38,57 @@
    "20261222144718.3.7dbf21b606918db3@mg-d0.substack.com",
    "20261222160621.3.8d358d119ea187a6@mg-d1.substack.com",
    "20261222170114.3.aeb649940c9d92b1@mg-d1.substack.com",
-   "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com"
+   "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com",
+   "20261222204054.3.9902b14f432fb265@mg-d0.substack.com",
+   "20261222220127.3.ba0b9d6c415ebe0c@mg-d1.substack.com",
+   "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com"
   ],
-  "updated": "2026-12-22T12:29-08:00",
+  "updated": "2026-12-22T19:25-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com",
+   "newsletter": "Tim, Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "TPUSA’s Speed Dating Event Was Everything You’d Imagine",
+   "date": "2026-12-22T16:48-08:00",
+   "url": "https://www.thebulwark.com/p/tpusas-speed-dating-event-was-everything",
+   "bullets": [
+    "Tim, Sarah, and JVL note that Turning Point USA’s AmericaFest featured a near‑absence of women speakers, highlighting a broader gender‑gap issue within the organization’s lineup.",
+    "They report JD Vance’s support plummeting in the conference straw poll—from a leading position to a marginal share—while organizers awkwardly silenced hecklers and a former Trump White House aide, Johnny McEntee, generated unexpected buzz at the event.",
+    "The hosts discuss speculation that Ron DeSantis may skip a 2028 presidential run, and they conclude with Tim’s visit to the Dilley Detention Center, arguing that immigration enforcement must be reformed now that the Trump era is over."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222220127.3.ba0b9d6c415ebe0c@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Epstein Called Him an ‘Adequate Oligarch.’ Now He’s Buying a Big Stake in MS NOW’s Owner",
+   "date": "2026-12-22T14:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/epstein-called-him-an-adequate-oligarch",
+   "bullets": [
+    "Len Blavatnik, a Soviet‑born billionaire and top Republican donor who gave $1 million to Trump’s 2017 inauguration, bought a 33⅓% voting stake in Versant, the parent of liberal cable network MS NOW, after Comcast’s Brian Roberts sold his Class B shares",
+    "Blavatnik, linked to pro‑Israel philanthropy and a post‑Oct 7 WhatsApp group pressuring NYC Mayor Eric Adams to police pro‑Palestinian protests, was named an “adequate” Russian oligarch in Jeffrey Epstein’s files",
+    "The newsletter also flags Fox’s Jesse Watters for anti‑Jewish remarks about Senator Jon Ossoff and notes CNN’s technical issues and David Ellison’s use of a self‑described Islamophobe in a Warner Bros. deal"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261222204054.3.9902b14f432fb265@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell—The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s DOJ Got Caught Hiding Its Latest Comey Faceplant (w/ Andrew Weissmann)",
+   "date": "2026-12-22T12:40-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-doj-got-caught-hiding-its",
+   "bullets": [
+    "Sarah Longwell and former DOJ prosecutor Andrew Weissmann detail how the Trump Justice Department attempted to conceal its failure to indict former FBI Director James Comey, citing internal memos and email deletions.",
+    "They outline upcoming legal battles over the release of Epstein's files and warn that a congressional probe into Trump’s personal lawyer could reveal further corruption within the administration.",
+    "The episode, released on December 22, 2026, is available as a video/audio interview on Substack."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261222173325.3.b17bb11eeb7402b6@mg2.substack.com",
    "newsletter": "JVL - The Bulwark",
@@ -4885,29 +4930,14 @@
     "He warns that, given Trump’s unpopularity, a 2028 Democratic trifecta is likely, so the party should craft a broader reform agenda moving toward near‑universal coverage beyond merely undoing Trump‑era cuts."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261122013043.3.6ff44ee1ed6ac105@mg-d1.substack.com",
-   "newsletter": "Mona Charen - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump May Have Ruined Both Vance and Rubio’s Futures (w/ Will Saletan)",
-   "date": "2026-11-21T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/trump-may-have-ruined-both-vance",
-   "bullets": [
-    "Charen and Saletan argue Trump’s overt friendliness with Putin and Xi has eroded U.S. global standing and is now turning against his own vice president JD Vance, jeopardizing Vance’s political future.",
-    "They criticize the GOP’s direction, labeling Trump’s Cabinet as \"staggering incompetence\" and noting Republican nominees who still deny the 2020 election results and the January 6 attack.",
-    "The newsletter promotes a December Bulwark Book Club live discussion with author Carole Hooven on her book about testosterone, scheduled for Dec. 17."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 76,
-  "total": 360
+  "shown": 75,
+  "total": 362
  },
  "brief_status": {
-  "tried": "2026-12-22T12:29-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-12-22T19:25-08:00",
+  "ok": true
  }
 }
