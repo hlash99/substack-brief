@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:01-08:00",
+ "updated": "2026-12-23T19:30-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -49,6 +49,71 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261224010051.3.a0aadf846695bc80@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "David French: Trump Is Just Looting the Country",
+   "date": "2026-12-23T17:00-08:00",
+   "url": "https://www.thebulwark.com/p/david-french-trump-is-just-looting",
+   "bullets": [
+    "ProPublica’s investigation details dollar‑by‑dollar payouts from Trump’s crypto venture, prompting Tim Miller to urge Democrats to pursue a second impeachment and suggesting GOP senators may now see impeachment as politically viable.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223214532.3.6cf5974bfc6bf0bb@mg-d1.substack.com",
+   "newsletter": "Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Impeachment of the Magi",
+   "date": "2026-12-23T13:45-08:00",
+   "url": "https://www.thebulwark.com/p/the-impeachment-of-the-magi",
+   "bullets": [
+    "The upcoming Bulwark+ Christmas episode features Sarah and JVL debating topics like Joni Ernst's push to remove the Secretary of Defense, Trump's interest in the Red Cross building, a proposed Cuban invasion, and Bill Kristol's call to impeach Trump."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223210044.3.8dd73bc4b9083879@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Is Donald Trump the Antichrist?",
+   "date": "2026-12-23T13:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/is-donald-trump-the-antichrist",
+   "bullets": [
+    "The author argues that evangelical Christians’ support for Donald Trump contradicts New Testament teachings on poverty, hospitality, and caring for immigrants, highlighting a moral dissonance.",
+    "Trump is portrayed as a self‑professed libertine accused by over a dozen women of sexual misconduct and alleged financial exploitation, which the author says makes him the antithesis of Jesus.",
+    "The piece suggests that evangelicals may view Trump as a deceptive figure—potentially the Antichrist—who lures believers into betraying their faith and facing spiritual ruin."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223205427.3.46f175300b1d3de1@mg2.substack.com",
+   "newsletter": "Pete Buttigieg",
+   "pub": "petebuttigieg",
+   "subject": "What I Saw in 2026 and What Comes Next",
+   "date": "2026-12-23T12:54-08:00",
+   "url": "https://petebuttigieg.substack.com/p/what-i-saw-across-america-in-2026",
+   "bullets": [
+    "Buttigieg reports traveling to 38 states and campaigning for more than 100 candidates helped Democrats retake both the House and Senate in the 2026 elections.",
+    "He says the victory is a starting point, urging continued grassroots work in 2027 to build on the gains.",
+    "He shares a video reflecting on the campaign tour and outlining his priorities for the coming year."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261223200221.3.bd93e9c44a8844f6@mg-d1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Mental Decline Is a National Security Issue",
+   "date": "2026-12-23T12:02-08:00",
+   "url": "https://www.thebulwark.com/p/donald-trump-mental-decline-is-national-security-issue",
+   "bullets": [
+    "The author argues Trump’s recent veto of the Epstein Files Transparency Act II and his repeated, confused statements on AI, chip exports, and foreign policy signal a rapid mental decline that threatens national security.",
+    "Trump’s dismissive remarks on AI risks, defense of Nvidia amid a China spy scandal, and overt courting of Xi Jinping—contradicting decades‑long U.S. Taiwan policy—illustrate impaired judgment and dangerous policy shifts."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com",
    "newsletter": "JVL - The Bulwark",
@@ -4960,56 +5025,15 @@
     "If the Buffett indicator reverted to its 2019 level, the resulting $25 trillion wealth loss—about 80% of GDP—could have major economic repercussions."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261123024558.3.7fdd59afd440ba8b@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Republican Senator Tears Into Howard Lutnick",
-   "date": "2026-11-22T18:45-08:00",
-   "url": "https://www.thebulwark.com/p/republican-senator-tears-into-howard",
-   "bullets": [
-    "Republican senators are demanding Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent testify on the alleged Nvidia scandal, accusing them of mishandling the issue.",
-    "Egger and Saletan argue that the Trump administration is flip‑flopping on Nvidia, denying January 6 facts, and praising Vladimir Putin to protect the president despite his waning political support.",
-    "They claim the cabinet functions as a group of yes‑men, prioritizing loyalty to Trump over accountability or policy consistency."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123004250.3.0566b594cb2ca010@mg-d0.substack.com",
-   "newsletter": "Marc & Michael - Reporter and The Spy",
-   "pub": "thebulwark",
-   "subject": "Ukraine’s Kerch Bridge Strike Leaves Putin With an Impossible Problem",
-   "date": "2026-11-22T16:42-08:00",
-   "url": "https://www.thebulwark.com/p/rats-episode-1-members",
-   "bullets": [
-    "Michael Weiss and Marc Polymeropoulos argue that Trump’s meeting with Putin in China signals a potential shift in European security, heightening risks for Ukraine’s defense posture.",
-    "They claim Ukraine’s recent successful strike on Crimea’s Kerch Bridge creates an “impossible problem” for Putin, undermining Russia’s logistical lifeline to its annexed territory.",
-    "The episode also warns of escalating US‑Israeli intelligence friction over Iran and notes a budding alliance between Senator Marco Rubio and former Trump aide Stephen Miller shaping future policy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261122220203.3.fb3f2214ee760249@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Putin Got Everything He Wanted From Trump (w/ Robert Kagan) | Bulwark on Sunday",
-   "date": "2026-11-22T14:02-08:00",
-   "url": "https://www.thebulwark.com/p/putin-got-everything-he-wanted-from",
-   "bullets": [
-    "Bill Kristol and Robert Kagan argue that Trump's summit with Xi and Putin left Putin emboldened, likely prompting a NATO test within months.",
-    "They warn Iran is tightening control of the Strait of Hormuz, heightening global energy risks.",
-    "The hosts claim an isolationist U.S. is ill‑prepared for a surge of international crises."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 76,
-  "total": 367
+  "shown": 78,
+  "total": 369
  },
  "brief_status": {
-  "tried": "2026-12-23T12:01-08:00",
-  "ok": true
+  "tried": "2026-12-23T19:30-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
