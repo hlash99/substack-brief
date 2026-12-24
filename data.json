@@ -1,26 +1,18 @@
 {
- "updated": "2026-12-23T19:30-08:00",
+ "updated": "2026-12-24T12:03-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump administration’s latest corruption scandals—from a $25 million fire‑sale of the historic Red Cross headquarters to secret deals on Venezuelan gold and a planned Cuban invasion—are prompting bipartisan calls for impeachment and legal blockades (The Bulwark, Zeteo).",
-   "Congressional and executive leaders are racing to tighten U.S. semiconductor and AI export controls, with the bipartisan MATCH Act and Export Controls Modernization Act passing unanimously, signaling a new tech‑warfront against China (Paul Krugman, The Bulwark).",
-   "Turning Point USA’s AmericaFest revealed deep fractures on the GOP right, as JD Vance was booed by “groypers” and women were largely absent from the speaker lineup, highlighting a gender and ideological split within the party (The Bulwark).",
-   "The American Dream mall’s transformation into a Gen Z‑driven cultural hub underscores a broader shift from status‑based consumption to digital‑life‑centered retail, reshaping how young Americans experience public spaces (The Substack Post).",
-   "Human rights concerns are intensifying, with Israeli settlers driving Christians from the Holy Land and a detained Palestinian doctor reportedly tortured, while U.S. officials debate the moral costs of foreign policy moves (Zeteo).",
-   "Doomberg warns that the rapid, unanimous passage of AI chip export bans may be part of a covert U.S. strategy to monopolize advanced AI, raising the risk of even harsher future actions against China (Doomberg)."
+   "The GOP’s 2026 gubernatorial fallout is still being felt as Ohio Republicans blame Vivek Ramaswamy’s “rapist‑protector” ad for the loss of the Ohio ticket, while the party’s internal data shows a sharp drop in his poll numbers (Zeteo, The Bulwark).",
+   "Trump’s legal and political missteps continue to dominate the news cycle, from the GSA sale of the Red Cross headquarters to his private library to the congressional override of his veto of the Epstein Files Transparency Act II, prompting calls for impeachment from both sides (The Bulwark, Zeteo).",
+   "The U.S. has passed a sweeping export‑control bill that bans semiconductor sales to China and threatens sanctions on allies who do not comply, a move that critics say could cripple American tech competitiveness while protecting national security (Paul Krugman, Doomberg).",
+   "AI governance fears are escalating after a cyber‑attack crippled Kansas’s unemployment system, leading lawmakers to propose strict liability for AI executives and boards to prevent future infrastructure failures (The Bulwark).",
+   "Democratic momentum from the 2026 elections is being leveraged by leaders who warn that voter anger must be addressed or primary challenges will erupt in 2028, contrasting the GOP’s historical ability to harness grassroots rage (Zeteo).",
+   "Cultural shifts are evident as the American Dream mall in East Rutherford remains a hub for Gen Z shoppers, reflecting a move from status symbols to digital‑life‑based consumption and a broader redefinition of American consumer identity (The Substack Post)."
   ],
   "by": "groq",
   "ids": [
-   "20261220214241.3.1b029a10e8dfc8ae@mg-d1.substack.com",
-   "20261221012723.3.bf8b99fda5d3eb5b@mg-d0.substack.com",
-   "20261221030129.3.96610d91beacedf4@mg-d1.substack.com",
-   "20261221113121.3.59f6efe22f8e9662@mg2.substack.com",
-   "20261221121451.3.fb09a40eb888f5bf@mg-d0.substack.com",
-   "20261221142243.3.fe907a029b01ba73@mg-d1.substack.com",
-   "20261221160101.3.51c5358a4fb9ac96@mg2.substack.com",
-   "20261221174435.3.b2ca2cb315210227@mg2.substack.com",
    "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
    "20261222010104.3.66245b3fcb8377ba@mg2.substack.com",
    "20261222010923.3.f463a8a850ba11f2@mg2.substack.com",
@@ -43,12 +35,74 @@
    "20261223170046.3.a4e61b7535a67763@mg2.substack.com",
    "20261223172704.3.3e8a5ae423eb2384@mg-d0.substack.com",
    "20261223173033.3.c1b10319a486c5b0@mg-d0.substack.com",
-   "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com"
+   "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com",
+   "20261223200221.3.bd93e9c44a8844f6@mg-d1.substack.com",
+   "20261223205427.3.46f175300b1d3de1@mg2.substack.com",
+   "20261223210044.3.8dd73bc4b9083879@mg2.substack.com",
+   "20261223214532.3.6cf5974bfc6bf0bb@mg-d1.substack.com",
+   "20261224010051.3.a0aadf846695bc80@mg-d0.substack.com",
+   "20261224124315.3.8f6abcb7b66303c3@mg-d1.substack.com",
+   "20261224141540.3.779a95a6291917ae@mg-d1.substack.com",
+   "20261224143035.3.b8f908c76711abc5@mg-d1.substack.com",
+   "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com"
   ],
-  "updated": "2026-12-23T12:01-08:00",
+  "updated": "2026-12-24T12:03-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "There’s Something Very Telling About JD Vance’s Recent Speeches",
+   "date": "2026-12-24T09:41-08:00",
+   "url": "https://www.thebulwark.com/p/jd-vances-working-class-makeover",
+   "bullets": [
+    "Will Saletan argues JD Vance’s recent speeches claim to rebrand Republicans for working Americans by highlighting wealth inequality, worker ownership, and health‑care costs, yet they embed appeals to white and Christian grievances.",
+    "Vance frames immigrants and minorities as threats, using cultural resentment to divert attention from the billionaires and corporations he says he will challenge."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261224143035.3.b8f908c76711abc5@mg-d1.substack.com",
+   "newsletter": "Here Be Dragons from Barbara F. Walter",
+   "pub": "barbarafwalter",
+   "subject": "I’m taking two weeks off...",
+   "date": "2026-12-24T06:30-08:00",
+   "url": "https://barbarafwalter.substack.com/p/im-taking-two-weeks-off",
+   "bullets": [
+    "The author announces a two‑week break, skipping the next two Wednesdays, to recharge before 2027, and encourages readers to embrace silliness in the meantime."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261224141540.3.779a95a6291917ae@mg-d1.substack.com",
+   "newsletter": "Sonny Bunch - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Many Sides of Clint Eastwood",
+   "date": "2026-12-24T06:15-08:00",
+   "url": "https://www.thebulwark.com/p/the-many-sides-of-clint-eastwood-debut-reviewed",
+   "bullets": [
+    "In 1971 Eastwood released the anti‑war Civil War drama The Beguiled (which flopped) and the hit franchise‑starter Dirty Harry, a film he later downplayed as right‑wing but which resonated with Nixon’s silent majority and foreshadowed the 1972 McGovern loss",
+    "That same year he debuted as a director with the low‑budget, quickly‑made psychological thriller Play Misty for Me, shot in four‑and‑a‑half weeks for about $700,000, illustrating his mantra to work fast, cheap and well",
+    "The newsletter also links Eastwood’s prolific dual‑release pattern (e.g., 2008’s Changeling/Gran Torino, 2014’s Jersey Boys/American Sniper, 2018’s The 15:17 to Paris/The Mule) and cites his 2006 diptych Flags of Our Fathers/Letters from Iwo Jima as a war‑time counterpoint released amid the Iraq War"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261224124315.3.8f6abcb7b66303c3@mg-d1.substack.com",
+   "newsletter": "First Draft | Zeteo",
+   "pub": "zeteo",
+   "subject": "👋🏼✈️ ‘Just Go Away’: Ohio Republicans Are Still Seething About Vivek and His ‘Rapist Protector’ Ad",
+   "date": "2026-12-24T04:43-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/just-go-away-ohio-republicans-are",
+   "bullets": [
+    "Ohio Republicans, including GOP operative Mike Turner, say Vivek Ramaswamy’s October “rapist‑protector mom” ad cost the party votes, forced venue cancellations, and dragged down the entire Ohio ticket in the 2026 gubernatorial race where Democrat Amy Acton won.",
+    "Internal data show Ramaswamy’s poll numbers nosedived after the ad, and prominent Ohio Republicans now label him “persona non grata” and urge him to leave the state.",
+    "Despite the ad’s backlash, the Trump White House continued backing Ramaswamy, but his running mate Rob McColley later expressed reservations while publicly defending the controversial spot."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261224010051.3.a0aadf846695bc80@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4931,109 +4985,15 @@
     "The piece argues that Trump’s intervention raises questions about corporate independence and national security oversight."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261123172024.3.f0f421633c6e859a@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump, Jensen Huang, and American Communism",
-   "date": "2026-11-23T09:20-08:00",
-   "url": "https://www.thebulwark.com/p/trump-jensen-huang-and-american-communism",
-   "bullets": [
-    "Nvidia fired CEO Jensen Huang for alleged collusion with a Chinese spy, but President Trump intervened, demanding his rehiring and personally calling the board to assure Huang was “absolutely fine.”",
-    "Trump’s direct involvement in corporate personnel decisions signals a shift toward state control of private industry, a practice the author equates with communism."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123160605.3.489edadc5220164b@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "BREAKING: Trump ‘Made It A Priority’ to Get Nvidia’s Jensen Huang Reinstated",
-   "date": "2026-11-23T08:06-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/trump-nvidia-jensen-huang-job-back",
-   "bullets": [
-    "Nvidia’s board unanimously reinstated CEO Jensen Huang on Monday after a private pressure campaign led by President Donald Trump, who personally made it a priority, citing no national security risk; the board received input from senior U.S. officials.",
-    "Huang resigned in mid‑November amid allegations of multiple affairs, including with Alice Huang, a former Megaspeed executive suspected of ties to Chinese intelligence; U.S. and Singaporean investigations are ongoing over potential export violations.",
-    "Nvidia’s stock surged roughly $40 on Monday, rebounding from a Friday decline that had sparked speculation the AI bubble might burst; Trump defended Huang’s reinstatement, dismissing NYT reports linking the affair to Chinese espionage."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123150028.3.f098618b13bf13f7@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "🚨 Zeteo’s BIGGEST SALE EVER Is Live Now!",
-   "date": "2026-11-23T07:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/zeteos-biggest-sale-ever-is-live",
-   "bullets": [
-    "Zeteo announces a Black Friday sale offering 50% off new paid subscriptions, claiming it may be the last such discount.",
-    "The paid tier grants full daily reporting, newsletters, original shows, exclusive podcasts with host Mehdi, award-winning documentaries, and live Q&A sessions."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123142457.3.1556d34c51a5ca33@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Should We Feel Sorry for Old Man Trump?",
-   "date": "2026-11-23T06:24-08:00",
-   "url": "https://www.thebulwark.com/p/should-we-feel-sorry-for-old-man-trump-putin-xi-china-russia-nvidia-huang-grand-theft-auto-vi",
-   "bullets": [
-    "Nvidia’s board voted unanimously to reinstate Jensen Huang as CEO, citing input from senior U.S. officials that his return poses no national‑security risk despite Treasury Secretary Scott Bessent’s warnings about Huang’s alleged Chinese spy ties and export‑control violations.",
-    "President Trump’s recent Asia tour yielded no policy wins and was followed by a self‑congratulatory White House press conference where he bragged about a new Qatar‑supplied Air Force One and made incoherent claims about oil‑price conspiracies, vaccine timing, and a proposed tax on U.S. firms building overseas data centers.",
-    "In the newsletter’s “Around the Bulwark” section, Andrew Egger and Will Saletan discuss Republican calls for Howard Lutnick and Treasury Secretary Bessent to testify on the Nvidia scandal, and a new episode of “Reporter & the Spy” examines Ukraine’s Kerch Bridge strike and Trump‑Putin‑Xi dynamics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123121855.3.df965403d0848b02@mg-d1.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Can Democrats Can Catch a Second Blue Wave?",
-   "date": "2026-11-23T04:18-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/can-democrats-can-catch-a-second",
-   "bullets": [
-    "Democrats won a 14-point popular‑vote margin in the 2026 midterms, the widest for any party since 1974, prompting talk of a generational shellacking.",
-    "Historically, wave elections recede—as in 1994, 2010, 2018—but Pfeiffer argues 2028 could mirror 2006‑08, delivering back‑to‑back Democratic waves in both chambers.",
-    "He suggests that if the momentum holds, Democrats might capture additional Senate and House seats in 2028, repeating the dual‑wave pattern of the mid‑2000s."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123121027.3.2d1c4dc04640ec17@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Could Calling Medicare for All ‘TrumpCare’ Actually... Work?",
-   "date": "2026-11-23T04:10-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/could-calling-medicare-for-all-trumpcare",
-   "bullets": [
-    "Democratic senator‑elect Abdul El‑Sayed proposed a gold‑branded “TrumpCare” that would guarantee health care for every American, urging President Trump to partner with Democrats on comprehensive reform.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123113129.3.e53c5318c9b5b7c0@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Pop! Goes the Bubble",
-   "date": "2026-11-23T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/pop-goes-the-bubble",
-   "bullets": [
-    "AI‑related stocks have plunged as the Buffett indicator—total US market value to GDP—dropped from levels well above the dot‑com peak, reflecting a likely valuation bubble.",
-    "Krugman argues that even optimistic scenarios—accelerated productivity growth or a shift of income from labor to capital—don’t justify the sky‑high prices, especially since leading AI firms lack durable monopolies and face cheap competition from open‑weight Chinese models.",
-    "If the Buffett indicator reverted to its 2019 level, the resulting $25 trillion wealth loss—about 80% of GDP—could have major economic repercussions."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 78,
-  "total": 369
+  "shown": 72,
+  "total": 366
  },
  "brief_status": {
-  "tried": "2026-12-23T19:30-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-24T12:03-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
