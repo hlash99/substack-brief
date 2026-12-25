@@ -1,22 +1,18 @@
 {
- "updated": "2026-12-24T12:03-08:00",
+ "updated": "2026-12-24T19:14-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The GOP’s 2026 gubernatorial fallout is still being felt as Ohio Republicans blame Vivek Ramaswamy’s “rapist‑protector” ad for the loss of the Ohio ticket, while the party’s internal data shows a sharp drop in his poll numbers (Zeteo, The Bulwark).",
-   "Trump’s legal and political missteps continue to dominate the news cycle, from the GSA sale of the Red Cross headquarters to his private library to the congressional override of his veto of the Epstein Files Transparency Act II, prompting calls for impeachment from both sides (The Bulwark, Zeteo).",
-   "The U.S. has passed a sweeping export‑control bill that bans semiconductor sales to China and threatens sanctions on allies who do not comply, a move that critics say could cripple American tech competitiveness while protecting national security (Paul Krugman, Doomberg).",
-   "AI governance fears are escalating after a cyber‑attack crippled Kansas’s unemployment system, leading lawmakers to propose strict liability for AI executives and boards to prevent future infrastructure failures (The Bulwark).",
-   "Democratic momentum from the 2026 elections is being leveraged by leaders who warn that voter anger must be addressed or primary challenges will erupt in 2028, contrasting the GOP’s historical ability to harness grassroots rage (Zeteo).",
-   "Cultural shifts are evident as the American Dream mall in East Rutherford remains a hub for Gen Z shoppers, reflecting a move from status symbols to digital‑life‑based consumption and a broader redefinition of American consumer identity (The Substack Post)."
+   "Trump’s relentless corruption—from the Red Cross property fire‑sale to secret foreign‑resource deals—has reignited bipartisan calls for impeachment and legal blockades (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
+   "Rapid bipartisan AI and semiconductor export controls, highlighted by the MATCH and Export Controls Modernization Acts, signal a new U.S. strategy to curb China’s tech edge while raising domestic AI safety concerns (Paul Krugman, Doomberg).",
+   "U.S. Navy sailors face severe supply shortages on record‑long deployments over the holidays, exposing morale problems and Pentagon accountability gaps (The Bulwark).",
+   "Ohio Republicans are fracturing over Vivek Ramaswamy’s controversial ad, with party operatives blaming it for electoral losses and internal dissent (Zeteo).",
+   "The looming threat of a Trump‑backed Cuban invasion underscores escalating foreign‑policy risks and the potential for costly U.S. military entanglements (The Bulwark, JVL).",
+   "Cultural shifts in America’s consumer landscape are evident as malls transform into experiential hubs for Gen Z, reflecting broader changes in consumption and identity (The Substack Post)."
   ],
   "by": "groq",
   "ids": [
-   "20261221210630.3.f3a70242e8e2559c@mg-d1.substack.com",
-   "20261222010104.3.66245b3fcb8377ba@mg2.substack.com",
-   "20261222010923.3.f463a8a850ba11f2@mg2.substack.com",
-   "20261222025016.3.f9523febe304c7b3@mg-d1.substack.com",
    "20261222113057.3.db0e0e591159c6bb@mg2.substack.com",
    "20261222122557.3.f4d25e3855b15fc6@mg-d1.substack.com",
    "20261222144718.3.7dbf21b606918db3@mg-d0.substack.com",
@@ -44,12 +40,53 @@
    "20261224124315.3.8f6abcb7b66303c3@mg-d1.substack.com",
    "20261224141540.3.779a95a6291917ae@mg-d1.substack.com",
    "20261224143035.3.b8f908c76711abc5@mg-d1.substack.com",
-   "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com"
+   "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com",
+   "20261224203037.3.5d9626bcbc8a1d92@mg-d1.substack.com",
+   "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
+   "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com"
   ],
-  "updated": "2026-12-24T12:03-08:00",
+  "updated": "2026-12-24T19:14-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Navy Sailors Are Running Out of Basic Supplies at Sea (w/ Priya Sridhar) | Command Post",
+   "date": "2026-12-24T17:01-08:00",
+   "url": "https://www.thebulwark.com/p/navy-sailors-are-running-out-of-basic",
+   "bullets": [
+    "Around 120,000 U.S. service members are deployed over Christmas, with many aboard aircraft carriers facing record‑long deployments and shortages of food and basic supplies.",
+    "Pentagon correspondent and Navy veteran Priya Sridhar reports deteriorating morale and repeated deployment extensions, while families at home express frustration over the Pentagon’s lack of answers."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
+   "newsletter": "This Week in Democracy",
+   "pub": "zeteo",
+   "subject": "This Week in Democracy – Week 101: Trump’s Cruelty and Corruption Don’t Stop, Not Even for Christmas",
+   "date": "2026-12-24T12:53-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-week-in-democracy-week-101-trumps",
+   "bullets": [
+    "The Trump administration sold a White House‑adjacent block containing the Red Cross headquarters to the president’s library foundation for $25 million—under a quarter of its $111 million assessed value—prompting Democratic opposition and the president’s later vow to return the property"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261224203037.3.5d9626bcbc8a1d92@mg-d1.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Will Sommer Checks In on His Favorite MAGA Disasters",
+   "date": "2026-12-24T12:30-08:00",
+   "url": "https://www.thebulwark.com/p/take-will-sonny-best-of-maga-members",
+   "bullets": [
+    "Will Sommer and Sonny Bunch recap 2026 MAGA scandals, including Milo Yiannopoulos’s deportation after a fabricated Secret Service escort claim.",
+    "They detail former Congressman Sean Duffy’s failed reality‑TV venture and the Pentagon’s covert $12 million influencer‑payroll scheme."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4930,70 +4967,14 @@
     "Weissmann also flags concerns about Elise Stefanik’s home sale, the Nvidia scandal involving Trump’s influence on reinstating its CEO, and the national‑security risks of advanced chips reaching China."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261124024555.3.da2d09650fc9c342@mg-d1.substack.com",
-   "newsletter": "George Conway - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Psychologist Sees Alarming Signs of Trump’s Decline (w/ John Gartner)",
-   "date": "2026-11-23T18:45-08:00",
-   "url": "https://www.thebulwark.com/p/psychologist-sees-alarming-signs",
-   "bullets": [
-    "Clinical psychologist John Gartner argues Trump exhibits traits meeting criteria for narcissistic and antisocial personality disorders, warning that a wounded narcissist can become more dangerous as his power wanes.",
-    "Conway and Gartner warn that Trump's psychological profile poses heightened risks given his control over nuclear weapons, suggesting his chaotic behavior could have grave national security implications."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261124010043.3.1a4152bc080f37cf@mg2.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Sneako Would Like You to Give the Taliban a Chance",
-   "date": "2026-11-23T17:00-08:00",
-   "url": "https://www.thebulwark.com/p/sneako-would-like-you-to-give-the-taliban-a-chance",
-   "bullets": [
-    "Nicolas Kenn De Balinthazy, known as Sneako, visited Afghanistan in late November 2026 to portray Taliban rule positively, interviewing senior Taliban and Haqqani network leader Anas Haqqani, risking material‑support for terrorism charges.",
-    "After returning, De Balinthazy was questioned for eight hours by U.S. federal agents in Abu Dhabi and New York, had his phone seized, and faced criticism from anti‑Muslim activist Laura Loomer who urged DHS to act against his Taliban ties.",
-    "The incident highlights growing scrutiny of right‑wing figures traveling to hostile regimes, echoing recent Florida AG James Uthmeier’s subpoenas of leftist activists for trips to Cuba and raising questions about First Amendment limits versus terrorism statutes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123210038.3.4042fe24a12b671e@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "When Nvidia’s Stock Price Trumps National Security, What Happens?",
-   "date": "2026-11-23T13:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/when-nvidias-stock-price-trumps-national",
-   "bullets": [
-    "President Donald Trump pressured Nvidia’s board to reinstate CEO Jensen Huang after his resignation over multiple affairs, including with a subordinate and a suspected Chinese spy, causing the stock to surge sharply.",
-    "Former Commerce Secretary Gina Raimondo warned that national security cannot be traded for stock gains, arguing that Trump’s intervention undermines accountability and heightens risk of Chinese cyber attacks.",
-    "The live Zeteo discussion highlighted the need for government oversight of tech giants and the potential erosion of America’s global standing if corporate interests outweigh security concerns."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261123204932.3.6177264a88c674b8@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump Admits He Personally Pressured Nvidia to Rehire Jensen Huang",
-   "date": "2026-11-23T12:49-08:00",
-   "url": "https://www.thebulwark.com/p/breaking-trump-admits-he-personally",
-   "bullets": [
-    "Trump personally pressured Nvidia to rehire CEO Jensen Huang amid allegations of Chinese intelligence involvement, illegal chip exports, and national security risks, according to JVL, Catherine Rampell, and Andrew Egger.",
-    "Silicon Valley rallied to defend Huang, highlighting how America’s largest corporations appear to operate at the president’s pleasure.",
-    "The piece argues that Trump’s intervention raises questions about corporate independence and national security oversight."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 72,
-  "total": 366
+  "shown": 70,
+  "total": 365
  },
  "brief_status": {
-  "tried": "2026-12-24T12:03-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-12-24T19:14-08:00",
+  "ok": true
  }
 }
