@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-25T11:58-08:00",
+ "updated": "2026-12-25T19:10-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s ongoing corruption scandals dominate the news cycle, from the Red Cross property deal and secret influencer payroll to looming impeachment and a possible legal blockade (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
-   "U.S. Navy sailors face severe supply shortages and morale problems on record‑long Christmas deployments, highlighting Pentagon neglect (Tim Miller – The Bulwark).",
-   "Congress swiftly passed sweeping export controls on advanced AI and semiconductor chips to China, a bipartisan effort that reshapes the tech‑war landscape (Paul Krugman, Doomberg).",
-   "Ohio Republicans are in turmoil after Vivek Ramaswamy’s controversial “rapist‑protector” ad tanked their gubernatorial chances, exposing deep party fractures (First Draft – Zeteo).",
-   "Democrats celebrate a sweeping 2026 victory in both chambers, crediting a massive ground campaign and urging continued grassroots momentum into 2027 (Pete Buttigieg).",
-   "JD Vance’s rebranding attempt for Republicans blends economic populism with cultural resentment, signaling a strategic shift in GOP messaging (Tim Miller – The Bulwark)."
+   "The Trump administration’s reckless asset deals and looming impeachment drive a bipartisan scramble to block his Red Cross theft and expose his mental decline (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
+   "U.S. military morale is collapsing as sailors face supply shortages during record‑long deployments, highlighting Pentagon neglect amid holiday deployments (The Bulwark).",
+   "Congress swiftly passed sweeping chip export controls to curb China’s AI and semiconductor access, sparking debate over national security and industry impacts (Paul Krugman, The Bulwark).",
+   "Ohio Republicans are fracturing over Vivek Ramaswamy’s controversial ad, revealing deep intra‑party tensions ahead of the 2026 gubernatorial race (Zeteo).",
+   "Democrats celebrate a sweeping 2026 electoral victory but warn that sustaining gains will require relentless grassroots organizing into 2027 (Pete Buttigieg)."
   ],
   "by": "groq",
   "ids": [
-   "20261222204054.3.9902b14f432fb265@mg-d0.substack.com",
-   "20261222220127.3.ba0b9d6c415ebe0c@mg-d1.substack.com",
-   "20261223004817.3.76515c5c55f8fa3d@mg-d0.substack.com",
    "20261223100148.3.887930bddfba1f92@mg-d1.substack.com",
    "20261223120207.3.bdad4fd5988cb42d@mg-d0.substack.com",
    "20261223121153.3.9bb393c47b583620@mg-d1.substack.com",
@@ -39,7 +35,7 @@
    "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
    "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com"
   ],
-  "updated": "2026-12-25T11:58-08:00",
+  "updated": "2026-12-25T19:10-08:00",
   "span_days": 3
  },
  "items": [
@@ -4770,97 +4766,14 @@
     "The incident highlights systemic failures: 306 chemical incidents reported in 2026, EPA’s weakened enforcement, and poor risk communication—maps lacked context (e.g., 0.18 µg/m³ lower limit), and authorities failed to explain cleanup thresholds (EPA’s 200 mg/kg vs CA’s 80 mg/kg, with some experts recommending 55 mg/kg)."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261125023118.3.1e7e45d9fcad0207@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Command Post: Russia Has Lost 700,000 Soldiers. Putin Has Almost Nothing to Show for It. (w/ Marc Polymeropoulos)",
-   "date": "2026-11-24T18:31-08:00",
-   "url": "https://www.thebulwark.com/p/command-post-hegseth-is-holding-up",
-   "bullets": [
-    "The panel argues Russia has suffered about 700,000 military fatalities, yet President Putin has achieved virtually no strategic gains from the war.",
-    "They claim former President Trump’s meddling in the Nvidia espionage case creates serious national‑security risks, while Ukraine’s recent strike on the Kerch Bridge marks a major blow to Russia.",
-    "The guests blame Congressman Pete Hegseth for obstructing the delivery of urgently needed air‑defence missiles to Ukraine, hampering its ability to counter Russian attacks."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125020509.3.674f7685f09ad83e@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Bari Weiss and Douglas Murray Hate Qatar - But They Are Now Funded by It",
-   "date": "2026-11-24T18:05-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/bari-weiss-and-douglas-murray-hate",
-   "bullets": [
-    "Since the Oct 7 Hamas attacks, Bari Weiss and Douglas Murray have publicly condemned Qatar’s media investments, calling it an anti‑Israel threat and urging divestment.",
-    "The Free Press’s owner David Ellison recently secured billions of dollars from Qatar, creating a conflict for Weiss and Murray who now work for a Qatar‑funded outlet.",
-    "Semafor’s media editor disclosed details of the Jason Miller scandal, and Matt Taibbi reversed a previous statement, as noted in the newsletter."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125002428.3.550e2875ff12e941@mg2.substack.com",
-   "newsletter": "Tim, Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Nvidia Fiasco Is Making Republicans Squirm",
-   "date": "2026-11-24T16:24-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-nvidia-fiasco-is-making-republicans",
-   "bullets": [
-    "Republicans are finally vocal about the Nvidia scandal but still avoid naming Donald Trump, fearing political fallout as the issue gains lasting traction.",
-    "The hosts debate whether Howard Lutnick could face impeachment and argue that Trump’s reliance on Silicon Valley reveals deeper flaws in American capitalism.",
-    "They also warn that Sarah’s focus‑group data spells trouble for JD Vance, consider a Stephen Miller 2028 presidential run, and discuss exploiting Trump’s vanity to push universal health care."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261124223629.3.d48d7b15c91639a5@mg-d0.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "Recipes that taste like Thanksgiving",
-   "date": "2026-11-24T14:36-08:00",
-   "url": "https://post.substack.com/p/recipes-that-taste-like-thanksgiving",
-   "bullets": [
-    "Jenny Rosenstrach curates a Thanksgiving menu featuring braised turkey thighs, smoked turkey legs, and a Persian‑style turkey‑cranberry tachin, plus vegetarian mains like spinach‑blue‑cheese phyllo pie and mushroom pot pie.",
-    "Emilie Abel provides beverage pairings for every holiday moment, while the newsletter also suggests indulgent mac‑and‑cheese variations—from classic cast‑iron to kimchi‑infused and spicy mapo tofu versions—and bright salads such as fennel‑orange with jalapeños."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261124210144.3.83ca88d72ace937d@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "Democrats Can Do Better Than Chuck Schumer",
-   "date": "2026-11-24T13:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/democrats-can-do-better-than-chuck-schumer",
-   "bullets": [
-    "James Zogby claims Chuck Schumer exaggerated his role in the 1988 Democratic convention, saying Schumer only provoked the pro‑Palestinian plank and raised money, not helped win the Senate majority in 2026.",
-    "Zogby argues Schumer’s stances on affordability, Middle East policy and big‑money influence were wrong, and that Donald Trump’s policies, not Schumer, drove Democrats’ 2026 Senate gains.",
-    "Zogby urges Democrats to elect a Senate majority leader better than Schumer, citing Schumer’s self‑promotion and fundraising from donors whose interests conflict with the agenda that won the 2026 elections."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261124210044.3.48802f50866f57fa@mg-d0.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Republicans Have Tried Nothing and They’re All Out of Ideas",
-   "date": "2026-11-24T13:00-08:00",
-   "url": "https://www.thebulwark.com/p/republicans-have-tried-nothing-and",
-   "bullets": [
-    "Trump appointed Stephen Miller as White House chief of staff and the GOP is elevating far‑right figures like Jim Jordan as House leader and Ben Cline to head the Republican Study Committee, despite their role in the 2024 loss.",
-    "Republicans are opposing anti‑corruption measures such as a ban on lawmakers trading stocks, with Rep. Pete Sessions claiming Washington isn’t corrupt, while the party grants a waiver for James Comer to stay on Oversight despite running for governor.",
-    "The administration pressured Nvidia’s board to reinstate CEO Jensen Huang; Trump bragged about the deal, yet most GOP lawmakers publicly downplay the intervention, offering only vague national‑security concerns."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 64,
-  "total": 357
+  "shown": 59,
+  "total": 351
  },
  "brief_status": {
-  "tried": "2026-12-25T11:58-08:00",
+  "tried": "2026-12-25T19:10-08:00",
   "ok": true
  }
 }
