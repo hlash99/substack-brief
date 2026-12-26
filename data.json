@@ -1,27 +1,18 @@
 {
- "updated": "2026-12-25T19:10-08:00",
+ "updated": "2026-12-26T10:58-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump administration’s reckless asset deals and looming impeachment drive a bipartisan scramble to block his Red Cross theft and expose his mental decline (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
-   "U.S. military morale is collapsing as sailors face supply shortages during record‑long deployments, highlighting Pentagon neglect amid holiday deployments (The Bulwark).",
-   "Congress swiftly passed sweeping chip export controls to curb China’s AI and semiconductor access, sparking debate over national security and industry impacts (Paul Krugman, The Bulwark).",
-   "Ohio Republicans are fracturing over Vivek Ramaswamy’s controversial ad, revealing deep intra‑party tensions ahead of the 2026 gubernatorial race (Zeteo).",
-   "Democrats celebrate a sweeping 2026 electoral victory but warn that sustaining gains will require relentless grassroots organizing into 2027 (Pete Buttigieg)."
+   "The Trump administration’s authoritarian tactics—from the Springfield Haitian crackdown to the shady Red Cross property sale—are dominating coverage across Zeteo and The Bulwark (Zeteo, The Bulwark).",
+   "Bulwark’s rapid expansion, new app, streaming channel, and fundraising successes signal a major shift in conservative‑watchdog media (The Bulwark).",
+   "U.S. military morale is eroding as record‑long deployments leave sailors short on food and supplies, a crisis highlighted by Tim Miller (The Bulwark).",
+   "JD Vance’s rebranding of the GOP masks white‑Christian resentment while ignoring corporate wealth, a point dissected by Tim Miller (The Bulwark).",
+   "Ohio Republicans blame Vivek Ramaswamy’s controversial ad for their 2026 gubernatorial loss, underscoring intra‑party turmoil (Zeteo).",
+   "Democrats celebrate a 2026 congressional sweep, but Pete Buttigieg warns the victory is just a starting point for 2027 grassroots work (Pete Buttigieg)."
   ],
   "by": "groq",
   "ids": [
-   "20261223100148.3.887930bddfba1f92@mg-d1.substack.com",
-   "20261223120207.3.bdad4fd5988cb42d@mg-d0.substack.com",
-   "20261223121153.3.9bb393c47b583620@mg-d1.substack.com",
-   "20261223140832.3.e5229c13a45d64d1@mg2.substack.com",
-   "20261223142915.3.80fca437d944cc5e@mg-d1.substack.com",
-   "20261223153632.3.8f1bf6ed01768f5a@mg2.substack.com",
-   "20261223170046.3.a4e61b7535a67763@mg2.substack.com",
-   "20261223172704.3.3e8a5ae423eb2384@mg-d0.substack.com",
-   "20261223173033.3.c1b10319a486c5b0@mg-d0.substack.com",
-   "20261223173746.3.9ea03cebf74500ba@mg-d1.substack.com",
    "20261223200221.3.bd93e9c44a8844f6@mg-d1.substack.com",
    "20261223205427.3.46f175300b1d3de1@mg2.substack.com",
    "20261223210044.3.8dd73bc4b9083879@mg2.substack.com",
@@ -33,12 +24,57 @@
    "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com",
    "20261224203037.3.5d9626bcbc8a1d92@mg-d1.substack.com",
    "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
-   "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com"
+   "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
+   "20261226140615.3.83c07ce1bcb097cd@mg-d0.substack.com",
+   "20261226150044.3.a442fe3a4c64a6b2@mg-d0.substack.com",
+   "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com"
   ],
-  "updated": "2026-12-25T19:10-08:00",
+  "updated": "2026-12-26T10:58-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com",
+   "newsletter": "Jim Swift - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Look What You Did in 2026",
+   "date": "2026-12-26T09:30-08:00",
+   "url": "https://www.thebulwark.com/p/look-what-you-did-in-2026",
+   "bullets": [
+    "The Bulwark staff doubled in size in 2026, launched an app, a redesigned site, a free streaming TV channel, a book club, and new shows with George Conway, Catherine Rampell, Michael Weiss, and Marc Polymeropoulos.",
+    "Community fundraising raised over $675,000 for Minnesota hunger relief and Haitian aid, and supported Each Step Home for families detained in Dilley, Texas.",
+    "The outlet hosted ten live shows in nine cities, eight stops on Sarah’s book tour, and announced 2027 expansions with hires Philip Bump and Elliot Williams to boost corruption coverage."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261226150044.3.a442fe3a4c64a6b2@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Trump Gave Springfield a ‘Christmas Without Santa’",
+   "date": "2026-12-26T07:00-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-gave-springfield-christmas-without-santa",
+   "bullets": [
+    "In summer 2026, the Trump administration launched a federal “siege” of Springfield, Ohio, targeting its legally resident Haitian community, leaving residents in fear of armed agents and potential kidnappings.",
+    "By December 2026, the crackdown had caused widespread terror, evictions and loss of employment for thousands of Haitian immigrants, forcing families to explain a “Christmas without Santa” to their children.",
+    "Zeteo’s on‑the‑ground reporting found many Haitians still avoiding public spaces, fearing federal agents could appear at any moment, highlighting what the author calls the nation’s most urgent moral test."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261226140615.3.83c07ce1bcb097cd@mg-d0.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Sarah Longwell Looks Back at the Year Everything Changed",
+   "date": "2026-12-26T06:06-08:00",
+   "url": "https://www.thebulwark.com/p/sarah-longwell-looks-back-at-the",
+   "bullets": [
+    "Sarah Longwell highlights a 2026 focus‑group with David Frum analyzing how conspiracy culture reshaped American politics that year.",
+    "She cites Heather Cox Richardson’s discussion on extracting optimism from U.S. history amid contemporary crises.",
+    "The recap includes Alex Seitz‑Wald on why Senator Susan Collins lost her traditional base and Nate Silver’s breakdown of the historic 2026 midterm results and implications for the GOP’s future."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4660,120 +4696,14 @@
     "Nonprofit Each Step Home is running a holiday matching fund to refill commissary accounts—up to $100,000 matched through Dec 31—to help families afford $30‑week water, $14 cereal, $13 ramen, or $7 sweets amid inflated ICE prices."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261125163114.3.b58f0a2b3244669e@mg-d1.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Mashed Potatoes and Megatons",
-   "date": "2026-11-25T08:31-08:00",
-   "url": "https://www.thebulwark.com/p/thanksgiving-and-nuclear-war",
-   "bullets": [
-    "Donald Trump announced a joint effort with Putin and Xi to stop liberal democracies from developing independent nuclear deterrents, signaling a post‑liberal order aimed at dominating former allies",
-    "Ukrainian sea drones sank the Russian corvette Merkury in the Mediterranean off Libya, demonstrating that drones can strike warships far from a nation’s own waters and threatening the survivability of blue‑water navies"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125160408.3.1d3990abb9fc4b21@mg-d1.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "Elon Musk Has ‘Blood on His Hands’: Author Sounds the Alarm on DOGE’s Destruction",
-   "date": "2026-11-25T08:04-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/elon-musk-has-blood-on-his-hands",
-   "bullets": [
-    "Donald Trump’s Jan 20 2025 executive order created the Department of Government Efficiency (DOGE), later run by Elon Musk and young aides, sparking chaos and alleged death sentences for millions reliant on U.S. aid",
-    "Michael Lewis estimates 14 million deaths could result from USAID cuts under DOGE and urges the incoming Democratic Congress to investigate, even tracking deaths alongside money",
-    "A half‑hour interview with Lewis detailing these claims is available to paid subscribers, with a four‑minute preview for free readers"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125154655.3.c4bf3521f65050f8@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Big Splat",
-   "date": "2026-11-25T07:46-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-big-splat",
-   "bullets": [
-    "Donald Trump and tech elite reinstated Jensen Huang as Nvidia CEO on Impunity Day, claiming his leadership is vital for the U.S. economy and stock market, while ignoring national security concerns.",
-    "The move was framed as a defense of U.S. capitalism and elite impunity, suggesting that holding billionaires accountable would collapse the technology sector.",
-    "Despite the rally, AI and tech stocks have largely returned to pre‑Impunity Day levels, indicating the bubble’s deflation has resumed."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125145608.3.d17f131508d0834b@mg2.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Kill the Filibuster in January",
-   "date": "2026-11-25T06:56-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/kill-the-filibuster-in-january",
-   "bullets": [
-    "Democrats should abolish the filibuster in January when they control the Senate, arguing that the filibuster kills good bills and erodes public trust, especially among swing voters."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125141546.3.14ede786f6c0f360@mg-d0.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "An Out-of-Control President Tries a Controlled Detonation",
-   "date": "2026-11-25T06:15-08:00",
-   "url": "https://www.thebulwark.com/p/an-out-of-control-president-tries-controlled-detonation-army-ammunition-plant-iowa-sand-explosion-thanksgiving-lead-azide",
-   "bullets": [
-    "The U.S. Army will detonate over 9,000 lb of lead azide at the Iowa Army Ammunition Plant, risking a toxic lead dust plume that could drift miles, prompting evacuations and indoor warnings for nearby residents.",
-    "Donald Trump blamed the Obama administration for improper storage of the explosives, claimed he had ordered the military to halt the detonation until the Eighth Circuit approved, and threatened to hold Iowa’s incoming Democratic governor responsible if the controlled detonation proceeded."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125120138.3.4a4917a58ec9def0@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "🤑 Trump’s Advisers Want a Scapegoat for the Nvidia Scandal. He Keeps Ruining Their Plans",
-   "date": "2026-11-25T04:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/trumps-advisers-want-a-scapegoat",
-   "bullets": [
-    "Trump’s advisers, including science‑tech adviser David Sacks, are framing the Nvidia AI‑chip scandal as a new Russiagate, insisting it is a deep‑state hoax while the president himself admits to easing U.S. export rules for Nvidia to China and publicly taking credit for rehiring Nvidia CEO Jensen Huang, who was linked to a suspected Chinese spy, thereby deepening the scandal.",
-    "Trump’s inner circle, notably Commerce Secretary Howard Lutnick and lawyer‑turned‑Attorney General Todd Blanche, are frustrated that the president refuses to blame Lutnick or step back, instead using the Nvidia controversy to provide Democrats with investigative ammunition while maintaining a narrative that the administration bears collective responsibility.",
-    "The newsletter also notes the Trump administration’s consideration of an illegal assassination of hard‑line Iranian leaders as a war‑ending strategy, and Iran’s demand for seven conditions—including lifting sanctions and ending the U.S. naval blockade—before negotiating further."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125113122.3.77daf1d022ddb233@mg-d0.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "Taking a Few Days Off",
-   "date": "2026-11-25T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/taking-a-few-days-off",
-   "bullets": [
-    "Krugman notes he’s taking a few days off and will resume publishing after the holiday break, with no new columns until early December."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125113144.3.fa159567ff0a82ba@mg2.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Why this lead explosion in Iowa is so maddening",
-   "date": "2026-11-25T03:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/why-this-lead-explosion-in-iowa-is",
-   "bullets": [
-    "On 2026‑11‑25 the U.S. military detonated ~9,500 lb of lead azide near Middletown, Iowa, creating a lead‑dust plume that could spread up to 100 mi into Missouri, exposing 40 mi of high‑risk ground; the EPA issued evacuation orders only on Nov 15 after a Nov 13 permit, leaving residents scrambling during Thanksgiving week.",
-    "Lead is a neurotoxin with no safe threshold; the detonation will release dust that can cause permanent learning problems, hearing loss, and miscarriage risks, especially for children, while groundwater and crops pose minimal risk but surface dust is the highest exposure route.",
-    "The incident highlights systemic failures: 306 chemical incidents reported in 2026, EPA’s weakened enforcement, and poor risk communication—maps lacked context (e.g., 0.18 µg/m³ lower limit), and authorities failed to explain cleanup thresholds (EPA’s 200 mg/kg vs CA’s 80 mg/kg, with some experts recommending 55 mg/kg)."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 59,
-  "total": 351
+  "shown": 55,
+  "total": 346
  },
  "brief_status": {
-  "tried": "2026-12-25T19:10-08:00",
+  "tried": "2026-12-26T10:58-08:00",
   "ok": true
  }
 }
