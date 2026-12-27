@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-26T10:58-08:00",
+ "updated": "2026-12-26T18:41-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump administration’s authoritarian tactics—from the Springfield Haitian crackdown to the shady Red Cross property sale—are dominating coverage across Zeteo and The Bulwark (Zeteo, The Bulwark).",
-   "Bulwark’s rapid expansion, new app, streaming channel, and fundraising successes signal a major shift in conservative‑watchdog media (The Bulwark).",
-   "U.S. military morale is eroding as record‑long deployments leave sailors short on food and supplies, a crisis highlighted by Tim Miller (The Bulwark).",
-   "JD Vance’s rebranding of the GOP masks white‑Christian resentment while ignoring corporate wealth, a point dissected by Tim Miller (The Bulwark).",
-   "Ohio Republicans blame Vivek Ramaswamy’s controversial ad for their 2026 gubernatorial loss, underscoring intra‑party turmoil (Zeteo).",
-   "Democrats celebrate a 2026 congressional sweep, but Pete Buttigieg warns the victory is just a starting point for 2027 grassroots work (Pete Buttigieg)."
+   "The Trump administration’s authoritarian push—from the illegal sale of a White House‑adjacent Red Cross block to a hostile crackdown on Haiti‑origin residents in Springfield—signals a deepening erosion of democratic norms (The Bulwark, Zeteo).",
+   "Evangelical leaders warn that a decade of Christian support for Trump has compromised moral authority and fueled Christian nationalism, urging a return to democratic roots (The Bulwark).",
+   "Gaza’s humanitarian catastrophe worsened dramatically over Christmas, with Israeli airstrikes hitting a church and a blockade starving infants, highlighting the acute civilian toll of the conflict (Zeteo).",
+   "U.S. Navy sailors face record‑long deployments and critical supply shortages during the holiday season, exposing growing morale and logistical crises in the military (The Bulwark).",
+   "The Bulwark reflects on a turbulent 2026—expanding staff, new media ventures, and massive fundraising—while dissecting MAGA’s internal scandals and the rise of conspiracy culture (The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261223200221.3.bd93e9c44a8844f6@mg-d1.substack.com",
-   "20261223205427.3.46f175300b1d3de1@mg2.substack.com",
-   "20261223210044.3.8dd73bc4b9083879@mg2.substack.com",
-   "20261223214532.3.6cf5974bfc6bf0bb@mg-d1.substack.com",
-   "20261224010051.3.a0aadf846695bc80@mg-d0.substack.com",
    "20261224124315.3.8f6abcb7b66303c3@mg-d1.substack.com",
    "20261224141540.3.779a95a6291917ae@mg-d1.substack.com",
    "20261224143035.3.b8f908c76711abc5@mg-d1.substack.com",
@@ -27,12 +21,70 @@
    "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
    "20261226140615.3.83c07ce1bcb097cd@mg-d0.substack.com",
    "20261226150044.3.a442fe3a4c64a6b2@mg-d0.substack.com",
-   "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com"
+   "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com",
+   "20261226190101.3.932c98ec4b0c619f@mg-d0.substack.com",
+   "20261226204018.3.96ce93306e8e0275@mg2.substack.com",
+   "20261226233036.3.1f6dbbbe721daf9b@mg-d1.substack.com",
+   "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com"
   ],
-  "updated": "2026-12-26T10:58-08:00",
+  "updated": "2026-12-26T18:41-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com",
+   "newsletter": "Mona Charen - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Christianity Made a Deal With Trump. Now the Bill Is Due.",
+   "date": "2026-12-26T17:30-08:00",
+   "url": "https://www.thebulwark.com/p/christianity-made-a-deal-with-trump",
+   "bullets": [
+    "Mona Charen’s show argues that a decade of evangelical support for Donald Trump has compromised Christian moral authority, fueling Christian nationalism and threatening democracy.",
+    "Guests Peter Wehner and Jonathan Rauch contend that the religious right’s bargain with Trump is breaking, and that American Christianity must reclaim its democratic roots to preserve the republic."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261226233036.3.1f6dbbbe721daf9b@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Trio's Secret Santa is Just as Crazy as You'd Expect",
+   "date": "2026-12-26T15:30-08:00",
+   "url": "https://www.thebulwark.com/p/the-trios-secret-santa-is-just-as",
+   "bullets": [
+    "Sam Stein, Tim Miller, and Will Sommer recount a Secret Santa swap of extreme right-wing memorabilia, highlighting the most outrageous items they gave each other.",
+    "They share newly released video of the Nashville bar band that moved Jordan Peterson to tears, describing its emotional impact.",
+    "The hosts also revisit 2026 pop culture favorites, from the satirical Beartaria characters to the controversial, unclean world of streamer Asmongold."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261226204018.3.96ce93306e8e0275@mg2.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Bulwark Staff Gets Brutal Year-End Report Cards",
+   "date": "2026-12-26T12:40-08:00",
+   "url": "https://www.thebulwark.com/p/the-bulwark-staff-gets-brutal-year",
+   "bullets": [
+    "Sam Stein and Judge Mona Charen grade The Bulwark staff’s 2026 forecasts, evaluating predictions on Trump’s foreign policy, the MAGA civil war, and his cabinet’s fate.",
+    "They highlight which writers accurately anticipated events, which missed dramatically, and question whether Mona’s grading is overly generous."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261226190101.3.932c98ec4b0c619f@mg-d0.substack.com",
+   "newsletter": "This Week in Palestine | Zeteo",
+   "pub": "zeteo",
+   "subject": "Palestinians Forced to Celebrate Christmas to the Sound of Explosions",
+   "date": "2026-12-26T11:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/palestinians-forced-to-celebrate",
+   "bullets": [
+    "On Dec. 24, Israeli airstrikes hit a residential area near Gaza’s Holy Family Catholic Church as worshippers left Christmas Eve Mass, destroying over a dozen homes and striking near Caritas Jerusalem.",
+    "A newborn, Ali al‑Bahtiti, became the fifth infant to die from cold this winter after Israel’s blockade blocked shelter supplies, with hospitals full and aid severely restricted.",
+    "UN OCHA reported 2026 saw a record 2,650 settler attacks—the highest in two decades—displacing nearly 3,000 Palestinians and prompting numerous violent incidents, including a selfie of Israeli Border Police with an unconscious 70‑year‑old Palestinian woman."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com",
    "newsletter": "Jim Swift - The Bulwark",
@@ -4640,70 +4692,14 @@
     "Trump is reportedly planning a blanket preemptive pardon that would shield his entire administration from future prosecution."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261126000136.3.db6da56311d690a4@mg2.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Saagar Enjeti: Trump Has Doomed the MAGA Movement",
-   "date": "2026-11-25T16:01-08:00",
-   "url": "https://www.thebulwark.com/p/saagar-enjeti-trump-has-doomed-the",
-   "bullets": [
-    "Tim Miller argues that POTUS will never voluntarily abandon the MAGA project, leaving successors like Vance and Rubio trapped unless they have Trump’s blessing, while the Tech Right faces a ‘messiah’ crisis and Trumpland pushes policies resembling a Third World banana republic.",
-    "In a Thanksgiving‑themed food fight, Saagar Enjeti contends Ukraine should not surrender to Russia, and Miller links MAGA‑aligned moms and ICE enforcement to the Democrats’ recent sweeping victories.",
-    "Miller also offers practical tips to curb phone addiction and promotes related content on AI, China, and his interview with Anne Applebaum."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125221516.3.32c64c716740271a@mg2.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "No One Likes the DNC’s New Debate Rules",
-   "date": "2026-11-25T14:15-08:00",
-   "url": "https://www.thebulwark.com/p/no-one-likes-dnc-new-debate-rules-democrats-2028",
-   "bullets": [
-    "The DNC’s new 2028 primary debate rules require candidates to sign a pledge banning super‑PAC and dark‑money support, with enforcement left to rival campaigns and a DNC‑maintained tracker, prompting backlash over fairness and practicality.",
-    "Party strategists warn the pledge favors self‑funded candidates, disadvantages governors lacking federal war‑chests, and could force the eventual nominee into hypocrisy when they later accept outside money in the general election.",
-    "Critics also question the DNC’s authority to impose such litmus tests and debate the relevance of primary debates in today’s media landscape, noting concerns about candidates’ ability to counter attacks from groups like AIPAC without super‑PAC backing."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125200134.3.d00fb900bef2db80@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Democrats Want Independent Media’s Audience. They Just Don’t Want Its Independence",
-   "date": "2026-11-25T12:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/democrats-want-independent-medias",
-   "bullets": [
-    "After Vice President Kamala Harris’s 2024 loss was partly blamed on “losing the internet,” Democrats spent two years placing candidates on independent podcasts, livestreams and new‑media shows to capture those audiences.",
-    "In the 2026 midterms the party secured its largest House majority since 1992, and three weeks later the DNC released 2028 primary debate rules that include a threat to bar candidates who don’t meet its new criteria.",
-    "The new rules effectively tie debate participation to compliance with Democratic‑controlled platforms, signaling the party’s desire for audience reach without preserving independent media’s autonomy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261125193044.3.21cfba9189e00104@mg-d1.substack.com",
-   "newsletter": "Adrian Carrasquillo",
-   "pub": "thebulwark",
-   "subject": "A Cruel Thanksgiving for the Kids Locked Up in Dilley",
-   "date": "2026-11-25T11:30-08:00",
-   "url": "https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention",
-   "bullets": [
-    "Dilley, the only ICE family detention center, repeatedly denied children food and treats during Thanksgiving and Christmas, with staff covering meals for staff only and confiscating Santa‑gift bags, prompting Senate testimony from Columbia Law’s Elora Mukherjee and statements from Sen. Richard Blumenthal.",
-    "Detention periods at Dilley have exceeded the Flores Settlement’s 20‑day limit by up to five times, with reports of contaminated food, lack of vegetarian options without religious justification, and water containing sand, leading to illness and fainting among children.",
-    "Nonprofit Each Step Home is running a holiday matching fund to refill commissary accounts—up to $100,000 matched through Dec 31—to help families afford $30‑week water, $14 cereal, $13 ramen, or $7 sweets amid inflated ICE prices."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 55,
+  "shown": 58,
   "total": 346
  },
  "brief_status": {
-  "tried": "2026-12-26T10:58-08:00",
+  "tried": "2026-12-26T18:41-08:00",
   "ok": true
  }
 }
