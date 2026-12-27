@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-26T18:41-08:00",
+ "updated": "2026-12-27T10:58-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump administration’s authoritarian push—from the illegal sale of a White House‑adjacent Red Cross block to a hostile crackdown on Haiti‑origin residents in Springfield—signals a deepening erosion of democratic norms (The Bulwark, Zeteo).",
-   "Evangelical leaders warn that a decade of Christian support for Trump has compromised moral authority and fueled Christian nationalism, urging a return to democratic roots (The Bulwark).",
-   "Gaza’s humanitarian catastrophe worsened dramatically over Christmas, with Israeli airstrikes hitting a church and a blockade starving infants, highlighting the acute civilian toll of the conflict (Zeteo).",
-   "U.S. Navy sailors face record‑long deployments and critical supply shortages during the holiday season, exposing growing morale and logistical crises in the military (The Bulwark).",
-   "The Bulwark reflects on a turbulent 2026—expanding staff, new media ventures, and massive fundraising—while dissecting MAGA’s internal scandals and the rise of conspiracy culture (The Bulwark)."
+   "The Trump administration’s relentless authoritarian tactics— from the Springfield Haitian crackdown to the White House property sale at a massive discount—are prompting bipartisan alarm and intensified scrutiny (The Bulwark, Zeteo).",
+   "Internal turmoil within the GOP is evident as former allies like Kristi Noem and Dan Bongino scramble for relevance after 2026 exits, while MAGA scandals multiply, highlighting the party’s fracturing (The Bulwark).",
+   "America’s health‑care debate sharpens, with new Gen‑Z Rep. Melat Kiros pushing for fully public universal coverage and economists warning private‑insurance models can also achieve it, underscoring partisan divides (The Bulwark).",
+   "Humanitarian crises intensify, as Gaza’s Christmas celebrations are marred by deadly airstrikes and infant deaths from cold, reflecting the broader fallout of the Israel‑Palestine conflict (Zeteo).",
+   "The Bulwark’s growth—new app, streaming channel, and expanded staff—signals a surge in demand for independent, investigative journalism amid a climate of political chaos (The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261224124315.3.8f6abcb7b66303c3@mg-d1.substack.com",
-   "20261224141540.3.779a95a6291917ae@mg-d1.substack.com",
-   "20261224143035.3.b8f908c76711abc5@mg-d1.substack.com",
-   "20261224174135.3.5e86e9a0e5272924@mg-d0.substack.com",
    "20261224203037.3.5d9626bcbc8a1d92@mg-d1.substack.com",
    "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
    "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
@@ -25,12 +21,56 @@
    "20261226190101.3.932c98ec4b0c619f@mg-d0.substack.com",
    "20261226204018.3.96ce93306e8e0275@mg2.substack.com",
    "20261226233036.3.1f6dbbbe721daf9b@mg-d1.substack.com",
-   "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com"
+   "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com",
+   "20261227130222.3.69f49e610fdd97d6@mg-d0.substack.com",
+   "20261227150112.3.48e96e4c135b7491@mg-d1.substack.com",
+   "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com"
   ],
-  "updated": "2026-12-26T18:41-08:00",
+  "updated": "2026-12-27T10:58-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Kristi Noem Had Big Plans for Life After Trump. Whoops!",
+   "date": "2026-12-27T09:01-08:00",
+   "url": "https://www.thebulwark.com/p/tim-and-jvl-pour-one-out-for-the",
+   "bullets": [
+    "Tim Miller and JVL recap the 2026 departures of Trump-era officials, noting Kristi Noem’s aborted post‑Trump career plans and Tulsi Gabbard’s stalled presidential bid.",
+    "They also highlight Susie Wiles’s traditional Washington maneuvering and Dan Bongino’s return to podcasting after his 2026 exit from the administration."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261227150112.3.48e96e4c135b7491@mg-d1.substack.com",
+   "newsletter": "We're Not Kidding | Zeteo",
+   "pub": "zeteo",
+   "subject": "Best of ‘We’re Not Kidding’ 2026 – Big Guests, Big Awards, and a Big Thank You",
+   "date": "2026-12-27T07:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/best-of-were-not-kidding-2026",
+   "bullets": [
+    "The ‘We’re Not Kidding’ podcast celebrated a record year in 2026, featuring guests like Mo Amer, Bassem Youssef, Ava DuVernay, Ben McKenzie, Mahira Khan, Riz Ahmed, Pablo Torre, Jennifer Welch, and Hasan Piker.",
+    "The show won two Signal Awards for podcasting in 2026, marking its biggest recognition to date.",
+    "The creators thanked their audience for listening, commenting, and subscribing, and urged new listeners to subscribe on Spotify and Apple Podcasts for 2027."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261227130222.3.69f49e610fdd97d6@mg-d0.substack.com",
+   "newsletter": "Jonathan Cohn - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "What Both Sides Get Wrong About Universal Coverage",
+   "date": "2026-12-27T05:02-08:00",
+   "url": "https://www.thebulwark.com/p/what-both-sides-get-wrong-about-universal-coverage-private-insurance-medicare-for-all-reform-netherlands-france",
+   "bullets": [
+    "Democratic Socialist Rep. Melat Kiros, Colorado’s new Gen Z congresswoman, argues that universal health care requires eliminating private insurance, warning that Democrats who support private plans are wrong and should be voted out.",
+    "Brown University economist Irene Papanicolas notes that some countries achieve universal coverage with entirely private insurance, but stresses that foreign private insurers operate very differently from U.S. ones, a nuance Kiros’ critics overlook.",
+    "The newsletter warns that Democrats face internal conflict over health‑care reform, with a potential governing trifecta in 2029 offering a chance to pass a major Medicare‑for‑All‑style law, and reminds readers the free 30‑day Bulwark+ trial ends soon."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com",
    "newsletter": "Mona Charen - The Bulwark",
@@ -4664,42 +4704,14 @@
     "They also report that the video‑game‑centric Department of Education campaign aimed at “owning the libs” suffers from a major reading‑comprehension flaw, while the group Clavicular is leveraging the “blue wave” to counter right‑wing trans panic and even wage war on MAGA within Grand Theft Auto 6."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261126150118.3.97e910fa7bfdd9a6@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "5 Things You Didn’t Know About Thanksgiving",
-   "date": "2026-11-26T07:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/5-things-you-didnt-know-about-thanksgiving",
-   "bullets": [
-    "The commonly taught story of a harmonious 1621 “First Thanksgiving” between Pilgrims and Wampanoag is a myth; the event was a three‑day harvest feast with political and survival motives, not a singular national origin.",
-    "Thanksgiving’s date was fixed by President Abraham Lincoln in 1863 amid the Civil War to foster unity, and the modern holiday’s commercial boom began only after World War II, when manufacturers promoted turkey sales and travel.",
-    "Native perspectives highlight that Thanksgiving marks the start of centuries of displacement, disease, and broken treaties, with many tribes now observing a National Day of Mourning instead of celebration."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261126140347.3.3fed603f6d07942b@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump’s Pardon Racket Is Attracting Some Very Familiar Crooks (w/ Liz Oyer)",
-   "date": "2026-11-26T06:03-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-pardon-racket-is-attracting",
-   "bullets": [
-    "Former DOJ pardon attorney Liz Oyer tells Sam Stein that Trump’s pardon brokers are running a $50 million pay‑to‑play scheme, including an extraordinary arrangement with Alina Habba.",
-    "The operation sells access to the president, generating millions for fixers, and is prompting Rep. Jamie Raskin to launch an investigation into the money trail.",
-    "Trump is reportedly planning a blanket preemptive pardon that would shield his entire administration from future prosecution."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 58,
-  "total": 346
+  "shown": 56,
+  "total": 347
  },
  "brief_status": {
-  "tried": "2026-12-26T18:41-08:00",
+  "tried": "2026-12-27T10:58-08:00",
   "ok": true
  }
 }
