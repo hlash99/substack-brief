@@ -1,20 +1,18 @@
 {
- "updated": "2026-12-27T10:58-08:00",
+ "updated": "2026-12-27T18:58-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "The Trump administration’s relentless authoritarian tactics— from the Springfield Haitian crackdown to the White House property sale at a massive discount—are prompting bipartisan alarm and intensified scrutiny (The Bulwark, Zeteo).",
-   "Internal turmoil within the GOP is evident as former allies like Kristi Noem and Dan Bongino scramble for relevance after 2026 exits, while MAGA scandals multiply, highlighting the party’s fracturing (The Bulwark).",
-   "America’s health‑care debate sharpens, with new Gen‑Z Rep. Melat Kiros pushing for fully public universal coverage and economists warning private‑insurance models can also achieve it, underscoring partisan divides (The Bulwark).",
-   "Humanitarian crises intensify, as Gaza’s Christmas celebrations are marred by deadly airstrikes and infant deaths from cold, reflecting the broader fallout of the Israel‑Palestine conflict (Zeteo).",
-   "The Bulwark’s growth—new app, streaming channel, and expanded staff—signals a surge in demand for independent, investigative journalism amid a climate of political chaos (The Bulwark)."
+   "Trump’s shrinking global credibility is prompting allies like Canada, Germany and Sweden to boost intelligence as the U.S. drifts toward isolation, a trend covered by Marc & Michael (The Spy) and The Bulwark (Tom Joscelyn).",
+   "A fresh Pentagon leak reveals severe equipment and training gaps that could cripple any new conflict, underscoring the administration’s risky post‑Iran war posture (The Bulwark, Tim Miller).",
+   "The alliance between evangelical leaders and Trump is unraveling, with Christian nationalism now seen as a threat to democratic norms (The Bulwark, Mona Charen).",
+   "Humanitarian conditions in Gaza have worsened dramatically, with Christmas‑time airstrikes and a deadly winter blockade highlighted by Zeteo’s Palestine roundup.",
+   "Zeteo’s ‘We’re Not Kidding’ podcast celebrated a record‑breaking year, winning two Signal Awards and cementing its cultural impact (Zeteo).",
+   "The Bulwark announced a major expansion—new app, streaming channel, and fundraising successes—signaling its growing influence in political commentary (The Bulwark, Jim Swift)."
   ],
   "by": "groq",
   "ids": [
-   "20261224203037.3.5d9626bcbc8a1d92@mg-d1.substack.com",
-   "20261224205323.3.10b9d413903b32e7@mg-d0.substack.com",
-   "20261225010118.3.2d3ca983f241852d@mg-d0.substack.com",
    "20261226140615.3.83c07ce1bcb097cd@mg-d0.substack.com",
    "20261226150044.3.a442fe3a4c64a6b2@mg-d0.substack.com",
    "20261226173035.3.28a76bd7ee300c4a@mg-d1.substack.com",
@@ -24,12 +22,56 @@
    "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com",
    "20261227130222.3.69f49e610fdd97d6@mg-d0.substack.com",
    "20261227150112.3.48e96e4c135b7491@mg-d1.substack.com",
-   "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com"
+   "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com",
+   "20261227204542.3.fa82c08b343089c1@mg-d1.substack.com",
+   "20261227230529.3.59fa8316b844b6b4@mg-d1.substack.com",
+   "20261228020105.3.208908ea1a7e8743@mg2.substack.com"
   ],
-  "updated": "2026-12-27T10:58-08:00",
+  "updated": "2026-12-27T18:58-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261228020105.3.208908ea1a7e8743@mg2.substack.com",
+   "newsletter": "Marc & Michael - Reporter and The Spy",
+   "pub": "thebulwark",
+   "subject": "Trump’s CIA Is Becoming a Ghost Town",
+   "date": "2026-12-27T18:01-08:00",
+   "url": "https://www.thebulwark.com/p/rats-episode-6-members",
+   "bullets": [
+    "Canada, Germany and Sweden are boosting their intelligence capabilities as U.S. reliability wanes, according to former CIA officer Marc Polymeropoulos and journalist Michael Weiss.",
+    "Weiss argues Russia likely orchestrated a devastating explosion in Serbia, linking it to broader sabotage concerns highlighted in recent Atlantic reporting.",
+    "The hosts forecast Trump’s 2027 national‑security team composition and outline key dynamics shaping the 2028 presidential race."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261227230529.3.59fa8316b844b6b4@mg-d1.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "The Walls Are Closing In on Trump—and He Knows It (w/ Tom Joscelyn) | Bulwark on Sunday",
+   "date": "2026-12-27T15:05-08:00",
+   "url": "https://www.thebulwark.com/p/the-walls-are-closing-in-on-trumpand",
+   "bullets": [
+    "Bill Kristol and Tom Joscelyn argue that despite Trump’s midterm losses, his administration continues pursuing radical policies, including a possible military move on Cuba and expanding Christian nationalism within the Pentagon under Pete Hegseth.",
+    "They warn that Stephen Miller’s deportation program is becoming increasingly institutionalized, making a politically weakened Trump still a significant threat to democratic norms."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261227204542.3.fa82c08b343089c1@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A Damning Pentagon Leak Lands Just as Trump Eyes Another War",
+   "date": "2026-12-27T12:45-08:00",
+   "url": "https://www.thebulwark.com/p/a-damning-pentagon-leak-lands-just",
+   "bullets": [
+    "A newly leaked Pentagon report warns that U.S. forces are ill‑prepared after the Iran war, highlighting equipment shortfalls and training gaps that could hamper any new conflict.",
+    "Lt. Gen. Mark Hertling and Sam Stein say the recent U.S. troop movements near Cuba signal a potential contingency, but warn that attempting to topple Cuba would likely create a post‑invasion chaos worse than Iraq.",
+    "The timing of the buildup and the readiness leak coincides with the start of a new Congress, raising concerns that political pressure could push the administration toward an unwelcome war."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4678,40 +4720,14 @@
     "Paid subscribers receive all posts, a weekly mailbag, and access to a community of organizers and democracy enthusiasts"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261127000051.3.660e9d8a38c426b5@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Jensen Huang Spy Scandal Just Got Stranger",
-   "date": "2026-11-26T16:00-08:00",
-   "url": "https://www.thebulwark.com/p/fox-correspondent-calls-bs-on-trumps",
-   "bullets": [
-    "Sam Stein and Andrew Egger critique JD Vance’s defense of Nvidia CEO Jensen Huang, noting the DOJ’s choice not to investigate despite rising national‑security alarms over Huang’s alleged Chinese ties.",
-    "They cite new reporting linking Huang to Chinese intelligence operatives and highlight Fox’s Charlie Gasparino sharply condemning Trump’s handling of the emerging scandal."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261126210132.3.14805c5b6f68d69f@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Sam Stein Picked the Wrong Week to Go on “Vacation”",
-   "date": "2026-11-26T13:01-08:00",
-   "url": "https://www.thebulwark.com/p/sam-stein-picked-the-wrong-week-to",
-   "bullets": [
-    "Tim Miller and Will Sommer argue that the far‑right’s push to brand former Trump aide John McEntee as a 2028 presidential hopeful is more a bizarre internet stunt than a serious MAGA movement, noting Nick Fuentes’ cryptic “dark horse” tease and McEntee’s modest straw‑poll support.",
-    "They also report that the video‑game‑centric Department of Education campaign aimed at “owning the libs” suffers from a major reading‑comprehension flaw, while the group Clavicular is leveraging the “blue wave” to counter right‑wing trans panic and even wage war on MAGA within Grand Theft Auto 6."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 56,
-  "total": 347
+  "shown": 54,
+  "total": 348
  },
  "brief_status": {
-  "tried": "2026-12-27T10:58-08:00",
+  "tried": "2026-12-27T18:58-08:00",
   "ok": true
  }
 }
