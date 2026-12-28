@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:58-08:00",
+ "updated": "2026-12-28T15:52-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -31,6 +31,143 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261228220652.3.4e7a3c16bff3cac7@mg-d0.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Bill Kristol: Trump’s Cuba Attack Could Be the Last Straw for Impeachment",
+   "date": "2026-12-28T14:06-08:00",
+   "url": "https://www.thebulwark.com/p/bill-kristol-trump-bombs-cuba",
+   "bullets": [
+    "Trump ordered airstrikes on a Havana naval shipyard to destroy 10‑year‑old drones, a move that backfired by making him appear weak rather than tough, and should be added to impeachment charges.",
+    "Democrats should focus on Trump’s bribery cases—pardon‑related payments and UAE money—while the Cuba attack serves as a supplementary, high‑profile example of misconduct.",
+    "Bill Kristol joins Tim Miller to argue that the Cuba strike is the last straw for impeachment, with Trump also calling Taiwan part of China and Vance pleading with Iran for a return."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228220142.3.e25a6663e0511680@mg2.substack.com",
+   "newsletter": "Catherine Cortez Masto",
+   "pub": "cortezmasto",
+   "subject": "My new role in the Senate",
+   "date": "2026-12-28T14:01-08:00",
+   "url": "https://cortezmasto.substack.com/p/my-new-role-in-the-senate",
+   "bullets": [
+    "Cortez Masto will chair the Senate Democratic Policy Committee in 2027, focusing on lowering costs for working families and advancing health care, immigration reform, and accountability for the current administration.",
+    "She will also lead the Senate Committee on Indian Affairs, prioritizing Tribal inclusion in the 21st Century ROAD to Housing Act, expanding the Not Invisible and Savanna’s Acts, and boosting economic development, health care, and public safety in Indian Country."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228200333.3.0921d808889cb3c6@mg2.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Trump’s Cuba Press Conference Was a National Security Train Wreck | Command Post",
+   "date": "2026-12-28T12:03-08:00",
+   "url": "https://www.thebulwark.com/p/breaking-trump-attacks-cuba-threatens",
+   "bullets": [
+    "President Trump’s overnight 2026 attack on Cuba was a national‑security fiasco, with experts Mark Hertling, Marc Polymeropoulos and Ben Parker arguing the U.S. intelligence community did not support the strike and the operation lacked strategic coherence.",
+    "The attack exposed U.S. military unpreparedness and risked escalating into a broader conflict, prompting critics to highlight the administration’s failure to coordinate with allies and to assess intelligence accurately.",
+    "Command Post’s analysis underscores that the White House press conference was designed to gloss over these failures, while experts point to the need for clearer military strategy and better intelligence integration."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228193029.3.202b8a40abbb535b@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "Trump Officials Know Their Cuba War Intel Is ‘Fake’ Bullshit",
+   "date": "2026-12-28T11:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-officials-cuba-war-intel-fake",
+   "bullets": [
+    "Trump has been preparing an illegal war on Cuba for about a year, with the first bombing occurring during the holiday season, while senior U.S. officials privately admit the intelligence justifying the attack is “fake” bullshit.",
+    "The administration lacks credible post‑overthrow plans for Cuba, with officials describing stabilization blueprints for the 10 million Cuban population as “one big joke,” and Trump’s alleged candidate list for a new Cuban leader is random and unsubstantiated.",
+    "The war’s launch coincides with an ongoing, unresolved Iran conflict, leaving the Trump‑Vance administration’s regime‑change effort described as an unmitigated disaster both practically and morally."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228181535.3.b0f35f973ad2e5b8@mg-d1.substack.com",
+   "newsletter": "Dan Pfeiffer from The Message Box",
+   "pub": "messagebox",
+   "subject": "Trump Just Bombed Cuba. Here's What It Means Politically",
+   "date": "2026-12-28T10:15-08:00",
+   "url": "https://open.substack.com/pub/messagebox/p/trump-just-bombed-cuba-heres-what",
+   "bullets": [
+    "U.S. forces carried out predawn airstrikes on a naval shipyard in Havana, claiming to target a missile and drone program, marking the first major military action against Cuba since the 1961 Bay of Pigs invasion",
+    "Cuba responded by cutting diplomatic ties, expelling U.S. diplomats, and accusing Washington of violating international law, while critics argue the threat claim is unfounded and the strike escalates Trump’s aggressive foreign policy amid upcoming 2028 elections",
+    "The author notes that American public skepticism of foreign interventions, especially without clear threats, could backfire politically as Democrats prepare to take Congress and the campaign season begins"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228175301.3.141595fca79170a7@mg-d1.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "America Is a Bully",
+   "date": "2026-12-28T09:53-08:00",
+   "url": "https://www.thebulwark.com/p/america-is-a-bully-cuba-trump",
+   "bullets": [
+    "Overnight the U.S. military dropped thirty-two bombs on Havana, marking the first U.S. strike on Cuba in over a century and initiating an illegal war without congressional approval, following an eleven‑month oil blockade.",
+    "The author warns that the Trump administration’s regime‑change push risks a failed‑state scenario in Cuba, which lies only 90 miles from the U.S., potentially creating a refugee crisis that the anti‑immigration administration is unwilling to manage with ground forces.",
+    "The best‑case outcome, according to the piece, is a Trump‑backed strongman replacing Castro, the blockade ending, and American developers building luxury resorts on Havana’s coast, offering modest Cuban living‑standard gains while creating a new serf‑like class for U.S. interests."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228162849.3.0bd2d2b50fb5be10@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "War As a Form of Self-Medication",
+   "date": "2026-12-28T08:28-08:00",
+   "url": "https://paulkrugman.substack.com/p/war-as-a-form-of-self-medication",
+   "bullets": [
+    "Krugman argues Trump’s unauthorized bombing of Cuba mirrors the 1982 Argentine invasion of the Falklands, using war as a self‑esteem boost rather than a genuine security threat.",
+    "He notes only 17% of Americans support military action against Cuba and that upcoming Democratic majorities in Congress will limit Trump’s ability to use war for political gain.",
+    "Krugman warns that without congressional war powers, further attacks risk impeachment and a dangerous precedent of presidents pursuing personal gratification through foreign conflict."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228142325.3.c13e75fa7d0546d2@mg-d1.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "¿Cómo Se Dice ‘Wag the Dog’?",
+   "date": "2026-12-28T06:23-08:00",
+   "url": "https://www.thebulwark.com/p/como-se-dice-wag-the-dog-trump-cuba-bomb-strike-drones-missiles-rubio-hegseth-chips-china",
+   "bullets": [
+    "President Trump ordered a strike on Havana’s naval shipyard, dropping 32 bombs on alleged drone and missile facilities, claiming it eliminated a threat despite no clear evidence of imminent danger.",
+    "The administration’s justification appears to be political posturing to pressure Cuba’s regime, part of a broader campaign that includes energy blockades and a naval presence, rather than a strategic military objective.",
+    "Kristol argues the raid exemplifies Trump’s pattern of low‑justification strikes—eight countries since January 2025—calling for impeachment as the action undermines constitutional order."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228141858.3.01c12adce31609b4@mg-d1.substack.com",
+   "newsletter": "Doomberg",
+   "pub": "doomberg",
+   "subject": "Egress Flywheel",
+   "date": "2026-12-28T06:18-08:00",
+   "url": "https://newsletter.doomberg.com/p/egress-flywheel-0d6",
+   "bullets": [
+    "The Pro‑tier presentation “Egress Flywheel: How to Properly Model the Permian Basin” argues that the Permian isn’t dying, emphasizing co‑production of oil, gas and NGLs and analyzing pipelines, LNG demand, data‑center load, NGL infrastructure, and new recovery tech to assess remaining opportunity."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261228113712.3.0444c1f14800c639@mg-d1.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "Grieving What America Has Lost",
+   "date": "2026-12-28T03:37-08:00",
+   "url": "https://paulkrugman.substack.com/p/grieving-what-america-has-lost",
+   "bullets": [
+    "Krugman notes that after the November 3, 2025 midterm landslide rejecting Trumpism, consumer confidence spiked but has since fallen as Americans confront the lingering damage to institutions, global reputation, and trust caused by the Trump-aligned administration.",
+    "He blames ongoing Republican actions—ICE detentions, obstruction of Epstein files, support for extremist policies, and figures like Joni Ernst, Sarah Huckabee Sanders, JD Vance, Marco Rubio and Ron DeSantis—for deepening national grief and warns that the next two years will likely involve impeachments and confrontations with Trump officials.",
+    "Krugman urges Americans to grieve the losses, honor victims, and channel that grief into rebuilding efforts once the new Democratic Congress convenes next week."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261228020105.3.208908ea1a7e8743@mg2.substack.com",
    "newsletter": "Marc & Michael - Reporter and The Spy",
@@ -4561,173 +4698,15 @@
     "It notes that former President Trump misread the 2024 midterm results, believing voters now favor increased tariffs despite broader polling indicating otherwise."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261127223041.3.26c63a354f9910fa@mg-d1.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Jon Lovett: We Beat Their Ass",
-   "date": "2026-11-27T14:30-08:00",
-   "url": "https://www.thebulwark.com/p/jon-lovett-we-beat-their-ass",
-   "bullets": [
-    "Tim Miller and Jon Lovett celebrate the 2026 election victory, noting the scale of the win and the possibility of restoring DOJ justice as a galvanizing step.",
-    "They debate how much the pro‑democracy coalition should celebrate, with Lovett warning that Trump’s AI‑driven global emergency could undermine progress and urging the left to calm down.",
-    "The episode highlights intra‑left tensions, the Texas regime change, Tim’s potential alliance with Al Gore, and the media’s focus on the MAGA uncle over the liberal one."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127210118.3.e7616d7cb37c3aa4@mg-d1.substack.com",
-   "newsletter": "Sonny Bunch - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "What to Watch This Thanksgiving Weekend",
-   "date": "2026-11-27T13:01-08:00",
-   "url": "https://www.thebulwark.com/p/what-to-watch-this-thanksgiving-weekend",
-   "bullets": [
-    "Peter Gamble’s film *I Play Rocky* follows a typecast actor who writes his own breakout role, showing that self‑belief and supportive collaborators are key to success; the movie drew a lively audience with laughter and emotional moments, though it contains a brief, non‑explicit reference to Stallone’s adult‑industry past.",
-    "James Gray’s *Paper Tiger* captures mid‑1980s New York City with gritty realism, emphasizing the rise of a harsher, foreign Russian mafia and the city’s corrupt power dynamics, while the film’s production values—candlelight, torches, period‑accurate lighting—create an immersive, hazy atmosphere."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127193918.3.1e6249353b936baa@mg-d1.substack.com",
-   "newsletter": "Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Meebewegen",
-   "date": "2026-11-27T11:39-08:00",
-   "url": "https://www.thebulwark.com/p/meebewegen",
-   "bullets": [
-    "The episode pivots early to a deep dive on Democratic debate rules, questioning how to “get money out of politics” and envisioning a Bulwark-style debate format that limits corporate influence.",
-    "The hosts reference a parable about the USS North Carolina and Dutch philosophy of meebewegen, using it to critique current political maneuvering and the need for strategic, non-violent change.",
-    "Jensen Huang is briefly discussed, and Sarah ends by tempting JVL’s “bad wolf,” hinting at a playful challenge or provocative topic for future episodes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127190640.3.4675ae55ff1d8334@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "🚨 Black Friday SALE! Save 50%🚨",
-   "date": "2026-11-27T11:06-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/black-friday-sale-save-50",
-   "bullets": [
-    "Zeteo offers a Black Friday sale giving 50% off its paid subscription, promising full access to daily reporting, newsletters, original shows, exclusive podcasts, documentaries, and live Q&A sessions with Mehdi and experts.",
-    "The promotion claims to be Zeteo’s biggest sale ever and may be the last time such a large discount is offered, with the offer ending Monday."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127171535.3.7d1dee2da1bc1930@mg-d1.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "For the real sickos…",
-   "date": "2026-11-27T09:15-08:00",
-   "url": "https://www.thebulwark.com/p/for-the-real-sickos",
-   "bullets": [
-    "The Bulwark launches a free 24/7 streaming channel on Amazon Prime Video Live TV, also available on Fire TV and Local Now, with no subscription or Prime membership required.",
-    "Content remains unchanged—same hosts, shows, and commentary—while the channel aims to broaden reach and encourage viewers to support the outlet via Bulwark+ memberships for continued independent journalism."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127171406.3.d5a3b795237666fc@mg-d0.substack.com",
-   "newsletter": "Doomberg",
-   "pub": "doomberg",
-   "subject": "Do Not Pass Go",
-   "date": "2026-11-27T09:14-08:00",
-   "url": "https://open.substack.com/pub/doomberg/p/do-not-pass-go",
-   "bullets": [
-    "Good’s 1966 paper defined an ultraintelligent machine that could recursively improve its own design, predicting an intelligence explosion that today’s RSI efforts at Google, SpaceX, Anthropic and OpenAI aim to achieve.",
-    "TechCrunch notes the split view: AI doomers fear uncontrollable RSI leading to catastrophic weaponization, while enthusiasts tout unprecedented productivity and scientific breakthroughs.",
-    "The newsletter warns that if RSI succeeds, it could break encryption (e.g., via a P=NP proof) and give the winning side massive destructive power, hinting at recent unexplained Nvidia events as possible signs."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127160305.3.d57bc03916be56e2@mg2.substack.com",
-   "newsletter": "Mehdi Unfiltered",
-   "pub": "zeteo",
-   "subject": "‘Wired to Steal’: How Neuroscience Can Explain Zionism and Settler Colonialism",
-   "date": "2026-11-27T08:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/wired-to-steal-how-neuroscience-can",
-   "bullets": [
-    "‘Wired to Steal: Zionism and the Shaping of the Western Mind’, co‑authored by neuroscientist Yoav Litvin and historian Ilan Pappé, argues that brain mechanisms underlie widespread Israeli support for Zionist policies and the genocide of Palestinians”, “In the Mehdi Unfiltered interview the authors say Jewish disassociation from Zionism is growing, but warn that a new Israeli unity government could either revive bombings on Iran or legitimize the genocide by normalising Palestinian‑Israeli participation”, “The interview, posted on 27 Nov 2026, promotes buying the book and links to Zeteo’s book club and subscription options"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127153052.3.2ccf1ec53e0f68b9@mg-d1.substack.com",
-   "newsletter": "Jonathan Cohn - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "If ‘Trumpcare’ Really Became a Thing, It’d Look Like This",
-   "date": "2026-11-27T07:30-08:00",
-   "url": "https://www.thebulwark.com/p/medicare-for-all-trumpcare-really-became-a-thing-would-actually-work-adam-gaffney-interview",
-   "bullets": [
-    "Senator‑elect Abdul El‑Sayed, a Medicare‑for‑All advocate, suggested rebranding the plan as “Trumpcare” to win President Trump’s support, prompting Trump to schedule a meeting with him.",
-    "An October KFF poll shows roughly two‑thirds of Americans now favor Medicare for All, reflecting growing frustration with the current system’s uninsured millions, high costs, and poor outcomes.",
-    "Physician Adam Gaffney, former president of Physicians for a National Health Plan, describes ICU cases where lack of insurance leads to preventable complications from common conditions like hypertension."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127143118.3.5772f90eb0df03d5@mg-d0.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Thankful for the YLE team",
-   "date": "2026-11-27T06:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/thankful-for-the-yle-team",
-   "bullets": [
-    "YLE is taking a Thanksgiving break to recharge while celebrating its diverse team’s shared drive to make public health more empathetic, evidence‑based, and community‑centered"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127140347.3.7418c3bc8a036855@mg-d1.substack.com",
-   "newsletter": "The Substack Post",
-   "pub": "post",
-   "subject": "Leftovers are the whole point",
-   "date": "2026-11-27T06:03-08:00",
-   "url": "https://post.substack.com/p/leftovers-are-the-whole-point",
-   "bullets": [
-    "Chef Ryan Shepard turned Thanksgiving turkey carcasses and leftover veg into a weekly gumbo tradition, inviting her “Misfits” of restaurant workers and medical residents to share a communal pot after the holiday.",
-    "She refined the gumbo using a dark roux baked in the oven, turkey stock, leftover meat, and andouille sausage, creating a dish that became a post‑Thanksgiving gathering staple in Atlanta.",
-    "Over years, the Sunday gumbo has kept the original group together even as members move on, turning leftovers into a lasting social ritual."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127133044.3.3db963089cb8712d@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Trio Reacts to Anthony Constantino’s Gay Republican Recruitment Video",
-   "date": "2026-11-27T05:30-08:00",
-   "url": "https://www.thebulwark.com/p/the-trio-reacts-to-anthony-constantinos",
-   "bullets": [
-    "Sam Stein, Tim Miller, and Will Sommer critique Anthony Constantino’s video urging gay Americans to vote Republican, calling the tactic both bizarre and politically tone‑deaf.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261127123528.3.4950e8f7041d536e@mg-d1.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Trump Raised Your Prices, I’m Lowering Mine",
-   "date": "2026-11-27T04:35-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/trump-raised-your-prices-im-lowering",
-   "bullets": [
-    "Dan Pfeiffer announces a 20% Black Friday–Cyber Monday discount for a full year of Message Box, citing higher U.S. prices due to Trump’s tariffs and war",
-    "He previews upcoming coverage of the 2028 primaries, the new Democratic majority’s agenda, and ongoing Trump‑Republican corruption",
-    "Paid subscribers receive all posts, a weekly mailbag, and access to a community of organizers and democracy enthusiasts"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 54,
-  "total": 348
+  "shown": 57,
+  "total": 346
  },
  "brief_status": {
-  "tried": "2026-12-27T18:58-08:00",
-  "ok": true
+  "tried": "2026-12-28T15:52-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
