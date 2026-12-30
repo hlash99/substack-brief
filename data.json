@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-29T19:35-08:00",
+ "updated": "2026-12-30T12:50-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s overnight bombing of Cuba has turned the U.S. into a rogue state, sparking a diplomatic crisis and a national security debate that could trigger impeachment (The Bulwark, Doomberg, Paul Krugman).",
-   "The Bulwark’s analysis warns that Trump’s war‑on‑Cuba move is a political stunt, lacking intelligence support and risking a failed‑state scenario just 90 mi from home (Bulwark Takes, Zeteo U.S. Politics).",
-   "Zeteo’s 2026 recap shows the outlet’s explosive influence, from viral Hunter Biden sit‑downs to a Webby‑winning documentary on AIPAC, cementing its role in independent media (Zeteo, Mehdi).",
-   "Senate Democrats are reshaping policy priorities: Cortez Masto will lead on health, immigration, and tribal inclusion while the new Democratic majority limits Trump’s ability to use war for political gain (Catherine Cortez Masto, Paul Krugman).",
-   "Trump’s administration is losing political ground—midterm losses, firing of key aides, and a shift from “lesser of two evils” to nuanced voter sentiment—yet still pushes radical agendas like Cuba strikes and Christian nationalism (JVL, Sarah Longwell).",
-   "The broader narrative is one of a president increasingly isolated, a Senate poised to counteract his policies, and a media landscape that amplifies both the fallout and the growing appetite for independent reporting (Zeteo, The Bulwark)."
+   "Trump’s surprise 2026 airstrikes on Cuba have sparked a global legal and diplomatic crisis, with U.S. allies calling the attack unlawful and Congress debating impeachment (The Bulwark, Zeteo, Paul Krugman).",
+   "International law experts and the International Court of Justice warn that the U.S. strike violates the UN Charter, risking a broader conflict just 90 miles from Florida (Zeteo, The Message Box).",
+   "The attack has eroded U.S. intelligence credibility, prompting European partners to seek alternative security arrangements and raising doubts about future cooperation (The Bulwark, Marc & Michael).",
+   "Democratic gains in the 2025 midterms and the upcoming 2027 Senate majority threaten to curtail Trump’s unilateral war powers, yet the administration continues to push a “Donroe Doctrine” of hemispheric dominance (Paul Krugman, Bill Kristol).",
+   "Amid the crisis, Trump’s inner circle promotes loyalists like Stephen Miller while sidelining dissenting voices, deepening internal polarization and weakening institutional checks (The Bulwark, Tim Miller).",
+   "Public opinion remains divided: only 17 % of Americans support the strike, yet the administration uses the event as political posturing, framing it as a defense against alleged Cuban threats (Paul Krugman, The Bulwark)."
   ],
   "by": "groq",
   "ids": [
-   "20261226233036.3.1f6dbbbe721daf9b@mg-d1.substack.com",
-   "20261227013039.3.4e572c5bab536c06@mg-d0.substack.com",
-   "20261227130222.3.69f49e610fdd97d6@mg-d0.substack.com",
-   "20261227150112.3.48e96e4c135b7491@mg-d1.substack.com",
-   "20261227170157.3.260bd3a4d5f877de@mg-d0.substack.com",
-   "20261227204542.3.fa82c08b343089c1@mg-d1.substack.com",
    "20261227230529.3.59fa8316b844b6b4@mg-d1.substack.com",
    "20261228020105.3.208908ea1a7e8743@mg2.substack.com",
    "20261228113712.3.0444c1f14800c639@mg-d1.substack.com",
@@ -39,12 +33,132 @@
    "20261229150552.3.b3c9dad057986f99@mg-d1.substack.com",
    "20261229154201.3.f126e3e121cfd8db@mg2.substack.com",
    "20261229173557.3.12ff02a5e10f657a@mg-d0.substack.com",
-   "20261229192035.3.a9dd80e49e21b3c0@mg-d0.substack.com"
+   "20261229192035.3.a9dd80e49e21b3c0@mg-d0.substack.com",
+   "20261229231033.3.2240fa6759f91803@mg-d0.substack.com",
+   "20261229231135.3.d1af65e0db852c28@mg-d1.substack.com",
+   "20261230015348.3.2cc8d39abbb11603@mg2.substack.com",
+   "20261230030037.3.663832d626e32fc7@mg-d1.substack.com",
+   "20261230113036.3.08161bf8af97ffcf@mg-d0.substack.com",
+   "20261230141343.3.7672432ca9a8d765@mg2.substack.com",
+   "20261230150149.3.f792a3addd21c111@mg2.substack.com",
+   "20261230153006.3.70903730cb75328b@mg-d1.substack.com",
+   "20261230165620.3.540c84534d212f08@mg2.substack.com",
+   "20261230173106.3.8f2e548684d238cd@mg2.substack.com",
+   "20261230193048.3.ee46b5515100adba@mg-d1.substack.com",
+   "20261230201531.3.1c8ba3189f93878a@mg-d1.substack.com"
   ],
-  "updated": "2026-12-29T13:22-08:00",
+  "updated": "2026-12-30T12:50-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261230201531.3.1c8ba3189f93878a@mg-d1.substack.com",
+   "newsletter": "The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Who Would Spy for Donald Trump’s America?",
+   "date": "2026-12-30T12:15-08:00",
+   "url": "https://www.thebulwark.com/p/who-would-spy-for-donald-trumps-america",
+   "bullets": [
+    "The Trump administration’s 2026 G20 visit to Florida, where Russian Foreign Minister Sergey Lavrov was welcomed while Ukrainian President Volodymyr Zelensky was absent, has strained U.S. intelligence ties with former Soviet states and raised doubts about U.S. reliability among partners such as Ukraine, the Netherlands, and other Eastern European allies.",
+    "In March 2025, after Trump and JD Vance publicly humiliated Zelensky, the U.S. temporarily suspended intelligence sharing with Ukraine to pressure a ceasefire, then lifted restrictions six days later when Kyiv agreed to a ceasefire, a move that eroded trust and signaled that the U.S. may use intelligence leverage as a political tool.",
+    "The Dutch intelligence services announced in October 2025 that they had reduced U.S. intelligence sharing, and several traditional partners were considering scaling back relations in March 2025 because of Washington’s perceived closeness to Moscow, threatening the U.S.’s long‑built reputation as a reliable intelligence partner."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230193048.3.ee46b5515100adba@mg-d1.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "BTS: Mehdi’s Craziest Interviews of 2026",
+   "date": "2026-12-30T11:30-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/bts-mehdis-craziest-interviews-of",
+   "bullets": [
+    "Mehdi recounts interviewing viral Iranian figure ‘Professor’ Jiang on April 3, 2026, revealing Jiang is not a real professor and may be a “useful idiot” amid the Iran war launch."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230173106.3.8f2e548684d238cd@mg2.substack.com",
+   "newsletter": "JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Make-A-Wish Presidency",
+   "date": "2026-12-30T09:31-08:00",
+   "url": "https://www.thebulwark.com/p/the-make-a-wish-presidency",
+   "bullets": [
+    "Corey Lewandowski and Kristi Noem received custom DHS/ICE badges titled “chief” and “secretary,” while Trump’s administration renamed public spaces after him, framing a personal legacy campaign; the author accuses Rubio of using a 2026 Cuba bombing as a personal vendetta and claims Netanyahu fed Trump false intel to manipulate him.",
+    "The author argues that by December 30 2027, a 95 % confident list of 12–21 potential 2028 presidential candidates can be assembled, citing a personal list of 21 names—including Trump, Rubio, Ossoff, Warnock, AOC, Shapiro, and others—as likely to win, and questions how many names are needed for such confidence."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230165620.3.540c84534d212f08@mg2.substack.com",
+   "newsletter": "The Substack Post",
+   "pub": "post",
+   "subject": "The quintessential party girl’s advice for New Year’s Eve and beyond",
+   "date": "2026-12-30T08:56-08:00",
+   "url": "https://post.substack.com/p/the-quintessential-party-girls-advice",
+   "bullets": [
+    "Marlowe Granados urges abandoning rigid New Year’s Eve expectations, advocating spontaneous enjoyment and flexibility to avoid guilt from overindulgence and the harsh January austerity that often follows the holiday season.",
+    "She champions a life that balances pleasure and discipline, arguing that rigid productivity routines are brittle, while embracing leisure—like her three‑week European trip in February—can spark creativity and fulfillment.",
+    "Granados critiques the culture of constant self‑optimization, insisting that spontaneous curiosity and “flair for enjoyment” are essential for a well‑lived life, even if it defies conventional ROI metrics."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230153006.3.70903730cb75328b@mg-d1.substack.com",
+   "newsletter": "Sarah Longwell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Former White House Lawyer Shreds Trump's Case for War in Cuba (w/ Tess Bridgeman)",
+   "date": "2026-12-30T07:30-08:00",
+   "url": "https://www.thebulwark.com/p/former-white-house-lawyer-shreds",
+   "bullets": [
+    "Tess Bridgeman argues that Trump’s planned attack on Cuba lacks any legal basis and breaches both international law and the U.S. Constitution, citing over 100 U.S.-based legal experts who deem it manifestly unlawful.",
+    "She warns that Congress can intervene to block the war, emphasizing that abandoning the post‑World War II rules the U.S. helped create poses a grave threat to global order."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230150149.3.f792a3addd21c111@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "Zeteo Picks Its Hero, Villain, and War Criminal of 2026",
+   "date": "2026-12-30T07:01-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/zeteo-picks-its-hero-villain-and-8c5",
+   "bullets": [
+    "Zeteo names Hussam Abu Safiya as Hero of the Year, Marco Rubio as Villain, and Benjamin Netanyahu as War Criminal of 2026, with Pete Hegseth as runner‑up war criminal.",
+    "The newsletter crowns Renee Good and Alex Pretti as People of the Year, Abdul El‑Sayed as Winner, Vivek Ramaswamy as Loser, and Azeez Al‑Shaair as Athlete of the Year.",
+    "It also highlights cultural picks like Macklemore as Musician, Ed Sheeran as Flop, and Dolly Parton as a Hard Goodbye, plus a “Most Likely to Lie” tag for Elon Musk."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230141343.3.7672432ca9a8d765@mg2.substack.com",
+   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Why I’m Not a Doomer About 2027",
+   "date": "2026-12-30T06:13-08:00",
+   "url": "https://www.thebulwark.com/p/why-im-not-a-doomer-about-2027-blue-wave-pope-dog-max-zelensky-magyar-eisenkot-ukraine-russia-trump-truth-lawsuit-ai",
+   "bullets": [
+    "The Trump administration defended a U.S. strike on Cuba, with UN Ambassador Mike Waltz and Secretary of State Marco Rubio claiming it stopped a terrorist weapons buildup, while explicitly exempting China, Russia and North Korea.",
+    "Kristol highlights five hopeful 2026 developments: the “Blue Wave” Democratic gains, the election of the first American Pope Leo XIV, democratic victories by Zelensky, Péter Magyar and Gadi Eisenkot, the Knicks’ NBA championship and the World Cup’s U.S. host, and a peaceful U.S. semiquincentennial despite Trump’s rhetoric.",
+    "The newsletter previews upcoming Bulwark pieces on national‑security reforms, espionage risks, Trump’s challenge to Congress, and legal critiques of the Cuba strike, signaling continued debate into 2027."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230113036.3.08161bf8af97ffcf@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "The Idiocy of the “Donroe Doctrine”",
+   "date": "2026-12-30T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/the-idiocy-of-the-donroe-doctrine",
+   "bullets": [
+    "Krugman argues that Trump’s recent bombing of Cuba and claims about funding protests are thinly veiled attempts to revive a “Donroe Doctrine” asserting U.S. right to dominate the Western Hemisphere, which he says is imperial fantasy and would weaken America.",
+    "He contends the U.S. lacks the power to control large Latin American nations like Brazil (200 million people, trades more with China and the EU) or Mexico (113 million people), and recent right‑wing setbacks in Brazil and Argentina show regional resistance.",
+    "Krugman warns that embracing the doctrine would legitimize other powers’ aggression, benefiting China by allowing it to dominate Taiwan’s semiconductor industry while the U.S. is left with only a tiny Caribbean “imperium.”"
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261230030037.3.663832d626e32fc7@mg-d1.substack.com",
    "newsletter": "Tim, Sarah and JVL - The Bulwark",
@@ -4659,96 +4773,15 @@
     "They contend Democrats now have a broader political map, a deep bench of talent, and an opportunity to showcase effective governance, urging a focus on battles worth fighting and reassessing threats to American democracy in light of the midterm outcomes."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261129202315.3.1e4463d75ba2f689@mg2.substack.com",
-   "newsletter": "Prem Thakker | Zeteo",
-   "pub": "zeteo",
-   "subject": "‘Some’ Say the New York Times Has a Genocidal Pro-Israel Bias",
-   "date": "2026-11-29T12:23-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/some-say-the-new-york-times-has-a",
-   "bullets": [
-    "NBC pulled a 30‑second ad from a Saturday Night Live special that equated every $400 of U.S. aid to Israel with a child’s death, prompting backlash from the ADL, Israeli officials, and actor Michael Rapaport, leading NBC to halt the ad and review its ad‑approval process",
-    "The New York Times framed the story as “NBC Pulls an Ad That Some Described as Antisemitic,” a headline criticized for foregrounding a minority opinion and omitting key facts such as the ad’s focus on U.S. military aid, the Palestinian girl Meral al‑Babli’s story, and the broader context of Gaza’s humanitarian crisis",
-    "Media critics argue the Times’ headline violates journalistic standards by using the phrase “some described as,” which smuggles editorial bias, and that the paper failed to provide the substantive details that would explain why the ad was deemed antisemitic by some observers"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129192829.3.459b0a39696bd412@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "A Republican Congresswoman Picked on a 10-Year-Old. Then Came Election Night. (w/ Chuck Hubbard)",
-   "date": "2026-11-29T11:28-08:00",
-   "url": "https://www.thebulwark.com/p/the-democrat-who-conquered-trump",
-   "bullets": [
-    "Chuck Hubbard, a former small‑town newspaper publisher, won a stunning upset in the midterms, unseating long‑time Republican incumbent Virginia Foxx in a district Trump carried by 18 points.",
-    "Hubbard says Foxx alienated constituents and credits his own outreach and an emotional phone call from his daughter for motivating his campaign.",
-    "He outlines plans to focus on constituent services and bipartisan issues in Congress, emphasizing his outsider perspective after the victory."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129150324.3.f62c6acf96ca6697@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "One of AIPAC’s Biggest Supporters Is Set To Be House Speaker. Zeteo’s New Film Exposes the Pro-Israel Lobby’s Infl…",
-   "date": "2026-11-29T07:03-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/one-of-aipacs-biggest-supporters",
-   "bullets": [
-    "Hakeem Jeffries, slated to become the first Black House speaker on Jan. 3, 2027, has received over $1.7 million from pro‑Israel groups like AIPAC as of 2024, and has publicly praised Jerusalem as a “sixth borough” of New York.”,"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129123054.3.294d1b5b2f6b1597@mg2.substack.com",
-   "newsletter": "Jonathan Cohn - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Inside Story of How Abdul El-Sayed Pulled It Off",
-   "date": "2026-11-29T04:30-08:00",
-   "url": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026",
-   "bullets": [
-    "In late October 2026, after primary rival Haley Stevens threatened to rescind her endorsement over El‑Sayed’s perceived ambivalence on Israel, he rejected her, saying conditional endorsements were unacceptable and urged her to stay away from his events.",
-    "Stevens ultimately endorsed Republican Mike Rogers at a Detroit black church less than 48 hours before the election, but El‑Sayed’s campaign saw a surge in donations and social‑media support, and he won the Senate seat by the predicted 7‑point margin over Rogers.",
-    "The win, achieved despite the late endorsement drama, is presented as a case study in how ideology, aggressive digital fundraising, and a candidate’s refusal to compromise can shape Senate races in an era of billionaire money and rapid social‑media amplification."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129120234.3.e558a2432702a617@mg-d0.substack.com",
-   "newsletter": "James Horton, PhD. from Moonshots",
-   "pub": "jimhorton",
-   "subject": "A Guide to “Voice” for Writers Who Hate Vague Advice",
-   "date": "2026-11-29T04:02-08:00",
-   "url": "https://jimhorton.substack.com/p/a-guide-to-voice-for-writers-who-64c",
-   "bullets": [
-    "The newsletter argues that cultivating a writer’s voice is best achieved by practicing mindful observation and recording of personal, sensory details, which makes prose uniquely identifiable to readers.",
-    "Mindful writing boosts voice because it loads text with information, preserves natural cadence, and lets readers mirror the writer’s experience, and can be started immediately by training attention to capture details and seeking overlooked specifics."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129113104.3.4d473c7c42fd4530@mg-d1.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "The Trump Tariffs, Round IV",
-   "date": "2026-11-29T03:31-08:00",
-   "url": "https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv",
-   "bullets": [
-    "On April 2, 2025, Trump’s “Liberation Day” tariffs would have raised the average U.S. import tax from about 2.5% to roughly 20%, echoing the 1930 Smoot‑Hawley rates",
-    "Legal setbacks and industry loopholes have cut the effective tariff rate to about 7%, still three times the pre‑2025 level, and Trump announced a new round despite midterm losses and widespread unpopularity",
-    "The upcoming paywalled primer will analyze the legal‑political framework, economic effects, and damage caused by the Trump tariff regime"
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 58,
-  "total": 348
+  "shown": 55,
+  "total": 350
  },
  "brief_status": {
-  "tried": "2026-12-29T19:35-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-30T12:50-08:00",
+  "ok": true,
+  "note": "plain-text list"
  }
 }
