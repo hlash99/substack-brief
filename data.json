@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:22-08:00",
+ "updated": "2026-12-29T19:35-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -45,6 +45,58 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261230030037.3.663832d626e32fc7@mg-d1.substack.com",
+   "newsletter": "Tim, Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump Is Daring Congress to End His Presidency",
+   "date": "2026-12-29T19:00-08:00",
+   "url": "https://www.thebulwark.com/p/trump-is-daring-congress-to-end-his",
+   "bullets": [
+    "Tim, Sarah and JVL discuss recent U.S. airstrikes on Cuba and debate whether Marjorie Taylor Greene’s call to impeach Donald Trump has merit amid the crisis.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230015348.3.2cc8d39abbb11603@mg2.substack.com",
+   "newsletter": "Catherine Rampell - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Americans Are Giving Up on Dating—but Lust Is Big Business (w/ Jeremy Pope and Hannah Wohl)",
+   "date": "2026-12-29T17:53-08:00",
+   "url": "https://www.thebulwark.com/p/americans-are-giving-up-on-datingbut",
+   "bullets": [
+    "Jeremy Pope, political scientist and co‑founder of the American Family Survey (3,000+ annual respondents), says economic and political pressures are causing young Americans to date less and reconsider having children.",
+    "Sociologist Hannah Wohl explains that OnlyFans creators monetize a curated persona rather than actual sex, and working in porn can quickly desensitize performers, leading to casual participation in extreme scenes.",
+    "The episode offers a G‑rated first part on dating trends and an NSFW second part on the economics of pornography and parasocial relationships."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261229231135.3.d1af65e0db852c28@mg-d1.substack.com",
+   "newsletter": "George Conway - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Trump’s Cuba Attack Has George Conway Rethinking How Long He’ll Last (w/ Edward Luce)",
+   "date": "2026-12-29T15:11-08:00",
+   "url": "https://www.thebulwark.com/p/trumps-cuba-attack-has-george-conway",
+   "bullets": [
+    "George Conway and FT columnist Edward Luce dissect Trump’s surprise military strike on Cuba, arguing it stems from personal bravado and a desire to empower Putin’s aggression in Europe.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261229231033.3.2240fa6759f91803@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "U.S. Attack Is Not Really About Liberating the People of Cuba",
+   "date": "2026-12-29T15:10-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/us-attack-is-not-really-about-liberating",
+   "bullets": [
+    "On Monday the U.S. launched an unlawful attack on Cuba’s alleged drone and missile program, violating international law that bars unilateral force without a Cuban armed attack, a point the International Court of Justice warned against as early as 1986.",
+    "The piece argues the strike is a continuation of a century‑long pattern of U.S. interventions in Latin America—from 19th‑century wars in Mexico and Spain to 20th‑century occupations of Haiti, the Dominican Republic and Panama—rather than a genuine effort to free the Cuban people.",
+    "It notes that the U.S. has not used direct force in the region since the 1989 Panama invasion, yet under a new policy outlined in a State Department video, it has conducted 79 strikes against alleged drug traffickers, killing 262 civilians, and now escalates the decades‑long embargo into active military action against Cuba."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261229192035.3.a9dd80e49e21b3c0@mg-d0.substack.com",
    "newsletter": "Zeteo",
@@ -4688,41 +4740,15 @@
     "The upcoming paywalled primer will analyze the legal‑political framework, economic effects, and damage caused by the Trump tariff regime"
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261129023040.3.acfbf0668a51608c@mg-d1.substack.com",
-   "newsletter": "Mona Charen - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump's Fiscal Recklessness is Catching Up With America (w/ Maya MacGuineas)",
-   "date": "2026-11-28T18:30-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-fiscal-recklessness-is-catching",
-   "bullets": [
-    "Maya MacGuineas argues that Trump’s tax cuts, increased spending, tariffs and restrictive immigration policies have deepened a fiscal imbalance, shifting wealth from younger to older Americans and pushing Social Security toward insolvency.",
-    "She warns that these decades‑long fiscal irresponsibilities are now creating an affordability crisis and could trigger a full‑blown fiscal crisis if not addressed."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129001518.3.f1c552e1f56fd1af@mg-d0.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "Trump’s Answer to Getting Crushed in the Midterms? Make Everything Even More Expensive",
-   "date": "2026-11-28T16:15-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-answer-to-getting-crushed",
-   "bullets": [
-    "Trump is reviving tariff proposals even as midterm voters worry about rising costs, and his team is seeking ways to bypass the Supreme Court’s recent ruling against such measures.",
-    "Congress has been hesitant to reassert its tariff authority, leaving the administration to push forward unilaterally.",
-    "Trump has ordered federal workers to refer to artificial intelligence as “superintelligence,” a directive highlighted by Catherine Rampell’s reporting."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 56,
-  "total": 346
+  "shown": 58,
+  "total": 348
  },
  "brief_status": {
-  "tried": "2026-12-29T13:22-08:00",
-  "ok": true
+  "tried": "2026-12-29T19:35-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
