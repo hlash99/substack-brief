@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:50-08:00",
+ "updated": "2026-12-30T19:45-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
@@ -51,6 +51,61 @@
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261231011345.3.ae75b684d377fed2@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "EXCLUSIVE: New Progressive Bloc Demands Trump and Rubio Free American From Israeli Detention",
+   "date": "2026-12-30T17:13-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/exclusive-new-progressive-bloc-demands",
+   "bullets": [
+    "Twenty-five members of Congress and members‑elect, led by Rep‑elect Darializa Avila‑Chevalier and including AOC, Ro Khanna and Greg Casar, urged the Trump‑Rubio State Department to secure the release of Hatem Mohtaseb, a California solar project manager detained without charge in Israel’s Ofer prison on Dec 29",
+    "Mohtaseb, who was visiting family in Palestine, has been denied lawyer access and contact with his wife, while a petition for his release has gathered tens of thousands of signatures amid criticism that the new Gadi Eisenkot government continues patterns of detaining Americans and escalating settlement activity",
+    "Democratic senators and representatives—including Chris Van Hollen, Bernie Sanders, Alex Padilla, Adam Schiff and incoming Oversight chair Robert Garcia—publicly condemned the detention, while Senate leader Chuck Schumer and House leader Hakeem Jeffries have not commented"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231005927.3.055d75caa1db9aae@mg2.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Marc Polymeropoulos and Dan Le Batard: Cuba Is No Imminent Threat",
+   "date": "2026-12-30T16:59-08:00",
+   "url": "https://www.thebulwark.com/p/marc-polymeropoulos-and-dan-le-batard",
+   "bullets": [
+    "Marc Polymeropoulos, a former CIA officer, says Cuba’s drone program likely uses Russian and Chinese hardware, so the drones pose no direct threat to the U.S. mainland.",
+    "Dan Le Batard describes Miami’s celebratory mood amid disappointment over recent ICE deportations of Cuban immigrants, noting his personal resentment toward Donald Trump.",
+    "The CIA is losing veteran operatives and European allies are withholding intelligence, fearing Trump might share it with Putin."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230223851.3.69edc214e7167b57@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "This Year... in Good News!",
+   "date": "2026-12-30T14:38-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/this-year-in-good-news",
+   "bullets": [
+    "Zohran Mamdani became New York City’s first Muslim mayor in January, a Democratic socialist seen as a kingmaker for progressive candidates nationwide.",
+    "Bad Bunny made history in February, winning the Grammy Album of the Year as the first primarily Spanish‑language album and headlining the Super Bowl halftime show entirely in Spanish.",
+    "Artemis II’s four‑person crew flew farther than any humans before in April, marking the first lunar mission in over 50 years and paving the way for a possible Moon landing by 2028."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261230221529.3.5bc33a26f1f0763e@mg-d0.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "Trump Blames Democrats For Siding With Cuba | Command Post",
+   "date": "2026-12-30T14:15-08:00",
+   "url": "https://www.thebulwark.com/p/trump-blames-democrats-for-siding",
+   "bullets": [
+    "Ben Parker and Lt. Gen. Mark Hertling argue Trump’s justification for a possible attack on Cuba is increasingly implausible and warn senior officials may face backlash when the new Congress assumes power.",
+    "They cite a 2026 Pentagon China Military Power Report warning that China’s rapid military buildup heightens Taiwan tensions, and claim Trump’s foreign‑policy stance could embolden both Xi Jinping and Vladimir Putin in 2027."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261230201531.3.1c8ba3189f93878a@mg-d1.substack.com",
    "newsletter": "The Bulwark",
@@ -4719,60 +4774,6 @@
     "The hosts also argue that Stephen Miller’s tightened visa rules are damaging U.S. businesses and endangering rural hospitals."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261130013047.3.f41a364868e110db@mg-d0.substack.com",
-   "newsletter": "Marc & Michael - Reporter and The Spy",
-   "pub": "thebulwark",
-   "subject": "Reporter and the Spy Tear Apart the Jensen Huang Defense",
-   "date": "2026-11-29T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/rats-episode-2-members",
-   "bullets": [
-    "Marc and Michael argue that the Jensen Huang espionage scandal is being mischaracterized, linking it to broader intelligence failures that intensified under the Trump administration.",
-    "They assess Russia’s war in Ukraine, warning that dwindling Western support could shift strategic balances and reshape the conflict’s political trajectory.",
-    "Michael reviews Robert Pattinson’s casting as James Bond while Marc explains the symbolic importance of his watch in the upcoming films."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130010530.3.7f033c3b8de3e837@mg2.substack.com",
-   "newsletter": "Douglas Macgregor from Warrior Diplomacy Substack",
-   "pub": "macgregorwarrior",
-   "subject": "President’s get the Wars they Deserve",
-   "date": "2026-11-29T17:05-08:00",
-   "url": "https://macgregorwarrior.substack.com/p/presidents-get-the-wars-they-deserve",
-   "bullets": [
-    "The author argues that presidents, like LBJ, often heed compliant generals and pursue unrealistic war aims, citing Trump’s pursuit of regime change, denuclearization, and annihilation of Iran despite military counsel warning of futility.",
-    "He questions what political‑military objective Trump truly seeks—whether a limited bombing, a ground invasion in the Gulf, or even tactical nuclear strikes—to avoid humiliation in a Middle Eastern conflict."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130000806.3.4b3a2a14d7bdbc7a@mg-d0.substack.com",
-   "newsletter": "Lauren Egan - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Van Hollen Tells The Bulwark Why He Thinks Schumer’s Gotta Go",
-   "date": "2026-11-29T16:08-08:00",
-   "url": "https://www.thebulwark.com/p/senator-chris-van-hollen-tells-the-bulwark-why-he-thinks-chuck-schumer-majority-leader-gotta-go",
-   "bullets": [
-    "Sen. Chris Van Hollen says Senate Democrats want to overhaul their caucus culture and give rank‑and‑file members, especially freshmen, real input on the agenda, arguing the current system lets the majority leader block bipartisan bills.",
-    "He claims the midterm results reflect a rejection of Democratic leadership and that at least fifteen colleagues already support his challenge to Sen. Chuck Schurmer’s bid for another term as majority leader.",
-    "Van Hollen argues that revising Senate rules to allow committee‑passed bipartisan legislation to reach the floor is essential for the 2027‑2028 Congress, contrasting his collaborative style with Schumer’s centralized approach."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261129214534.3.744d77ae910f0ddf@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Midterms Ended an Entire Era of American Politics. What’s Next? | Bulwark on Sunday",
-   "date": "2026-11-29T13:45-08:00",
-   "url": "https://www.thebulwark.com/p/the-midterms-ended-an-entire-era",
-   "bullets": [
-    "Sarah Longwell and Bill Kristol argue that after the 2026 midterms, Republicans face a daunting path to the 2028 presidential nomination, questioning what Marco Rubio can offer and how JD Vance will market himself to a electorate that just rejected his administration’s agenda.",
-    "They contend Democrats now have a broader political map, a deep bench of talent, and an opportunity to showcase effective governance, urging a focus on battles worth fighting and reassessing threats to American democracy in light of the midterm outcomes."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
@@ -4780,8 +4781,8 @@
   "total": 350
  },
  "brief_status": {
-  "tried": "2026-12-30T12:50-08:00",
-  "ok": true,
-  "note": "plain-text list"
+  "tried": "2026-12-30T19:45-08:00",
+  "ok": false,
+  "note": "unusable reply"
  }
 }
