@@ -1,28 +1,18 @@
 {
- "updated": "2026-12-30T19:45-08:00",
+ "updated": "2026-12-31T12:58-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s surprise 2026 airstrikes on Cuba have sparked a global legal and diplomatic crisis, with U.S. allies calling the attack unlawful and Congress debating impeachment (The Bulwark, Zeteo, Paul Krugman).",
-   "International law experts and the International Court of Justice warn that the U.S. strike violates the UN Charter, risking a broader conflict just 90 miles from Florida (Zeteo, The Message Box).",
-   "The attack has eroded U.S. intelligence credibility, prompting European partners to seek alternative security arrangements and raising doubts about future cooperation (The Bulwark, Marc & Michael).",
-   "Democratic gains in the 2025 midterms and the upcoming 2027 Senate majority threaten to curtail Trump’s unilateral war powers, yet the administration continues to push a “Donroe Doctrine” of hemispheric dominance (Paul Krugman, Bill Kristol).",
-   "Amid the crisis, Trump’s inner circle promotes loyalists like Stephen Miller while sidelining dissenting voices, deepening internal polarization and weakening institutional checks (The Bulwark, Tim Miller).",
-   "Public opinion remains divided: only 17 % of Americans support the strike, yet the administration uses the event as political posturing, framing it as a defense against alleged Cuban threats (Paul Krugman, The Bulwark)."
+   "Trump’s sudden 2026 airstrikes on Cuba, justified as a pre‑emptive strike against alleged drone threats, have sparked a bipartisan legal and constitutional backlash that could trigger impeachment proceedings (The Bulwark, Zeteo).",
+   "The U.S. has officially declared the Cuban strikes unlawful, citing international law and the lack of a Cuban armed attack, while the International Court of Justice warns of a precedent for future unilateral interventions (Zeteo).",
+   "Despite the controversy, Trump’s administration continues to rally support through aggressive rhetoric, framing the attacks as a defense of American interests and a deterrent against Iran and China (The Bulwark).",
+   "In the domestic arena, the 2026 midterm losses have weakened the Republican majority, yet Trump’s loyalists, including Stephen Miller and former chief of staff Susie Wiles, are consolidating power to protect his agenda (Bill Kristol & Andrew Egger).",
+   "Public health gains remain a bright spot: U.S. adult smoking fell below 10% for the first time since 1965, and firearm homicide rates dropped 16% from 2023 to 2024, saving thousands of lives (Your Local Epidemiologist).",
+   "Meanwhile, independent media outlet Zeteo has surged in influence, offering discounted subscriptions and high‑profile interviews, positioning itself as a counterweight to mainstream narratives (Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261227230529.3.59fa8316b844b6b4@mg-d1.substack.com",
-   "20261228020105.3.208908ea1a7e8743@mg2.substack.com",
-   "20261228113712.3.0444c1f14800c639@mg-d1.substack.com",
-   "20261228141858.3.01c12adce31609b4@mg-d1.substack.com",
-   "20261228142325.3.c13e75fa7d0546d2@mg-d1.substack.com",
-   "20261228162849.3.0bd2d2b50fb5be10@mg2.substack.com",
-   "20261228175301.3.141595fca79170a7@mg-d1.substack.com",
-   "20261228181535.3.b0f35f973ad2e5b8@mg-d1.substack.com",
-   "20261228193029.3.202b8a40abbb535b@mg2.substack.com",
-   "20261228200333.3.0921d808889cb3c6@mg2.substack.com",
    "20261228220142.3.e25a6663e0511680@mg2.substack.com",
    "20261228220652.3.4e7a3c16bff3cac7@mg-d0.substack.com",
    "20261229004159.3.c5950935c809d469@mg-d1.substack.com",
@@ -45,12 +35,103 @@
    "20261230165620.3.540c84534d212f08@mg2.substack.com",
    "20261230173106.3.8f2e548684d238cd@mg2.substack.com",
    "20261230193048.3.ee46b5515100adba@mg-d1.substack.com",
-   "20261230201531.3.1c8ba3189f93878a@mg-d1.substack.com"
+   "20261230201531.3.1c8ba3189f93878a@mg-d1.substack.com",
+   "20261230221529.3.5bc33a26f1f0763e@mg-d0.substack.com",
+   "20261230223851.3.69edc214e7167b57@mg2.substack.com",
+   "20261231005927.3.055d75caa1db9aae@mg2.substack.com",
+   "20261231011345.3.ae75b684d377fed2@mg2.substack.com",
+   "20261231113053.3.68f5522ccef41036@mg2.substack.com",
+   "20261231113116.3.08382c1a7eab1823@mg-d0.substack.com",
+   "20261231140258.3.9418a7057b633455@mg-d0.substack.com",
+   "20261231144443.3.e3ed63dd8259713a@mg2.substack.com",
+   "20261231153105.3.8debd624507bf705@mg2.substack.com",
+   "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com"
   ],
-  "updated": "2026-12-30T12:50-08:00",
+  "updated": "2026-12-31T12:58-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "‘Insanity’: Trump Weighs Escalating His Wars on Cuba and Iran in the New Year",
+   "date": "2026-12-31T10:56-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/trump-weighs-escalating-cuba-iran",
+   "bullets": [
+    "Trump’s party was decimated in the 2026 elections, and he is now considering expanding his illegal wars on Cuba and Iran as the new year begins",
+    "Internal GOP polling shows the newly launched war on Cuba is deeply unpopular, with officials saying it accomplishes nothing and fuels criticism of ‘America First’",
+    "The Cuba conflict, barely a week old, is already being labeled one of the worst‑run U.S. wars, potentially second only to the failing Middle East war Trump is also losing"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231153105.3.8debd624507bf705@mg2.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "👀 Check Out Who’s Praising Zeteo",
+   "date": "2026-12-31T07:31-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/check-out-whos-praising-zeteo",
+   "bullets": [
+    "The newsletter highlights a video featuring endorsements of Zeteo from Zohran Mamdani, Javier Bardem, and Piers Morgan, celebrating the outlet’s 2026 reporting, interviews, and documentaries."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231144443.3.e3ed63dd8259713a@mg2.substack.com",
+   "newsletter": "Mark Hertling — The Bulwark",
+   "pub": "thebulwark",
+   "subject": "A personal favor from an old Army general",
+   "date": "2026-12-31T06:44-08:00",
+   "url": "https://www.thebulwark.com/p/a-personal-favor-from-an-old-army",
+   "bullets": [
+    "Retired Lt. Gen. Mark Hertling, who served from 1975 to 2013—including commanding a tank division during the 2007 Iraq surge—now contributes to The Bulwark as its second‑oldest staff member.",
+    "After a decade as a cable‑news military analyst, Hertling joined The Bulwark’s editorial team, citing its youthful, patriotic culture and his desire to defend the Constitution.",
+    "He closes by urging readers to become paid members, framing support as a way to help the outlet continue its work for America in a challenging moment."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231140258.3.9418a7057b633455@mg-d0.substack.com",
+   "newsletter": "Zeteo",
+   "pub": "zeteo",
+   "subject": "🎉 New Year’s Day FLASH SALE! 40% Off Zeteo Subscriptions!",
+   "date": "2026-12-31T06:02-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/new-years-day-flash-sale-40-off-zeteo",
+   "bullets": [
+    "Zeteo is offering a 40% discount on new subscriptions for a 48‑hour flash sale starting New Year’s Day, promising full access to its reporting, newsletters, podcasts, documentaries, and live events.",
+    "The promotion emphasizes independent journalism that challenges mainstream narratives, with exclusive content from host Mehdi and special guests, and includes early access and discounts on live events."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231113116.3.08382c1a7eab1823@mg-d0.substack.com",
+   "newsletter": "Your Local Epidemiologist",
+   "pub": "yourlocalepidemiologist",
+   "subject": "20 public health wins in 2026",
+   "date": "2026-12-31T03:31-08:00",
+   "url": "https://yourlocalepidemiologist.substack.com/p/20-public-health-wins-in-2026",
+   "bullets": [
+    "U.S. adult smoking fell to 9.9% in 2024, the first sub‑10% rate since 1965, after independent researchers published the data following federal cuts to the Office on Smoking and Health.",
+    "Firearm homicide rates dropped 16% from 2023 to 2024—the largest single‑year decline since 1995—saving an estimated 2,281 lives, with youth firearm deaths also falling for the first time in years.",
+    "Youth mental‑health metrics improved markedly: the 988 Suicide and Crisis Lifeline averted roughly 4,400 teen suicides, teen major‑depression rates fell ~30%, and suicide risk among high‑schoolers hit its lowest decade level in 2025."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231113053.3.68f5522ccef41036@mg2.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "We Don’t Need No Education",
+   "date": "2026-12-31T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/we-dont-need-no-education",
+   "bullets": [
+    "Donald Trump’s appeal to non‑college whites—who still out‑vote Democrats by 20 points—has spurred anti‑education policies, slashing funding and limiting curricula, while anti‑immigrant rules cut foreign student tuition revenue, a major college income source.",
+    "The college wage premium rose sharply from 1980‑2000 but has flattened since, now lower than in the 2010s, even as overall inequality rises as income shifts from wages to capital and wealth concentration intensifies.",
+    "Krugman argues this shift from education‑based to wealth‑based inequality justifies policies like wealth taxes and stronger unions to boost workers’ bargaining power."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261231011345.3.ae75b684d377fed2@mg2.substack.com",
    "newsletter": "Zeteo | U.S. Politics",
@@ -4668,121 +4749,14 @@
     "Delivery is not guaranteed before Christmas and the offer is non‑transferable, with no cash value, limited to one per customer."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261130191751.3.f165474f9e39a098@mg-d1.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Town Hall Q&A: An Insider’s Look at Israel’s Violence Against Palestinians",
-   "date": "2026-11-30T11:17-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/town-hall-q-and-a-an-insiders-look",
-   "bullets": [
-    "Prem invites a town hall on Dec 1 at 1 pm ET featuring Jasper Nathaniel, who was violently attacked by Israeli settlers in the West Bank in October, and Dr. Hassan Jabareen, a 30‑year‑old legal advocate for Palestinian rights in Israel."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130190239.3.924bca3a3de9849d.kqslemc0@mg1.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "💬 New thread from Joe Perticone",
-   "date": "2026-11-30T11:02-08:00",
-   "url": null,
-   "bullets": [
-    "Senate will vote by secret ballot tomorrow for majority leader, choosing between Chuck Schumer and Chris Van Hollen."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130173209.3.886a31f0ea3d2823@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "The Bush Line. And the *Other* Bush Line.",
-   "date": "2026-11-30T09:32-08:00",
-   "url": "https://www.thebulwark.com/p/the-bush-line-and-the-other-bush",
-   "bullets": [
-    "Sarah and Bill argue the Democrats’ top task post‑midterms is to keep Donald Trump politically toxic, warning that if he remains near the “Bush Line™” by 2028 the GOP nomination will become untenable.",
-    "They note there are actually two distinct “Bush Lines,” each carrying ambiguous implications for future Republican strategies, complicating the narrative of a single sacrificial‑lamb scenario."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130153027.3.25f2293720162be8@mg-d0.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "📢 LAST CHANCE To Save 50% at Zeteo!! Cyber Monday",
-   "date": "2026-11-30T07:30-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/last-chance-to-save-50-cyber-monday",
-   "bullets": [
-    "Zeteo’s Cyber Monday sale ends at midnight on 2026-11-30, offering a final 50% discount on paid subscriptions.",
-    "The discounted subscription grants full access to daily reporting, newsletters, original shows, exclusive podcasts with Mehdi, award‑winning documentaries, and live Q&As."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130142650.3.af8685d0f5ac941a@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Trump’s Aides Lie. He Just Brags.",
-   "date": "2026-11-30T06:26-08:00",
-   "url": "https://www.thebulwark.com/p/trumps-aides-lie-he-just-brags-hassett-nvidia-huang-china-pressure-chips",
-   "bullets": [
-    "The far‑right won Spain’s election, paving the way for mainstream conservative Alberto Núñez Feijóo as prime minister, while Marine Le Pen leads France’s April presidential race.",
-    "Kevin Hassett, Trump’s NEC director, repeatedly defended the president’s pressure on Nvidia’s board to reinstate CEO Jensen Huang, despite Trump’s own bragging and contradictory statements about chip transfers to China.",
-    "Vice President JD Vance’s surprise golf round with Trump in Florida sparked speculation about a possible upcoming military strike on Iran, but Trump told Axios he has not given Netanyahu a green light for new attacks."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130120132.3.c762ab09eeca7665@mg-d0.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Trump Undercut Iran Starlink Attack Denials – and Showed the Need to Rein in Musk",
-   "date": "2026-11-30T04:01-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/trump-undercut-iran-starlink-attack",
-   "bullets": [
-    "Donald Trump said the Washington Post’s claim that Iran used SpaceX’s Starlink to attack U.S. forces early in the war was “possible,” contradicting Pentagon spokesperson Sean Parnell and an angry SpaceX statement that the story was false.",
-    "The Post cited anonymous sources saying six U.S. service members killed in a March 1 drone strike in Kuwait were aided by Iranian use of Starlink, and that the U.S. military was using the militarized Starshield service on a cheaper plan.",
-    "Democrats preparing to take Congress in January 2027, including Rep. Jim Himes and Sen. Andy Kim, vowed to subpoena Musk and demand oversight of Starlink’s alleged misuse in Iran."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130112223.3.e0977d9303469dfd@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "American Hunger Games",
-   "date": "2026-11-30T03:22-08:00",
-   "url": "https://paulkrugman.substack.com/p/american-hunger-games",
-   "bullets": [
-    "The 2025 One Big Beautiful Bill’s SNAP restrictions have already cut 5.7 million participants—2 million of them children—far exceeding the CBO’s 2.4 million estimate.",
-    "SNAP serves 42 million Americans at a cost of $103 billion in FY2025 (about 1/16 of Social Security), with average benefits of $190/month, yet overpayments total only $10 billion, dwarfed by the $600 billion tax gap.",
-    "Research by Hilary Hoynes and Diane Schanzenbach shows childhood SNAP participation yields long‑term health and productivity gains, effectively paying for itself through higher future tax revenues."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130040051.3.71f85f980196d4cb@mg2.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Trump Crypto Empire Is Falling Apart",
-   "date": "2026-11-29T20:00-08:00",
-   "url": "https://www.thebulwark.com/p/the-spectacular-collapse-of-trumps",
-   "bullets": [
-    "Sam Stein and Catherine Rampell report that the Trump family's flagship crypto token dropped 50% in a single day, after a cumulative 90% loss since its peak.",
-    "They note Trump’s claim that his administration fabricated economic data, citing economist Kevin Hassett’s public support for the conspiracy.",
-    "The hosts also argue that Stephen Miller’s tightened visa rules are damaging U.S. businesses and endangering rural hospitals."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
   "shown": 55,
-  "total": 350
+  "total": 348
  },
  "brief_status": {
-  "tried": "2026-12-30T19:45-08:00",
-  "ok": false,
-  "note": "unusable reply"
+  "tried": "2026-12-31T12:58-08:00",
+  "ok": true
  }
 }
