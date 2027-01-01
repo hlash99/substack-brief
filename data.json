@@ -1,21 +1,18 @@
 {
- "updated": "2026-12-31T12:58-08:00",
+ "updated": "2026-12-31T19:52-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s sudden 2026 airstrikes on Cuba, justified as a pre‑emptive strike against alleged drone threats, have sparked a bipartisan legal and constitutional backlash that could trigger impeachment proceedings (The Bulwark, Zeteo).",
-   "The U.S. has officially declared the Cuban strikes unlawful, citing international law and the lack of a Cuban armed attack, while the International Court of Justice warns of a precedent for future unilateral interventions (Zeteo).",
-   "Despite the controversy, Trump’s administration continues to rally support through aggressive rhetoric, framing the attacks as a defense of American interests and a deterrent against Iran and China (The Bulwark).",
-   "In the domestic arena, the 2026 midterm losses have weakened the Republican majority, yet Trump’s loyalists, including Stephen Miller and former chief of staff Susie Wiles, are consolidating power to protect his agenda (Bill Kristol & Andrew Egger).",
-   "Public health gains remain a bright spot: U.S. adult smoking fell below 10% for the first time since 1965, and firearm homicide rates dropped 16% from 2023 to 2024, saving thousands of lives (Your Local Epidemiologist).",
-   "Meanwhile, independent media outlet Zeteo has surged in influence, offering discounted subscriptions and high‑profile interviews, positioning itself as a counterweight to mainstream narratives (Zeteo)."
+   "Trump’s aggressive foreign‑policy gambits—illegal strikes on Cuba and threats toward Iran and Cuba—are dominating the political discourse and sparking impeachment talks (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
+   "Chinese intelligence infiltration of U.S. tech and elites is being framed as a root cause of recent crises, raising alarm over national security (The Bulwark).",
+   "The Republican Party is fracturing as Trump’s war‑like actions alienate GOP voters and threaten party cohesion, with forecasts of a third impeachment and internal power struggles (The Bulwark, Zeteo).",
+   "Progressive forces are gaining cultural and political ground, highlighted by new leaders like Zohran Mamdani and landmark cultural moments (Zeteo).",
+   "Public‑health and safety metrics show notable improvements, including sub‑10% smoking rates and a sharp drop in firearm homicides (Your Local Epidemiologist).",
+   "Economic and educational policy is under attack, with Trump’s anti‑education agenda eroding college funding and immigrant student revenue, while wage premiums stagnate (Paul Krugman)."
   ],
   "by": "groq",
   "ids": [
-   "20261228220142.3.e25a6663e0511680@mg2.substack.com",
-   "20261228220652.3.4e7a3c16bff3cac7@mg-d0.substack.com",
-   "20261229004159.3.c5950935c809d469@mg-d1.substack.com",
    "20261229035523.3.1f6de0b065d2c625@mg-d0.substack.com",
    "20261229100158.3.08b913c7b69b9d4b@mg-d0.substack.com",
    "20261229112809.3.abea6634636edfee@mg-d1.substack.com",
@@ -45,12 +42,40 @@
    "20261231140258.3.9418a7057b633455@mg-d0.substack.com",
    "20261231144443.3.e3ed63dd8259713a@mg2.substack.com",
    "20261231153105.3.8debd624507bf705@mg2.substack.com",
-   "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com"
+   "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com",
+   "20261231211746.3.79e506d422e551de@mg-d1.substack.com",
+   "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com"
   ],
-  "updated": "2026-12-31T12:58-08:00",
+  "updated": "2026-12-31T19:52-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Tim and Sarah Pinpoint Where It All Went Wrong for Trump",
+   "date": "2026-12-31T15:42-08:00",
+   "url": "https://www.thebulwark.com/p/sarah-longwell-are-men-too-horny",
+   "bullets": [
+    "Tim and Sarah argue that Chinese intelligence exploited U.S. tech and government elites with “honeypot” operations, citing a recent NYT report as evidence.”,"
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20261231211746.3.79e506d422e551de@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Bulwark Predicts a Massive Political Shakeup in 2027",
+   "date": "2026-12-31T13:17-08:00",
+   "url": "https://www.thebulwark.com/p/the-bulwark-predicts-a-massive-political",
+   "bullets": [
+    "The Bulwark forecasts that 2027 could see a third impeachment of former President Donald Trump and JD Vance potentially abandoning the administration to protect his political future.",
+    "It warns of a possible AI-driven catastrophe and predicts a major fracture within the Republican Party, threatening its cohesion.",
+    "The outlet also expects the downfall of several top MAGA figures as part of a broader political shakeup in 2027."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com",
    "newsletter": "Zeteo | U.S. Politics",
@@ -4666,97 +4691,14 @@
     "Tim Miller, Will Sommer and Sam Stein expose the Austin Young Republicans’ chairman staging presidential-style swearing‑in ceremonies, purging rivals and fostering a personality cult around a Trump shrine.\nA rival candidate is even campaigning with a cello, highlighting the bizarre power struggles within the young Texas GOP.\nMAGA’s latest culture‑war target is the Macy’s Thanksgiving Day Parade, and Miller warns Anthony Constantino he isn’t going anywhere."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261201024339.3.da742620c325157f@mg-d0.substack.com",
-   "newsletter": "George Conway - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "David Frum: Trump’s Midterm Collapse is a Catastrophe for the GOP",
-   "date": "2026-11-30T18:43-08:00",
-   "url": "https://www.thebulwark.com/p/david-frum-trumps-midterm-collapse",
-   "bullets": [
-    "Conway and Frum argue the 2024 midterm losses will deprive the GOP of a generation’s political power, eroding its ability to shape policy for decades.",
-    "They note Trump‑aligned successors are increasingly distancing themselves from him, signaling a split within the party as Trump pursues personal power over national interests.",
-    "The duo warns the Nvidia scandal could have deeper political ramifications, potentially accelerating Republican decline and challenging efforts to restore institutional integrity after Trump’s exit."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201024226.3.8f0774bf3484315e@mg2.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "‘Zero Daylight’: Rubio Owns Trump’s Nvidia Scandal as Much as Anyone",
-   "date": "2026-11-30T18:42-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/rubio-owns-trumps-nvidia-scandal",
-   "bullets": [
-    "The newsletter claims Rubio, long portrayed as a moderate, authored a secret memo warning Trump about Chinese espionage linked to Nvidia CEO Jensen Huang, but Trump dismissed it to protect Huang.",
-    "It argues Rubio is equally complicit in the “Nvidia scandal,” describing him as a loyal company man for Trump’s alleged corruption rather than a potential whistle‑blower.",
-    "Sources cited say Trump advisers and Republican allies laughed at the notion Rubio might resign, indicating internal mockery of any accountability."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201010147.3.ebdbcbc50faf3623@mg-d1.substack.com",
-   "newsletter": "Will Sommer - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Caviar, Camels, and Doha Nights: MAGA Influencers Feud Over Grand Prix Trip",
-   "date": "2026-11-30T17:01-08:00",
-   "url": "https://www.thebulwark.com/p/caviar-camels-and-doha-nights-maga-influencers-feud-grand-prix-qatar",
-   "bullets": [
-    "Emily Wilson and Raquel Debono spent a $25,000-plus trip to Qatar’s Formula 1 Grand Prix, posting lavish photos of Qatar Airways seats, backstage passes, Akon and Flo Rida shows, and caviar sushi.",
-    "Critics claim Qatar’s government or a business front paid the influencers to produce positive coverage, prompting right‑wing activist Laura Loomer to call for a crackdown on Qatari influence in America.",
-    "Debono responded to Loomer’s accusations in a “Real Housewives of Doha”‑style video, defending her trip and accusing Loomer of hypocrisy."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130230507.3.95e25b5ab8b14b21@mg2.substack.com",
-   "newsletter": "Tim Miller - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Jared Kushner’s Repulsive Interview Sent Bill Kristol Over the Edge",
-   "date": "2026-11-30T15:05-08:00",
-   "url": "https://www.thebulwark.com/p/bill-kristol-what-is-vance-up-to",
-   "bullets": [
-    "Vice President Mike Pence’s unannounced Palm Beach golf trip with Trump sparked Bill Kristol’s alarm, prompting speculation that the meeting could involve Iran policy or a potential resignation of Secretary of State Antony Blinken.",
-    "Jared Kushner repeatedly parrots Putin’s talking points, while the administration celebrates the dismantling of USAID, deepening a split over China policy within the right and prompting calls for Democrats to abandon brand‑driven rhetoric."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130213037.3.271ad774e759a31c@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Is God Making a Comeback on the Left?",
-   "date": "2026-11-30T13:30-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/is-god-making-a-comeback-on-the-left",
-   "bullets": [
-    "Across Europe and North America, Gen Z is increasingly believing in God or spiritual concepts, with UK 18‑24‑year‑olds reporting only 36% disbelief in August 2026, down from 46% in February 2020.",
-    "The religious revival spans the political spectrum: left‑leaning figures such as Texas Senator‑elect James Talarico, NYC Mayor Zohran Mamdani, anti‑Zionist Jews, and Pope Leo XIV are adopting Christian, Islamic, Jewish, and progressive Catholic practices to support migrant justice and solidarity with Palestine.",
-    "Alternative spiritualities like astrology are gaining traction, with astrologers Chani Nicholas and Jessica Lanyadoo linking astrology to anti‑capitalist, collectivist politics and critiquing individualistic wellness narratives."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261130210904.3.9c4f92cd1d8ad5e2@mg-d1.substack.com",
-   "newsletter": "The Bulwark",
-   "pub": "thebulwark",
-   "subject": "’Tis the season to give a damn. We come bearing gifts…🎁",
-   "date": "2026-11-30T13:09-08:00",
-   "url": "https://www.thebulwark.com/p/tis-the-season-to-give-a-damn-we",
-   "bullets": [
-    "New annual Bulwark+ members receive a free, limited‑edition 2026 Bulwark holiday ornament, available only to U.S. paid annual subscribers while supplies last.",
-    "The ornament is part of a promotion that also grants members exclusive newsletters, podcasts, and community access to support independent journalism and democratic accountability.",
-    "Delivery is not guaranteed before Christmas and the offer is non‑transferable, with no cash value, limited to one per customer."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 55,
-  "total": 348
+  "shown": 56,
+  "total": 344
  },
  "brief_status": {
-  "tried": "2026-12-31T12:58-08:00",
+  "tried": "2026-12-31T19:52-08:00",
   "ok": true
  }
 }
