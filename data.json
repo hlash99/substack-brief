@@ -1,26 +1,18 @@
 {
- "updated": "2026-12-31T19:52-08:00",
+ "updated": "2027-01-01T13:24-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s aggressive foreign‑policy gambits—illegal strikes on Cuba and threats toward Iran and Cuba—are dominating the political discourse and sparking impeachment talks (The Bulwark, Zeteo, Bill Kristol & Andrew Egger).",
-   "Chinese intelligence infiltration of U.S. tech and elites is being framed as a root cause of recent crises, raising alarm over national security (The Bulwark).",
-   "The Republican Party is fracturing as Trump’s war‑like actions alienate GOP voters and threaten party cohesion, with forecasts of a third impeachment and internal power struggles (The Bulwark, Zeteo).",
-   "Progressive forces are gaining cultural and political ground, highlighted by new leaders like Zohran Mamdani and landmark cultural moments (Zeteo).",
-   "Public‑health and safety metrics show notable improvements, including sub‑10% smoking rates and a sharp drop in firearm homicides (Your Local Epidemiologist).",
-   "Economic and educational policy is under attack, with Trump’s anti‑education agenda eroding college funding and immigrant student revenue, while wage premiums stagnate (Paul Krugman)."
+   "Trump’s surprise airstrike on Cuba has sparked a bipartisan debate over legality and strategy, with legal experts and congressional leaders warning it violates international law and threatens U.S. credibility (The Bulwark, Paul Krugman).",
+   "The 2026 midterm landslide and the 2024 election results have left the Republican Party fractured, setting the stage for a possible third impeachment of Trump and a split over his foreign‑policy agenda (The Bulwark, Zeteo).",
+   "China’s rapid military buildup and its use of drone technology in Cuba have raised concerns about U.S. intelligence vulnerabilities and the potential for cyber‑espionage, prompting calls for tighter AI and cybersecurity regulations (The Bulwark, Zeteo).",
+   "Economic pressures are eroding the college wage premium and fueling anti‑education policies, while rising energy costs and a stagnant labor market are tightening credit for homeowners and borrowers (Paul Krugman).",
+   "Public health gains continue, with U.S. adult smoking rates falling below 10% for the first time since 1965 and firearm homicide rates dropping 16% from 2023 to 2024, saving thousands of lives (Your Local Epidemiologist).",
+   "Zeteo’s independent journalism remains a key source for progressive voices, offering discounted subscriptions and exclusive content that challenges mainstream narratives amid a politically polarized climate (Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261229035523.3.1f6de0b065d2c625@mg-d0.substack.com",
-   "20261229100158.3.08b913c7b69b9d4b@mg-d0.substack.com",
-   "20261229112809.3.abea6634636edfee@mg-d1.substack.com",
-   "20261229142558.3.7cd2b50b8492556e@mg-d1.substack.com",
-   "20261229150552.3.b3c9dad057986f99@mg-d1.substack.com",
-   "20261229154201.3.f126e3e121cfd8db@mg2.substack.com",
-   "20261229173557.3.12ff02a5e10f657a@mg-d0.substack.com",
-   "20261229192035.3.a9dd80e49e21b3c0@mg-d0.substack.com",
    "20261229231033.3.2240fa6759f91803@mg-d0.substack.com",
    "20261229231135.3.d1af65e0db852c28@mg-d1.substack.com",
    "20261230015348.3.2cc8d39abbb11603@mg2.substack.com",
@@ -44,12 +36,41 @@
    "20261231153105.3.8debd624507bf705@mg2.substack.com",
    "20261231185607.3.5c70664f2beb6d87@mg-d0.substack.com",
    "20261231211746.3.79e506d422e551de@mg-d1.substack.com",
-   "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com"
+   "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com",
+   "20270101113051.3.45e6c1dd430fa068@mg-d0.substack.com",
+   "20270101194156.3.92c57895fc012e5f@mg2.substack.com"
   ],
-  "updated": "2026-12-31T19:52-08:00",
+  "updated": "2027-01-01T13:24-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20270101194156.3.92c57895fc012e5f@mg2.substack.com",
+   "newsletter": "Sarah and JVL - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Our Government Was Asleep at the Switch",
+   "date": "2027-01-01T11:41-08:00",
+   "url": "https://www.thebulwark.com/p/our-government-was-asleep-at-the",
+   "bullets": [
+    "Sarah and JVL discuss Trump’s Cuba trip, highlighting Cuba’s advanced drone tech, its risky alliance with Russia, and a Texas school board member who supports bombing Cuba, warning against citing laws to College Republicans on Twitter.",
+    "They also cover a major debate on AI regulation and address JVL’s concerns about party anxiety, concluding with New Year greetings."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20270101113051.3.45e6c1dd430fa068@mg-d0.substack.com",
+   "newsletter": "Paul Krugman",
+   "pub": "paulkrugman",
+   "subject": "America Abides",
+   "date": "2027-01-01T03:30-08:00",
+   "url": "https://paulkrugman.substack.com/p/america-abides",
+   "bullets": [
+    "Kevin Hassett warned in 2027 that the U.S. will face another year of high energy costs, falling real wages and a “frozen” labor market, while the Fed’s latest minutes show inflation progress has stalled and rates will rise, tightening credit for homebuyers and borrowers.",
+    "The 2024 midterm landslide, a 14‑point Democratic margin, rejected the right‑wing authoritarian agenda, and public opinion has swung sharply against Trump’s mass‑deportation policy, with 75 % favoring a path to citizenship for undocumented immigrants.",
+    "Crime rates, especially in major Democratic‑run cities like New York, have fallen to historically low levels post‑COVID, signaling a broader societal improvement despite ongoing economic challenges."
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com",
    "newsletter": "Tim Miller - The Bulwark",
@@ -4544,161 +4565,14 @@
     "Eisenkot’s statements on a two‑state solution, settlements and Gaza echo Netanyahu’s positions, suggesting no substantive shift in policy toward Palestinians."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261201202542.3.7124aa87a19802b2@mg-d1.substack.com",
-   "newsletter": "Joe Perticone - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "‘Walks Like a Duck. Quacks Like a Duck’: House GOP Covers for Jensen",
-   "date": "2026-12-01T12:25-08:00",
-   "url": "https://www.thebulwark.com/p/walks-like-a-duck-quacks-like-a-duck-house-republicans-gop-nvidia-jensen-huang",
-   "bullets": [
-    "House Intelligence Committee chair Rep. Rick Crawford pulled his panel from Jensen Huang’s closed‑door hearing, limiting GOP scrutiny of alleged Chinese espionage ties and export‑control violations at Nvidia.",
-    "Democrats, including Rep. Jim Himes and Rep. Chrissy Houlahan, warned the move hampers uncovering national‑security risks, and expect Huang will face public Senate Banking Committee testimony and further hearings when Democrats control the House in January.",
-    "Senate Democrats re‑elected Chuck Schumer as leader (38‑12 vote) amid internal abstentions, positioning him to set the agenda for the next two years while the Huang scandal remains a focal point of GOP‑Democrat conflict."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201174236.3.db8a0e418e69fc65@mg-d0.substack.com",
-   "newsletter": "JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "TrumpCare Is a Trap",
-   "date": "2026-12-01T09:42-08:00",
-   "url": "https://www.thebulwark.com/p/trumpcare-is-a-trap",
-   "bullets": [
-    "After a mock‑up “TrumpCare” card was posted by Dr. Abdul El‑Sayed on Nov 12, Donald Trump publicly praised El‑Sayed, claimed Democrats had “good points” on health care, and hinted at bipartisan reform in Fox and NY Post interviews on Nov 21 and Nov 24.",
-    "Trump arranged a private golf meeting with JD Vance on Nov 29 and, by Nov 30, Vance met El‑Sayed, with the administration framing the encounter as a collaborative effort on health policy.",
-    "The newsletter argues these rapid, high‑level contacts form a “TrumpCare” trap, suggesting the president is using bipartisan overtures to co‑opt opposition figures for his health‑care agenda."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201161216.3.f84281bb87024fef@mg-d1.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "BREAKING: Dems Pick Chuck Schumer as Party Leader Despite Vast Unpopularity",
-   "date": "2026-12-01T08:12-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/breaking-dems-pick-chuck-schumer",
-   "bullets": [
-    "Senate Democrats secretly elected Chuck Schumer as majority leader with a 38‑12 vote, defeating Chris Van Hollen’s underdog bid amid a historic blue wave and growing public backlash against Trump’s immigration policies.",
-    "Van Hollen’s challenge highlighted Schumer’s perceived pro‑Israel, centrist stance and support for crypto/AIPAC interests, contrasting with Van Hollen’s progressive record on immigration, foreign policy and anti‑war activism.",
-    "Despite poor polling for Schumer in New York and criticism from progressive senators, the caucus chose him, underscoring the party’s insulation from public opinion and the perceived need for experienced leadership in the new Congress."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201143113.3.0f4e70ae1e8fa0ef@mg-d0.substack.com",
-   "newsletter": "Zeteo | U.S. Politics",
-   "pub": "zeteo",
-   "subject": "BREAKING: ICC Asked to Investigate Trump and Rubio for Abetting Israel’s Crimes",
-   "date": "2026-12-01T06:31-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/breaking-icc-asked-to-investigate-trump-rubio",
-   "bullets": [
-    "DAWN filed two ICC complaints urging prosecution of President Donald Trump, Secretary of State Marco Rubio, and others like Pete Hegseth and Scott Bessent for aiding Israel’s alleged war crimes, crimes against humanity and genocide in Palestine"
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201142504.3.669732084b856ff5@mg-d1.substack.com",
-   "newsletter": "Bill Kristol & Andrew Egger - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Republicans Are Trying to Bury the Jensen Huang Scandal",
-   "date": "2026-12-01T06:25-08:00",
-   "url": "https://www.thebulwark.com/p/republicans-are-trying-to-bury-the-huang-nvidia-china-trump-scandal-congress-terrell-hhs-doge-code-lobbyist",
-   "bullets": [
-    "Republican Rep. Rick Crawford withdrew the House Intelligence Committee from a closed‑door hearing on Nvidia CEO Jensen Huang, citing exclusion of ranking Democrat Jim Himes, to shield Huang from counterintelligence questions.",
-    "Himes, who has not received full intelligence briefings, planned to probe whether information flowed from Huang to Alice Huang and whether the Trump administration ignored a possible Chinese spy link, but was blocked.",
-    "The move turns the Jensen Huang scandal from a Trump issue into a Republican one, risking GOP support for Trump if details of the alleged spying and administrative cover‑up emerge in future investigations."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201121235.3.32553bd1a5540345@mg-d1.substack.com",
-   "newsletter": "First Draft | Zeteo",
-   "pub": "zeteo",
-   "subject": "Will the Dems Dump Chuck Today?",
-   "date": "2026-12-01T04:12-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/will-the-dems-dump-chuck-today",
-   "bullets": [
-    "Senate Democrats will vote by secret ballot on Tuesday to decide if Chuck Schumer remains majority leader or if Chris Van Hollen, a Maryland progressive, will take the role, amid growing calls for change from progressives and a poll suggesting Schumer could lose his seat in 2028 if he seeks a sixth term; Van Hollen has backing from Bernie Sanders and Abdul El‑Sayed and claims momentum but faces uncertainty as two‑thirds of the caucus have yet to declare.",
-    "Netanyahu postponed a planned strike on Iran this week because U.S. support was lacking, according to AP, while Donald Trump has said he will wait to see who forms the next Israeli government before deciding on new strikes; a Washington Post report noted that Starlink was seized, though the context of the seizure is unclear."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201113529.3.8376c162f65eb79c@mg-d1.substack.com",
-   "newsletter": "Dan Pfeiffer from The Message Box",
-   "pub": "messagebox",
-   "subject": "Schumer vs. Van Hollen and the Fight for the Party's Future",
-   "date": "2026-12-01T03:35-08:00",
-   "url": "https://open.substack.com/pub/messagebox/p/schumer-vs-van-hollen-and-the-fight",
-   "bullets": [
-    "Chuck Schumer, backed publicly by 17 senators, is widely seen as the favorite to retain Democratic Senate Majority Leader amid a high‑profile contest with Chris Van Hollen, who has eight public backers and celebrity support from Jane Fonda, Robert De Niro, Chelsea Handler and Marisa Tomei.",
-    "Analysts warn that a Van Hollen win could risk squandering the post‑midterm goodwill Democrats hold, while Schumer’s quiet confidence suggests continuity and stability for the party’s agenda."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201113102.3.954efdff0da364ba@mg2.substack.com",
-   "newsletter": "Your Local Epidemiologist",
-   "pub": "yourlocalepidemiologist",
-   "subject": "Fall vaccination rates not looking good",
-   "date": "2026-12-01T03:31-08:00",
-   "url": "https://yourlocalepidemiologist.substack.com/p/fall-vaccination-rates-not-looking",
-   "bullets": [
-    "CDC data shows fall vaccination rates are far below 2019 levels and lag behind the U.K., with flu shots low and RSV vaccine uptake among pregnant women disappointing, raising risk of simultaneous flu, Covid‑19 and RSV peaks this winter.",
-    "The U.S. has reported 6,597 measles cases and 14 deaths this year, with major outbreaks in the Great Lakes region—Wisconsin (920 cases, 3 deaths), Pennsylvania (1,679 cases, 9 deaths), Indiana (269 cases) and others—prompting advice to consider early MMR “zero” doses for infants traveling to these areas.",
-    "Gavi plans to restore up to 85% of its malaria vaccine funding after a shortfall, pending board approval in December, following a previous cut caused by fundraising gaps and RFK Jr.’s freeze on U.S. contributions."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201113035.3.ddbdc984dfb1c291@mg2.substack.com",
-   "newsletter": "Paul Krugman",
-   "pub": "paulkrugman",
-   "subject": "A Lesson from Spain",
-   "date": "2026-12-01T03:30-08:00",
-   "url": "https://paulkrugman.substack.com/p/a-lesson-from-spain",
-   "bullets": [
-    "Spain’s 2026 election saw the left‑wing Sánchez government lose to the People’s Party, but the PP’s failure to secure a majority forces a coalition with far‑right Vox, threatening a Trump‑style deportation agenda despite Spain’s need for immigration to sustain its generous pension system.",
-    "Housing prices surged 70% since 2018, driven by a rapid immigration surge encouraged by Sánchez and severe land‑use regulations that make Spain the most restrictive advanced‑economy market, creating generational conflict as older owners profit while younger citizens can’t afford homes.",
-    "Krugman argues the vote reflects protest over high living costs, not a shift toward authoritarianism, and warns that a Vox‑led coalition would be economically self‑defeating and socially destabilizing given Spain’s demographic reliance on immigrant workers."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201100140.3.9825c30df7e64f65@mg-d0.substack.com",
-   "newsletter": "Doomberg",
-   "pub": "doomberg",
-   "subject": "Race to Zero",
-   "date": "2026-12-01T02:01-08:00",
-   "url": "https://open.substack.com/pub/doomberg/p/race-to-zero",
-   "bullets": [
-    "The newsletter argues that Bitcoin and gold compete as stores of value, but both rely on collective belief, which could be undermined by AI-driven cyber threats and future quantum computing.",
-    "Leopold Aschenbrenner’s 167‑page investor memo warns that if asteroid mining becomes viable in the early 2030s, gold supply could surge and prices could collapse, though the author doubts this scenario’s near‑term plausibility."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201043030.3.a13ba43bc4702ed7@mg-d1.substack.com",
-   "newsletter": "Bulwark Takes",
-   "pub": "thebulwark",
-   "subject": "The Trio Discovers the Incredible World of the Austin Young Republicans",
-   "date": "2026-11-30T20:30-08:00",
-   "url": "https://www.thebulwark.com/p/the-trio-discovers-the-incredible",
-   "bullets": [
-    "Tim Miller, Will Sommer and Sam Stein expose the Austin Young Republicans’ chairman staging presidential-style swearing‑in ceremonies, purging rivals and fostering a personality cult around a Trump shrine.\nA rival candidate is even campaigning with a cello, highlighting the bizarre power struggles within the young Texas GOP.\nMAGA’s latest culture‑war target is the Macy’s Thanksgiving Day Parade, and Miller warns Anthony Constantino he isn’t going anywhere."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 56,
-  "total": 344
+  "shown": 58,
+  "total": 335
  },
  "brief_status": {
-  "tried": "2026-12-31T19:52-08:00",
+  "tried": "2027-01-01T13:24-08:00",
   "ok": true
  }
 }
