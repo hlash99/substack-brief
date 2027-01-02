@@ -1,22 +1,17 @@
 {
- "updated": "2027-01-01T13:24-08:00",
+ "updated": "2027-01-01T19:33-08:00",
  "window_days": 7,
  "source": "Yahoo Mail 'Substack' folder via IMAP; summarized server-side",
  "brief": {
   "bullets": [
-   "Trump’s surprise airstrike on Cuba has sparked a bipartisan debate over legality and strategy, with legal experts and congressional leaders warning it violates international law and threatens U.S. credibility (The Bulwark, Paul Krugman).",
-   "The 2026 midterm landslide and the 2024 election results have left the Republican Party fractured, setting the stage for a possible third impeachment of Trump and a split over his foreign‑policy agenda (The Bulwark, Zeteo).",
-   "China’s rapid military buildup and its use of drone technology in Cuba have raised concerns about U.S. intelligence vulnerabilities and the potential for cyber‑espionage, prompting calls for tighter AI and cybersecurity regulations (The Bulwark, Zeteo).",
-   "Economic pressures are eroding the college wage premium and fueling anti‑education policies, while rising energy costs and a stagnant labor market are tightening credit for homeowners and borrowers (Paul Krugman).",
-   "Public health gains continue, with U.S. adult smoking rates falling below 10% for the first time since 1965 and firearm homicide rates dropping 16% from 2023 to 2024, saving thousands of lives (Your Local Epidemiologist).",
-   "Zeteo’s independent journalism remains a key source for progressive voices, offering discounted subscriptions and exclusive content that challenges mainstream narratives amid a politically polarized climate (Zeteo)."
+   "The United States and Israel launched fresh missile strikes on Iran on New Year’s Day, sparking fears of a widening regional war and prompting analysts at The Bulwark to question the lack of a post‑strike strategy (Bulwark Takes).",
+   "Trump, reeling from his party’s 2026 electoral defeat, announced the Iran attacks on Truth Social and is now weighing even riskier escalations against Cuba, a move condemned as illegal and unpopular by Zeteo’s political coverage (Zeteo | U.S. Politics).",
+   "The Bulwark predicts a chaotic 2027 political landscape, including a possible third impeachment of Trump and deep fractures within the GOP as the war agenda fuels internal dissent (The Bulwark).",
+   "Economists at the Paul Krugman newsletter warn that high energy costs, stagnant wages and a “frozen” labor market will strain households while the Fed tightens credit, compounding the fallout from the Middle‑East conflicts (Paul Krugman).",
+   "Despite the turmoil, cultural highlights like the revival of the film industry and notable good‑news stories (e.g., Bad Bunny’s Grammy win) provide a brief counterpoint to the dominant war‑focused narrative (The Bulwark, Zeteo)."
   ],
   "by": "groq",
   "ids": [
-   "20261229231033.3.2240fa6759f91803@mg-d0.substack.com",
-   "20261229231135.3.d1af65e0db852c28@mg-d1.substack.com",
-   "20261230015348.3.2cc8d39abbb11603@mg2.substack.com",
-   "20261230030037.3.663832d626e32fc7@mg-d1.substack.com",
    "20261230113036.3.08161bf8af97ffcf@mg-d0.substack.com",
    "20261230141343.3.7672432ca9a8d765@mg2.substack.com",
    "20261230150149.3.f792a3addd21c111@mg2.substack.com",
@@ -38,12 +33,72 @@
    "20261231211746.3.79e506d422e551de@mg-d1.substack.com",
    "20261231234222.3.ace0a5daa007f9b9@mg-d1.substack.com",
    "20270101113051.3.45e6c1dd430fa068@mg-d0.substack.com",
-   "20270101194156.3.92c57895fc012e5f@mg2.substack.com"
+   "20270101194156.3.92c57895fc012e5f@mg2.substack.com",
+   "20270101211915.3.fc2d63364a219319@mg-d1.substack.com",
+   "20270101233036.3.08283002249110de@mg-d1.substack.com",
+   "20270101234439.3.a666ae213e74aaec@mg2.substack.com",
+   "20270102015526.3.17c603b2a35ab060@mg-d0.substack.com"
   ],
-  "updated": "2027-01-01T13:24-08:00",
+  "updated": "2027-01-01T19:33-08:00",
   "span_days": 3
  },
  "items": [
+  {
+   "id": "20270102015526.3.17c603b2a35ab060@mg-d0.substack.com",
+   "newsletter": "Bulwark Takes",
+   "pub": "thebulwark",
+   "subject": "BREAKING: U.S. Resumes Strikes Against Iran",
+   "date": "2027-01-01T17:55-08:00",
+   "url": "https://www.thebulwark.com/p/breaking-us-resumes-strikes-against",
+   "bullets": [
+    "Sam Stein, Lt. Gen. Mark Hertling (Ret.), and ex‑CIA officer Marc Polymeropoulos analyze Friday’s U.S.-Israeli strikes on Iran, focusing on military goals, leadership targeting, and U.S. weapons stockpile strain.",
+    "They warn the attacks risk widening regional war and question whether airstrikes can achieve objectives without a post‑strike strategy, especially as Iran may retaliate against U.S. allies.",
+    "The panel critiques Trump’s decision, noting credibility concerns, and urges Democrats to prepare a congressional response as scrutiny of the operation intensifies."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20270101234439.3.a666ae213e74aaec@mg2.substack.com",
+   "newsletter": "Zeteo | U.S. Politics",
+   "pub": "zeteo",
+   "subject": "BREAKING: Trump and Israel Bomb Iran Again on New Year’s Day",
+   "date": "2027-01-01T15:44-08:00",
+   "url": "https://open.substack.com/pub/zeteo/p/breaking-trump-and-israel-bomb-iran",
+   "bullets": [
+    "CNN reported that the United States and Israel launched new missile, aerial and drone strikes on Iran on New Year’s Day, with explosions heard in Tehran and an attempted assassination of Supreme Leader Mojtaba Khamenei, according to Al Jazeera and Axios.",
+    "Trump, reeling from a historic 2026 midterm loss blamed on the Iran war, announced the attacks on Truth Social and threatened further strikes on Iranian civilian infrastructure, even as Democrats prepare to take Congress and may cut war funding.",
+    "The administration is also reportedly preparing a second round of strikes on Cuba, with advisers saying Trump has discussed kidnapping Raul Castro but is currently holding off on that option."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20270101233036.3.08283002249110de@mg-d1.substack.com",
+   "newsletter": "Tim Miller - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "Dave Rubin’s 2026 Predictions Are a Comedy Goldmine",
+   "date": "2027-01-01T15:30-08:00",
+   "url": "https://www.thebulwark.com/p/dave-rubins-2026-predictions-are",
+   "bullets": [
+    "Tim Miller awards Dave Rubin The Bulwark's first Wrongest Man of the Year for a series of wildly inaccurate 2026 forecasts, including a predicted Iran war that never happened.",
+    "Rubin also misread the economy, forecasting a recession that failed to materialize, and offered a bizarre, fact‑free take on the 2026 election night.",
+    "Miller's retrospective highlights Rubin's pattern of ignoring reality in his analysis, dubbing his predictions a \"comedy goldmine."
+   ],
+   "summary_by": "groq"
+  },
+  {
+   "id": "20270101211915.3.fc2d63364a219319@mg-d1.substack.com",
+   "newsletter": "Sonny Bunch - The Bulwark",
+   "pub": "thebulwark",
+   "subject": "The Top Ten (or So!) Best Movies of 2026",
+   "date": "2027-01-01T13:19-08:00",
+   "url": "https://www.thebulwark.com/p/the-top-ten-or-so-best-movies-of",
+   "bullets": [
+    "2026 marked the first post‑pandemic year the film industry felt fully revived, with a diverse slate of indies, foreign imports, documentaries and blockbusters prompting the author to struggle narrowing his top‑ten list",
+    "Asian imports Godzilla Minus Zero and Hope delivered relentless action spectacles worth seeing in theatres, while Spider‑Man: Brand New Day stood out for its nuanced portrayal of male friendship amid comic‑book fanfare",
+    "The author highlights standout performances—including Ralph Fiennes in 28 Years Later: The Bone Temple, Ian McKellen in The Christophers, Robert Pattinson in Primetime, Sam Rockwell in Good Luck, Have Fun, Don’t Die, and Sandra Hüller in Fatherland—as key reasons these films resonated"
+   ],
+   "summary_by": "groq"
+  },
   {
    "id": "20270101194156.3.92c57895fc012e5f@mg2.substack.com",
    "newsletter": "Sarah and JVL - The Bulwark",
@@ -4511,68 +4566,14 @@
     "The episode also touches on politics’ influence in the WNBA, debates over NIL rules, and cultural shifts involving the Velvet Underground, The Strokes, and Mike Love."
    ],
    "summary_by": "groq"
-  },
-  {
-   "id": "20261202020056.3.98d556bb79fbdabe@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Arabs Voted for Apartheid Over Terror in Latest Israeli Elections, Palestinian Lawyer Says",
-   "date": "2026-12-01T18:00-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/arabs-voted-for-apartheid-over-terror",
-   "bullets": [
-    "Palestinian lawyer Dr. Hassan Jabareen claims that in the October elections, Palestinian citizens of Israel voted for an “apartheid government” rather than a “terror government,” citing recent settler attacks on Palestinian Christian churches and monasteries in the occupied West Bank as evidence of racist motives.",
-    "Jewish‑American journalist Jasper Nathaniel, who was attacked by illegal Israeli settlers and subsequently barred by an Israeli judge from the West Bank, says he received no assistance from Senate Democratic leader Chuck Schumer despite repeated appeals.",
-    "The town‑hall discussion, available to paid subscribers, links the violence against Palestinian places of worship to broader systemic discrimination, arguing Israel uniquely rejects the principle of a state for all its citizens."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261202013042.3.543dd6ec04c9f9a9@mg-d1.substack.com",
-   "newsletter": "Tim, Sarah and JVL - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Tim and Sarah Invade JVL’s Personal Space",
-   "date": "2026-12-01T17:30-08:00",
-   "url": "https://www.thebulwark.com/p/tim-and-sarah-invade-jvls-personal",
-   "bullets": [
-    "The trio discuss a MAGA rapper‑turned‑Congressman who is pushing to fire Tim, Chuck Schumer’s re‑election as Senate majority leader, and surprise votes like Jon Ossoff’s.",
-    "They note conservatives are leaving Texas, claim John Cornyn voted for James Talarico, and cite JVL’s book predicting the U.S. population will shrink for the first time ever this year.",
-    "They speculate on Ro Khanna’s possible presidential run, a Democrat‑run Josh Romney in Utah, warn Trumpcare is a trap, and reference G. Elliott Morris’s map of the 2028 primary field."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261202000257.3.01f0909d5fa005fd@mg-d0.substack.com",
-   "newsletter": "Catherine Rampell - The Bulwark",
-   "pub": "thebulwark",
-   "subject": "Vivian Tu Exposes the Financial Insanity Behind Influencer Culture (Plus: Ed Gresser)",
-   "date": "2026-12-01T16:02-08:00",
-   "url": "https://www.thebulwark.com/p/vivian-tu-exposes-the-financial-insanity",
-   "bullets": [
-    "Vivian Tu explains how influencer culture distorts spending, making wealth building harder by promoting unrealistic financial goals and the “tradwife” fantasy that hides real debt and low savings rates.",
-    "Ed Gresser argues Trump’s tariffs are failing because they hurt U.S. exporters and consumers, and he urges Congress to impose stricter oversight to prevent future trade policy mistakes."
-   ],
-   "summary_by": "groq"
-  },
-  {
-   "id": "20261201230221.3.9f6bcf4f8b4b689e@mg2.substack.com",
-   "newsletter": "Zeteo",
-   "pub": "zeteo",
-   "subject": "Can You Believe What Israel’s Next Prime Minister Said About Gaza, Settlements, and Two States?",
-   "date": "2026-12-01T15:02-08:00",
-   "url": "https://open.substack.com/pub/zeteo/p/can-you-believe-what-israels-next",
-   "bullets": [
-    "Former chief of staff Gadi Eisenkot, poised to form a new Israeli government with Naftali Bennett and Yair Lapid’s Together alliance, claims the coalition will bring “much‑needed and significant change for all Israelis.”",
-    "Eisenkot’s statements on a two‑state solution, settlements and Gaza echo Netanyahu’s positions, suggesting no substantive shift in policy toward Palestinians."
-   ],
-   "summary_by": "groq"
   }
  ],
  "counts": {
-  "shown": 58,
+  "shown": 62,
   "total": 335
  },
  "brief_status": {
-  "tried": "2027-01-01T13:24-08:00",
+  "tried": "2027-01-01T19:33-08:00",
   "ok": true
  }
 }
